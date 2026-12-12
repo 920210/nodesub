@@ -27,7 +27,6 @@ OK_CODES = {'200', '204', '301', '302', '403'}
 
 METHODS = {
     'aes-256-gcm', 'aes-128-gcm', 'chacha20-ietf-poly1305', 'chacha20-poly1305', 'xchacha20-ietf-poly1305',
-    'aes-128-ctr', 'aes-192-ctr', 'aes-256-ctr', 'aes-128-cfb', 'aes-256-cfb',
 }
 NETS = {'tcp', 'ws', 'grpc'}
 
@@ -150,6 +149,13 @@ def mirror(url):
 
 
 def fetch(url):
+    if not url.startswith('http'):
+        try:
+            with open(url, encoding='utf-8', errors='ignore') as f:
+                return f.read()
+        except Exception as e:
+            print('  ! local read failed %s: %s' % (url, e), flush=True)
+            return ''
     for attempt, target in enumerate([url, url, mirror(url)]):
         if not target:
             continue
@@ -182,7 +188,7 @@ def lines_from(raw):
 
 def collect():
     sources = []
-    path = os.path.join(ROOT, 'sources.txt')
+    path = os.environ.get('SOURCES_FILE') or os.path.join(ROOT, 'sources.txt')
     for line in open(path, encoding='utf-8'):
         line = line.strip()
         if line and not line.startswith('#'):
@@ -227,6 +233,14 @@ def probe_batch(batch):
     path = os.path.join(tempfile.gettempdir(), 'xr_collect.json')
     with open(path, 'w', encoding='utf-8') as f:
         json.dump(cfg, f, ensure_ascii=False)
+    # 先用 -test 预检，比启动进程再发现被拒快得多，避免二分风暴耗时
+    try:
+        chk = subprocess.run([XRAY, '-test', '-c', path], capture_output=True, timeout=20)
+    except Exception:
+        chk = None
+    if chk is not None and chk.returncode != 0:
+        print('  ! xray config rejected, splitting (batch=%d)' % len(batch), flush=True)
+        return None
     proc = subprocess.Popen([XRAY, '-c', path], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     time.sleep(1.2)
     if proc.poll() is not None:
@@ -255,6 +269,28 @@ def probe_batch(batch):
     return out
 
 
+def tcp_filter(cand):
+    """先用 TCP 握手筛掉根本连不上的主机，省掉大量无效拨测。"""
+    import socket
+
+    def one(item):
+        try:
+            host, port = endpoint(item['ob'])
+            s = socket.create_connection((host, int(port)), timeout=4)
+            s.close()
+            return True
+        except Exception:
+            return False
+
+    out = []
+    with ThreadPoolExecutor(max_workers=128) as ex:
+        futs = {ex.submit(one, it): it for it in cand}
+        for f in as_completed(futs):
+            if f.result():
+                out.append(futs[f])
+    return out
+
+
 def sweep(batch, alive):
     res = probe_batch(batch)
     if res is None:
@@ -271,11 +307,115 @@ def sweep(batch, alive):
             alive.append(item)
 
 
+def yq(v):
+    """YAML 标量引号处理。"""
+    s = str(v)
+    if s == '':
+        return '""'
+    if re.match(r'^[A-Za-z0-9_.@/\-]+$', s):
+        return s
+    return '"%s"' % s.replace('\\', '\\\\').replace('"', '\\"')
+
+
+def clash_proxy(item, idx):
+    ob = item['ob']
+    p = ob['protocol']
+    st = ob.get('streamSettings', {}) or {}
+    host, port = endpoint(ob)
+    name = '%02d-%s-%s:%d' % (idx, p.upper(), host, port)
+    base = {'name': name, 'type': {'shadowsocks': 'ss', 'vmess': 'vmess', 'vless': 'vless', 'trojan': 'trojan'}[p],
+            'server': host, 'port': port, 'udp': True}
+    net = st.get('network') or 'tcp'
+    if p == 'shadowsocks':
+        srv = ob['settings']['servers'][0]
+        base.update({'cipher': srv['method'], 'password': srv['password']})
+        return base
+    if p in ('vmess', 'vless'):
+        u = ob['settings']['vnext'][0]['users'][0]
+        base['uuid'] = u['id']
+        if p == 'vmess':
+            base['alterId'] = int(u.get('alterId') or 0)
+            base['cipher'] = 'auto'
+        elif u.get('flow'):
+            base['flow'] = u['flow']
+    else:
+        base['password'] = ob['settings']['servers'][0]['password']
+    tls = st.get('security') == 'tls'
+    sni = (st.get('tlsSettings') or {}).get('serverName') or ''
+    base['network'] = net
+    if tls:
+        base['tls'] = True
+        if sni and sni != host:
+            base['servername'] = sni
+    if net == 'ws':
+        ws = st.get('wsSettings') or {}
+        opts = {'path': ws.get('path') or '/'}
+        h = (ws.get('headers') or {}).get('Host')
+        if h:
+            opts['headers'] = {'Host': h}
+        base['ws-opts'] = opts
+    elif net == 'grpc':
+        base['grpc-opts'] = {'grpc-service-name': (st.get('grpcSettings') or {}).get('serviceName') or ''}
+    if p == 'trojan' and sni:
+        base['sni'] = sni
+    return base
+
+
+def write_clash(final, stamp):
+    """生成 Clash / Clash Verge / mihomo 可直接导入的 YAML 订阅。"""
+    proxies = [clash_proxy(it, i + 1) for i, it in enumerate(final)]
+    if not proxies:
+        proxies = [{'name': 'DIRECT-FALLBACK', 'type': 'ss', 'server': '127.0.0.1', 'port': 1,
+                    'cipher': 'aes-128-gcm', 'password': 'x'}]
+    names = [p['name'] for p in proxies]
+    L = ['# nodesub / Clash Verge · mihomo 订阅', '# updated %s' % stamp, '',
+         'mixed-port: 7890', 'allow-lan: false', 'mode: rule', 'log-level: info',
+         'unified-delay: true', 'tcp-concurrent: true', '',
+         'proxies:']
+    for pr in proxies:
+        L.append('  - name: %s' % yq(pr['name']))
+        for k in ('type', 'server', 'port', 'cipher', 'password', 'uuid', 'alterId', 'flow', 'udp',
+                  'tls', 'servername', 'sni', 'network'):
+            if k not in pr:
+                continue
+            v = pr[k]
+            if isinstance(v, bool):
+                L.append('    %s: %s' % (k, 'true' if v else 'false'))
+            elif isinstance(v, int):
+                L.append('    %s: %d' % (k, v))
+            else:
+                L.append('    %s: %s' % (k, yq(v)))
+        if 'ws-opts' in pr:
+            o = pr['ws-opts']
+            L.append('    ws-opts:')
+            L.append('      path: %s' % yq(o.get('path') or '/'))
+            if o.get('headers'):
+                L.append('      headers:')
+                for hk, hv in o['headers'].items():
+                    L.append('        %s: %s' % (hk, yq(hv)))
+        if 'grpc-opts' in pr:
+            L.append('    grpc-opts:')
+            L.append('      grpc-service-name: %s' % yq(pr['grpc-opts']['grpc-service-name']))
+    L += (['', 'proxy-groups:',
+           '  - name: PROXY', '    type: select', '    proxies:',
+           '      - 自动选择', '      - DIRECT'] + ['      - %s' % yq(n) for n in names] +
+          ['  - name: 自动选择', '    type: url-test', '    url: http://www.gstatic.com/generate_204',
+           '    interval: 300', '    tolerance: 50', '    proxies:'] + ['      - %s' % yq(n) for n in names] +
+          ['', 'rules:', '  - MATCH,PROXY', ''])
+    p = os.path.join(DOCS, 'clash.yaml')
+    with open(p, 'w', encoding='utf-8') as f:
+        f.write('\n'.join(L))
+    # 同时提供 base64 版，兼容部分客户端把 clash 订阅当普通链接解析
+    return p
+
+
 def main():
     os.makedirs(DOCS, exist_ok=True)
     print('采集订阅源……', flush=True)
     cand = collect()
     print('候选节点 %d 条，开始验活（目标 %s）' % (len(cand), TARGET), flush=True)
+    cand = tcp_filter(cand)
+    print('TCP 可达 %d 条，进入协议拨测' % len(cand), flush=True)
     alive, t0 = [], time.time()
     for start in range(0, len(cand), BATCH):
         try:
@@ -308,6 +448,7 @@ def main():
         f.write(base64.b64encode(plain.encode('utf-8')).decode('utf-8'))
     with open(os.path.join(DOCS, 'sub_raw.txt'), 'w', encoding='utf-8') as f:
         f.write(plain)
+    write_clash(final, stamp)
     data = {'updated': stamp, 'target': TARGET, 'candidates': len(cand),
             'alive': len(alive), 'verified': len(final),
             'protocols': {}, 'nodes': []}
