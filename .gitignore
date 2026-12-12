@@ -2,3 +2,5 @@ xray/
 .cache/
 __pycache__/
 *.log
+gh*.log
+gh*.err
