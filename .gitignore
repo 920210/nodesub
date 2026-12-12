@@ -4,3 +4,5 @@ __pycache__/
 *.log
 gh*.log
 gh*.err
+collect.log
+remote_nodes.txt
