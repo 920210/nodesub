@@ -230,6 +230,7 @@ def probe_batch(batch):
     proc = subprocess.Popen([XRAY, '-c', path], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     time.sleep(1.2)
     if proc.poll() is not None:
+        print('  ! xray config rejected, splitting (batch=%d)' % len(batch), flush=True)
         return None
 
     def one(j):
