@@ -35,9 +35,16 @@
   <div class="muted" id="updated">加载中……</div>
 
   <div class="card">
+    <div class="muted" style="margin-bottom:6px">Clash Verge / mihomo 订阅（YAML）</div>
+    <div class="row">
+      <input id="clashurl" readonly value="">
+      <button data-copy="clashurl">复制</button>
+      <a id="rawc" href="clash.yaml" target="_blank"><button style="background:#30363d">查看 YAML</button></a>
+    </div>
+    <div class="muted" style="margin:14px 0 6px">v2rayN / v2rayNG / NekoBox 订阅（Base64）</div>
     <div class="row">
       <input id="suburl" readonly value="">
-      <button id="copy">复制订阅链接</button>
+      <button data-copy="suburl">复制</button>
       <a id="raw" href="nodes.txt" target="_blank"><button style="background:#30363d">查看明文</button></a>
     </div>
     <div class="stats">
@@ -59,15 +66,19 @@
 
 <script>
 const subInput = document.getElementById('suburl');
+const clashInput = document.getElementById('clashurl');
 subInput.value = location.origin + '/sub.txt';
+clashInput.value = location.origin + '/clash.yaml';
 
-document.getElementById('copy').onclick = async () => {
-  try { await navigator.clipboard.writeText(subInput.value); }
-  catch (e) { subInput.select(); document.execCommand('copy'); }
-  const b = document.getElementById('copy');
-  const t = b.textContent; b.textContent = '已复制';
-  setTimeout(() => b.textContent = t, 1200);
-};
+document.querySelectorAll('button[data-copy]').forEach(btn => {
+  btn.onclick = async () => {
+    const el = document.getElementById(btn.dataset.copy);
+    try { await navigator.clipboard.writeText(el.value); }
+    catch (e) { el.select(); document.execCommand('copy'); }
+    const t = btn.textContent; btn.textContent = '已复制';
+    setTimeout(() => btn.textContent = t, 1200);
+  };
+});
 
 fetch('data.json?t=' + Date.now()).then(r => r.json()).then(d => {
   document.getElementById('updated').textContent = '最近更新：' + d.updated + ' ｜ 验活目标：' + d.target;
