@@ -1,0 +1,55 @@
+name: collect
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 安装 xray-core
+        run: |
+          curl -sL -o xray.zip https://github.com/XTLS/Xray-core/releases/latest/download/Xray-linux-64.zip
+          mkdir -p xray && unzip -oq xray.zip -d xray && chmod +x xray/xray
+          ./xray/xray version
+
+      - name: 采集 + 验活 + 生成订阅
+        env:
+          XRAY_BIN: ${{ github.workspace }}/xray/xray
+          TEST_TARGET: https://www.gstatic.com/generate_204
+          MAX_TOTAL: "9000"
+          MAX_ALIVE: "300"
+        run: python3 scripts/collect.py
+
+      - name: 展示结果
+        run: ls -lh docs && head -c 400 docs/sub.txt; echo
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

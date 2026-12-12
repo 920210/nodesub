@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>节点订阅 · 自动验活</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 14px/1.6 -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+         background: #0e1116; color: #e6edf3; }
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 28px 18px 60px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  .muted { color: #8b949e; font-size: 13px; }
+  .card { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 16px; margin: 16px 0; }
+  .row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  input { flex: 1 1 420px; min-width: 260px; background: #0d1117; color: #e6edf3;
+          border: 1px solid #30363d; border-radius: 8px; padding: 9px 11px; font-family: ui-monospace, monospace; }
+  button { background: #238636; border: 0; color: #fff; border-radius: 8px; padding: 9px 14px; cursor: pointer; }
+  button:active { background: #1f7a30; }
+  .stats { display: flex; gap: 22px; flex-wrap: wrap; margin-top: 6px; }
+  .stat b { font-size: 20px; }
+  table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 13px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #21262d; }
+  th { color: #8b949e; font-weight: 500; }
+  td.mono { font-family: ui-monospace, monospace; }
+  .tag { background: #21262d; border-radius: 6px; padding: 1px 7px; font-size: 12px; }
+  .ok { color: #3fb950; }
+  a { color: #58a6ff; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>节点订阅 · 自动验活</h1>
+  <div class="muted" id="updated">加载中……</div>
+
+  <div class="card">
+    <div class="row">
+      <input id="suburl" readonly value="">
+      <button id="copy">复制订阅链接</button>
+      <a id="raw" href="nodes.txt" target="_blank"><button style="background:#30363d">查看明文</button></a>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="muted">候选</div><b id="cand">-</b></div>
+      <div class="stat"><div class="muted">一次存活</div><b id="alive">-</b></div>
+      <div class="stat"><div class="muted">复检通过</div><b class="ok" id="verified">-</b></div>
+      <div class="stat"><div class="muted">协议</div><b id="proto">-</b></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="muted">复检通过的节点按延迟排序，最多保留最新一批。</div>
+    <table>
+      <thead><tr><th>#</th><th>协议</th><th>地址</th><th>延迟</th></tr></thead>
+      <tbody id="tbody"><tr><td colspan="4" class="muted">等着第一次采集任务跑完……</td></tr></tbody>
+    </table>
+  </div>
+</div>
+
+<script>
+const subInput = document.getElementById('suburl');
+subInput.value = location.origin + '/sub.txt';
+
+document.getElementById('copy').onclick = async () => {
+  try { await navigator.clipboard.writeText(subInput.value); }
+  catch (e) { subInput.select(); document.execCommand('copy'); }
+  const b = document.getElementById('copy');
+  const t = b.textContent; b.textContent = '已复制';
+  setTimeout(() => b.textContent = t, 1200);
+};
+
+fetch('data.json?t=' + Date.now()).then(r => r.json()).then(d => {
+  document.getElementById('updated').textContent = '最近更新：' + d.updated + ' ｜ 验活目标：' + d.target;
+  document.getElementById('cand').textContent = d.candidates;
+  document.getElementById('alive').textContent = d.alive;
+  document.getElementById('verified').textContent = d.verified;
+  document.getElementById('proto').textContent = Object.entries(d.protocols || {}).map(([k, v]) => k + ' ' + v).join(' · ') || '-';
+  const rows = (d.nodes || []).map((n, i) => `
+    <tr><td>${i + 1}</td><td><span class="tag">${n.protocol}</span></td>
+    <td class="mono">${n.host}:${n.port}</td><td>${n.latency} ms</td></tr>`).join('');
+  if (rows) document.getElementById('tbody').innerHTML = rows;
+}).catch(() => {
+  document.getElementById('updated').textContent = '还没生成数据，先去 Actions 手动跑一次 collect。';
+});
+</script>
+</body>
+</html>
