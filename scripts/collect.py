@@ -3,6 +3,7 @@
 import base64
 import json
 import os
+import random
 import re
 import subprocess
 import sys
@@ -26,9 +27,9 @@ OK_CODES = {'200', '204', '301', '302', '403'}
 
 METHODS = {
     'aes-256-gcm', 'aes-128-gcm', 'chacha20-ietf-poly1305', 'chacha20-poly1305', 'xchacha20-ietf-poly1305',
-    '2022-blake3-aes-128-gcm', '2022-blake3-aes-256-gcm', '2022-blake3-chacha20-poly1305',
     'aes-128-ctr', 'aes-192-ctr', 'aes-256-ctr', 'aes-128-cfb', 'aes-256-cfb',
 }
+NETS = {'tcp', 'ws', 'grpc'}
 
 
 def b64d(s):
@@ -121,6 +122,11 @@ def endpoint(ob):
 
 def valid(ob):
     try:
+        st = ob.get('streamSettings', {})
+        if st.get('network') not in NETS:
+            return False
+        if st.get('security') == 'reality':
+            return False
         if ob['protocol'] == 'shadowsocks':
             srv = ob['settings']['servers'][0]
             return srv['method'] in METHODS and bool(srv.get('password')) and 0 < int(srv['port']) < 65536
@@ -202,8 +208,10 @@ def collect():
             cand.append({'uri': uri, 'ob': ob, 'source': src})
             got += 1
         print('  %s -> +%d (total %d)' % (src.split('/')[-1] or src, got, len(cand)), flush=True)
-        if len(cand) >= MAX_TOTAL:
+        if len(cand) >= MAX_TOTAL * 3:
             break
+    random.seed(7)
+    random.shuffle(cand)
     return cand[:MAX_TOTAL]
 
 
