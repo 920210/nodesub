@@ -9,10 +9,13 @@
    "tag": "PROXY",
    "outbounds": [
     "AUTO",
-    "01 US VM 172.64.145.93 3615ms",
-    "02 US VM 104.16.6.70 3760ms",
-    "03 IT SS 202.50.253.36 819ms",
-    "04 IT SS 202.50.253.45 900ms",
+    "01 US VM 104.16.6.70 999ms",
+    "02 US VM 172.64.145.93 3529ms",
+    "03 IT SS 202.50.253.45 794ms",
+    "04 IT SS 202.50.253.99 815ms",
+    "05 IT SS 202.50.253.36 999ms",
+    "06 XX TJ sclass-c2.catcat321.com 1235ms",
+    "07 XX VM riality-germany4-cc.gamelip.ir 2590ms",
     "direct"
    ],
    "default": "AUTO"
@@ -21,10 +24,13 @@
    "type": "urltest",
    "tag": "AUTO",
    "outbounds": [
-    "01 US VM 172.64.145.93 3615ms",
-    "02 US VM 104.16.6.70 3760ms",
-    "03 IT SS 202.50.253.36 819ms",
-    "04 IT SS 202.50.253.45 900ms"
+    "01 US VM 104.16.6.70 999ms",
+    "02 US VM 172.64.145.93 3529ms",
+    "03 IT SS 202.50.253.45 794ms",
+    "04 IT SS 202.50.253.99 815ms",
+    "05 IT SS 202.50.253.36 999ms",
+    "06 XX TJ sclass-c2.catcat321.com 1235ms",
+    "07 XX VM riality-germany4-cc.gamelip.ir 2590ms"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": "10m",
@@ -32,7 +38,31 @@
   },
   {
    "type": "vmess",
-   "tag": "01 US VM 172.64.145.93 3615ms",
+   "tag": "01 US VM 104.16.6.70 999ms",
+   "server": "104.16.6.70",
+   "server_port": 443,
+   "uuid": "6a89a215-22bf-4bd7-9642-b95b2e09583a",
+   "security": "auto",
+   "alter_id": 0,
+   "transport": {
+    "type": "ws",
+    "path": "/hls/cctv5phd.m3u8",
+    "headers": {
+     "Host": "guanwang.awsno.com"
+    }
+   },
+   "tls": {
+    "enabled": true,
+    "server_name": "guanwang.awsno.com",
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    }
+   }
+  },
+  {
+   "type": "vmess",
+   "tag": "02 US VM 172.64.145.93 3529ms",
    "server": "172.64.145.93",
    "server_port": 443,
    "uuid": "6a89a215-22bf-4bd7-9642-b95b2e09583a",
@@ -56,23 +86,38 @@
    }
   },
   {
-   "type": "vmess",
-   "tag": "02 US VM 104.16.6.70 3760ms",
-   "server": "104.16.6.70",
-   "server_port": 443,
-   "uuid": "6a89a215-22bf-4bd7-9642-b95b2e09583a",
-   "security": "auto",
-   "alter_id": 0,
-   "transport": {
-    "type": "ws",
-    "path": "/hls/cctv5phd.m3u8",
-    "headers": {
-     "Host": "guanwang.awsno.com"
-    }
-   },
+   "type": "shadowsocks",
+   "tag": "03 IT SS 202.50.253.45 794ms",
+   "server": "202.50.253.45",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "04 IT SS 202.50.253.99 815ms",
+   "server": "202.50.253.99",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "05 IT SS 202.50.253.36 999ms",
+   "server": "202.50.253.36",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "trojan",
+   "tag": "06 XX TJ sclass-c2.catcat321.com 1235ms",
+   "server": "sclass-c2.catcat321.com",
+   "server_port": 20003,
+   "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
    "tls": {
     "enabled": true,
-    "server_name": "guanwang.awsno.com",
+    "server_name": "hk.catxstar.com",
     "utls": {
      "enabled": true,
      "fingerprint": "chrome"
@@ -80,20 +125,13 @@
    }
   },
   {
-   "type": "shadowsocks",
-   "tag": "03 IT SS 202.50.253.36 819ms",
-   "server": "202.50.253.36",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "04 IT SS 202.50.253.45 900ms",
-   "server": "202.50.253.45",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+   "type": "vmess",
+   "tag": "07 XX VM riality-germany4-cc.gamelip.ir 2590ms",
+   "server": "riality-germany4-cc.gamelip.ir",
+   "server_port": 110,
+   "uuid": "4ee7fb31-f719-42ef-86c2-f482b701e53d",
+   "security": "auto",
+   "alter_id": 0
   },
   {
    "type": "direct",
