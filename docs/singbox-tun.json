@@ -107,7 +107,10 @@
  "inbounds": [
   {
    "type": "tun",
-   "tag": "tun-in"
+   "tag": "tun-in",
+   "address": [
+    "172.19.0.1/30"
+   ]
   }
  ]
 }
