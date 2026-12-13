@@ -1,0 +1,113 @@
+{
+ "log": {
+  "level": "info",
+  "timestamp": true
+ },
+ "outbounds": [
+  {
+   "type": "selector",
+   "tag": "PROXY",
+   "outbounds": [
+    "AUTO",
+    "01 SS 202.50.253.54 833ms",
+    "02 SS 202.50.253.27 1169ms",
+    "03 SS 202.50.253.45 1197ms",
+    "04 SS 202.50.253.81 1892ms",
+    "05 VM 172.64.145.93 2893ms",
+    "06 SS 202.50.253.36 2965ms",
+    "direct"
+   ],
+   "default": "AUTO"
+  },
+  {
+   "type": "urltest",
+   "tag": "AUTO",
+   "outbounds": [
+    "01 SS 202.50.253.54 833ms",
+    "02 SS 202.50.253.27 1169ms",
+    "03 SS 202.50.253.45 1197ms",
+    "04 SS 202.50.253.81 1892ms",
+    "05 VM 172.64.145.93 2893ms",
+    "06 SS 202.50.253.36 2965ms"
+   ],
+   "url": "https://www.gstatic.com/generate_204",
+   "interval": "10m",
+   "tolerance": 50
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "01 SS 202.50.253.54 833ms",
+   "server": "202.50.253.54",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "02 SS 202.50.253.27 1169ms",
+   "server": "202.50.253.27",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "03 SS 202.50.253.45 1197ms",
+   "server": "202.50.253.45",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "04 SS 202.50.253.81 1892ms",
+   "server": "202.50.253.81",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "vmess",
+   "tag": "05 VM 172.64.145.93 2893ms",
+   "server": "172.64.145.93",
+   "server_port": 443,
+   "uuid": "6a89a215-22bf-4bd7-9642-b95b2e09583a",
+   "security": "auto",
+   "alter_id": 64,
+   "transport": {
+    "type": "ws",
+    "path": "/hls/cctv5phd.m3u8",
+    "headers": {
+     "Host": "guanwang.awsno.com"
+    }
+   },
+   "tls": {
+    "enabled": true,
+    "server_name": "guanwang.awsno.com",
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    },
+    "insecure": true
+   }
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "06 SS 202.50.253.36 2965ms",
+   "server": "202.50.253.36",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "direct",
+   "tag": "direct"
+  }
+ ],
+ "inbounds": [
+  {
+   "type": "tun",
+   "tag": "tun-in"
+  }
+ ]
+}
