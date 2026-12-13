@@ -1,5 +1,5 @@
 # nodesub / Clash Verge · mihomo 订阅
-# updated 2026-12-13 16:50:51 UTC
+# updated 2026-12-13 16:59:59 UTC
 
 mixed-port: 7890
 allow-lan: false
@@ -9,81 +9,7 @@ unified-delay: true
 tcp-concurrent: true
 
 proxies:
-  - name: "01-US-VLESS-135.84.74.152:443"
-    type: vless
-    server: 135.84.74.152
-    port: 443
-    uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
-    udp: true
-    tls: true
-    servername: sni.111000.dynv6.net
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: sni.111000.dynv6.net
-  - name: "02-CA-VMESS-104.20.156.248:443"
-    type: vmess
-    server: 104.20.156.248
-    port: 443
-    cipher: auto
-    uuid: 824c58b1-65ba-4680-a609-663a000dbb92
-    alterId: 0
-    udp: true
-    tls: true
-    network: ws
-    ws-opts:
-      path: /wss13889
-      headers:
-        Host: 104.20.156.248
-  - name: "03-US-VLESS-104.194.145.26:35546"
-    type: vless
-    server: 104.194.145.26
-    port: 35546
-    uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
-    udp: true
-    network: tcp
-  - name: "04-US-VMESS-172.64.145.93:443"
-    type: vmess
-    server: 172.64.145.93
-    port: 443
-    cipher: auto
-    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-    alterId: 64
-    udp: true
-    tls: true
-    servername: guanwang.awsno.com
-    network: ws
-    ws-opts:
-      path: /hls/cctv5phd.m3u8
-      headers:
-        Host: guanwang.awsno.com
-  - name: "05-US-TROJAN-66.81.247.230:2096"
-    type: trojan
-    server: 66.81.247.230
-    port: 2096
-    password: Aimer
-    udp: true
-    tls: true
-    servername: epmf.ambercc.filegear-sg.me
-    sni: epmf.ambercc.filegear-sg.me
-    network: tcp
-  - name: "06-US-VMESS-104.25.0.1:443"
-    type: vmess
-    server: 104.25.0.1
-    port: 443
-    cipher: auto
-    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-    alterId: 0
-    udp: true
-    tls: true
-    servername: guanwang.awsno.com
-    network: ws
-    ws-opts:
-      path: /hls/cctv5phd.m3u8
-      headers:
-        Host: guanwang.awsno.com
-  - name: "07-US-VMESS-104.16.6.70:443"
+  - name: "01-US-VMESS-104.16.6.70:443"
     type: vmess
     server: 104.16.6.70
     port: 443
@@ -98,7 +24,37 @@ proxies:
       path: /hls/cctv5phd.m3u8
       headers:
         Host: guanwang.awsno.com
-  - name: "08-US-VLESS-104.26.14.111:2083"
+  - name: "02-US-VMESS-172.64.145.93:443"
+    type: vmess
+    server: 172.64.145.93
+    port: 443
+    cipher: auto
+    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    alterId: 64
+    udp: true
+    tls: true
+    servername: guanwang.awsno.com
+    network: ws
+    ws-opts:
+      path: /hls/cctv5phd.m3u8
+      headers:
+        Host: guanwang.awsno.com
+  - name: "03-US-VMESS-104.25.0.1:443"
+    type: vmess
+    server: 104.25.0.1
+    port: 443
+    cipher: auto
+    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    alterId: 0
+    udp: true
+    tls: true
+    servername: guanwang.awsno.com
+    network: ws
+    ws-opts:
+      path: /hls/cctv5phd.m3u8
+      headers:
+        Host: guanwang.awsno.com
+  - name: "04-US-VLESS-104.26.14.111:2083"
     type: vless
     server: 104.26.14.111
     port: 2083
@@ -111,7 +67,21 @@ proxies:
       path: /
       headers:
         Host: site.check-looks.space
-  - name: "09-SG-TROJAN-sclass-c2.catcat321.com:20003"
+  - name: "05-IT-SHADOWSOCKS-202.50.253.99:19999"
+    type: ss
+    server: 202.50.253.99
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "06-IT-SHADOWSOCKS-202.50.253.36:19999"
+    type: ss
+    server: 202.50.253.36
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "07-SG-TROJAN-sclass-c2.catcat321.com:20003"
     type: trojan
     server: sclass-c2.catcat321.com
     port: 20003
@@ -121,36 +91,13 @@ proxies:
     servername: hk.catxstar.com
     sni: hk.catxstar.com
     network: tcp
-  - name: "10-IT-SHADOWSOCKS-202.50.253.36:19999"
-    type: ss
-    server: 202.50.253.36
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "11-IT-SHADOWSOCKS-202.50.253.99:19999"
-    type: ss
-    server: 202.50.253.99
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "12-IT-SHADOWSOCKS-202.50.253.45:19999"
+  - name: "08-IT-SHADOWSOCKS-202.50.253.45:19999"
     type: ss
     server: 202.50.253.45
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "13-DE-VMESS-riality-germany4-cc.gamelip.ir:110"
-    type: vmess
-    server: riality-germany4-cc.gamelip.ir
-    port: 110
-    cipher: auto
-    uuid: 4ee7fb31-f719-42ef-86c2-f482b701e53d
-    alterId: 0
-    udp: true
-    network: tcp
 
 proxy-groups:
   - name: PROXY
@@ -158,38 +105,28 @@ proxy-groups:
     proxies:
       - 自动选择
       - DIRECT
-      - "01-US-VLESS-135.84.74.152:443"
-      - "02-CA-VMESS-104.20.156.248:443"
-      - "03-US-VLESS-104.194.145.26:35546"
-      - "04-US-VMESS-172.64.145.93:443"
-      - "05-US-TROJAN-66.81.247.230:2096"
-      - "06-US-VMESS-104.25.0.1:443"
-      - "07-US-VMESS-104.16.6.70:443"
-      - "08-US-VLESS-104.26.14.111:2083"
-      - "09-SG-TROJAN-sclass-c2.catcat321.com:20003"
-      - "10-IT-SHADOWSOCKS-202.50.253.36:19999"
-      - "11-IT-SHADOWSOCKS-202.50.253.99:19999"
-      - "12-IT-SHADOWSOCKS-202.50.253.45:19999"
-      - "13-DE-VMESS-riality-germany4-cc.gamelip.ir:110"
+      - "01-US-VMESS-104.16.6.70:443"
+      - "02-US-VMESS-172.64.145.93:443"
+      - "03-US-VMESS-104.25.0.1:443"
+      - "04-US-VLESS-104.26.14.111:2083"
+      - "05-IT-SHADOWSOCKS-202.50.253.99:19999"
+      - "06-IT-SHADOWSOCKS-202.50.253.36:19999"
+      - "07-SG-TROJAN-sclass-c2.catcat321.com:20003"
+      - "08-IT-SHADOWSOCKS-202.50.253.45:19999"
   - name: 自动选择
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
     proxies:
-      - "01-US-VLESS-135.84.74.152:443"
-      - "02-CA-VMESS-104.20.156.248:443"
-      - "03-US-VLESS-104.194.145.26:35546"
-      - "04-US-VMESS-172.64.145.93:443"
-      - "05-US-TROJAN-66.81.247.230:2096"
-      - "06-US-VMESS-104.25.0.1:443"
-      - "07-US-VMESS-104.16.6.70:443"
-      - "08-US-VLESS-104.26.14.111:2083"
-      - "09-SG-TROJAN-sclass-c2.catcat321.com:20003"
-      - "10-IT-SHADOWSOCKS-202.50.253.36:19999"
-      - "11-IT-SHADOWSOCKS-202.50.253.99:19999"
-      - "12-IT-SHADOWSOCKS-202.50.253.45:19999"
-      - "13-DE-VMESS-riality-germany4-cc.gamelip.ir:110"
+      - "01-US-VMESS-104.16.6.70:443"
+      - "02-US-VMESS-172.64.145.93:443"
+      - "03-US-VMESS-104.25.0.1:443"
+      - "04-US-VLESS-104.26.14.111:2083"
+      - "05-IT-SHADOWSOCKS-202.50.253.99:19999"
+      - "06-IT-SHADOWSOCKS-202.50.253.36:19999"
+      - "07-SG-TROJAN-sclass-c2.catcat321.com:20003"
+      - "08-IT-SHADOWSOCKS-202.50.253.45:19999"
 
 rules:
   - MATCH,PROXY
