@@ -104,6 +104,9 @@
    "tag": "direct"
   }
  ],
+ "route": {
+  "final": "PROXY"
+ },
  "inbounds": [
   {
    "type": "tun",
