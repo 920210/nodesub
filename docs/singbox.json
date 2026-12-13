@@ -9,19 +9,14 @@
    "tag": "PROXY",
    "outbounds": [
     "AUTO",
-    "01 US VL 135.84.74.152 1566ms",
-    "02 CA VM 104.20.156.248 1639ms",
-    "03 US VL 104.194.145.26 2888ms",
-    "04 US VM 172.64.145.93 3089ms",
-    "05 US TJ 66.81.247.230 3291ms",
-    "06 US VM 104.25.0.1 3372ms",
-    "07 US VM 104.16.6.70 3424ms",
-    "08 US VL 104.26.14.111 4616ms",
-    "09 SG TJ sclass-c2.catcat321.com 1528ms",
-    "10 IT SS 202.50.253.36 1790ms",
-    "11 IT SS 202.50.253.99 1899ms",
-    "12 IT SS 202.50.253.45 2231ms",
-    "13 DE VM riality-germany4-cc.gamelip.ir 2590ms",
+    "01 US VM 104.16.6.70 2196ms",
+    "02 US VM 172.64.145.93 3088ms",
+    "03 US VM 104.25.0.1 5434ms",
+    "04 US VL 104.26.14.111 6707ms",
+    "05 IT SS 202.50.253.99 762ms",
+    "06 IT SS 202.50.253.36 789ms",
+    "07 SG TJ sclass-c2.catcat321.com 1012ms",
+    "08 IT SS 202.50.253.45 2194ms",
     "direct"
    ],
    "default": "AUTO"
@@ -30,78 +25,46 @@
    "type": "urltest",
    "tag": "AUTO",
    "outbounds": [
-    "01 US VL 135.84.74.152 1566ms",
-    "02 CA VM 104.20.156.248 1639ms",
-    "03 US VL 104.194.145.26 2888ms",
-    "04 US VM 172.64.145.93 3089ms",
-    "05 US TJ 66.81.247.230 3291ms",
-    "06 US VM 104.25.0.1 3372ms",
-    "07 US VM 104.16.6.70 3424ms",
-    "08 US VL 104.26.14.111 4616ms",
-    "09 SG TJ sclass-c2.catcat321.com 1528ms",
-    "10 IT SS 202.50.253.36 1790ms",
-    "11 IT SS 202.50.253.99 1899ms",
-    "12 IT SS 202.50.253.45 2231ms",
-    "13 DE VM riality-germany4-cc.gamelip.ir 2590ms"
+    "01 US VM 104.16.6.70 2196ms",
+    "02 US VM 172.64.145.93 3088ms",
+    "03 US VM 104.25.0.1 5434ms",
+    "04 US VL 104.26.14.111 6707ms",
+    "05 IT SS 202.50.253.99 762ms",
+    "06 IT SS 202.50.253.36 789ms",
+    "07 SG TJ sclass-c2.catcat321.com 1012ms",
+    "08 IT SS 202.50.253.45 2194ms"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": "10m",
    "tolerance": 50
   },
   {
-   "type": "vless",
-   "tag": "01 US VL 135.84.74.152 1566ms",
-   "server": "135.84.74.152",
-   "server_port": 443,
-   "uuid": "6202b230-417c-4d8e-b624-0f71afa9c75d",
-   "tls": {
-    "enabled": true,
-    "server_name": "sni.111000.dynv6.net",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    }
-   },
-   "transport": {
-    "type": "ws",
-    "path": "/",
-    "headers": {
-     "Host": "sni.111000.dynv6.net"
-    }
-   }
-  },
-  {
    "type": "vmess",
-   "tag": "02 CA VM 104.20.156.248 1639ms",
-   "server": "104.20.156.248",
+   "tag": "01 US VM 104.16.6.70 2196ms",
+   "server": "104.16.6.70",
    "server_port": 443,
-   "uuid": "824c58b1-65ba-4680-a609-663a000dbb92",
+   "uuid": "6a89a215-22bf-4bd7-9642-b95b2e09583a",
    "security": "auto",
    "alter_id": 0,
    "transport": {
     "type": "ws",
-    "path": "/wss13889"
+    "path": "/hls/cctv5phd.m3u8",
+    "headers": {
+     "Host": "guanwang.awsno.com"
+    }
    },
    "tls": {
     "enabled": true,
-    "server_name": "104.20.156.248",
+    "server_name": "guanwang.awsno.com",
     "utls": {
      "enabled": true,
      "fingerprint": "chrome"
-    },
-    "insecure": true
+    }
    }
   },
   {
-   "type": "vless",
-   "tag": "03 US VL 104.194.145.26 2888ms",
-   "server": "104.194.145.26",
-   "server_port": 35546,
-   "uuid": "9cb270cb-c2c2-4a1b-bd89-6da68541f51f"
-  },
-  {
    "type": "vmess",
-   "tag": "04 US VM 172.64.145.93 3089ms",
+   "tag": "02 US VM 172.64.145.93 3088ms",
    "server": "172.64.145.93",
    "server_port": 443,
    "uuid": "6a89a215-22bf-4bd7-9642-b95b2e09583a",
@@ -125,23 +88,8 @@
    }
   },
   {
-   "type": "trojan",
-   "tag": "05 US TJ 66.81.247.230 3291ms",
-   "server": "66.81.247.230",
-   "server_port": 2096,
-   "password": "Aimer",
-   "tls": {
-    "enabled": true,
-    "server_name": "epmf.ambercc.filegear-sg.me",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    }
-   }
-  },
-  {
    "type": "vmess",
-   "tag": "06 US VM 104.25.0.1 3372ms",
+   "tag": "03 US VM 104.25.0.1 5434ms",
    "server": "104.25.0.1",
    "server_port": 443,
    "uuid": "6a89a215-22bf-4bd7-9642-b95b2e09583a",
@@ -164,32 +112,8 @@
    }
   },
   {
-   "type": "vmess",
-   "tag": "07 US VM 104.16.6.70 3424ms",
-   "server": "104.16.6.70",
-   "server_port": 443,
-   "uuid": "6a89a215-22bf-4bd7-9642-b95b2e09583a",
-   "security": "auto",
-   "alter_id": 0,
-   "transport": {
-    "type": "ws",
-    "path": "/hls/cctv5phd.m3u8",
-    "headers": {
-     "Host": "guanwang.awsno.com"
-    }
-   },
-   "tls": {
-    "enabled": true,
-    "server_name": "guanwang.awsno.com",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    }
-   }
-  },
-  {
    "type": "vless",
-   "tag": "08 US VL 104.26.14.111 4616ms",
+   "tag": "04 US VL 104.26.14.111 6707ms",
    "server": "104.26.14.111",
    "server_port": 2083,
    "uuid": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
@@ -210,8 +134,24 @@
    }
   },
   {
+   "type": "shadowsocks",
+   "tag": "05 IT SS 202.50.253.99 762ms",
+   "server": "202.50.253.99",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "06 IT SS 202.50.253.36 789ms",
+   "server": "202.50.253.36",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
    "type": "trojan",
-   "tag": "09 SG TJ sclass-c2.catcat321.com 1528ms",
+   "tag": "07 SG TJ sclass-c2.catcat321.com 1012ms",
    "server": "sclass-c2.catcat321.com",
    "server_port": 20003,
    "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
@@ -226,36 +166,11 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "10 IT SS 202.50.253.36 1790ms",
-   "server": "202.50.253.36",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "11 IT SS 202.50.253.99 1899ms",
-   "server": "202.50.253.99",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "12 IT SS 202.50.253.45 2231ms",
+   "tag": "08 IT SS 202.50.253.45 2194ms",
    "server": "202.50.253.45",
    "server_port": 19999,
    "method": "aes-256-gcm",
    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "type": "vmess",
-   "tag": "13 DE VM riality-germany4-cc.gamelip.ir 2590ms",
-   "server": "riality-germany4-cc.gamelip.ir",
-   "server_port": 110,
-   "uuid": "4ee7fb31-f719-42ef-86c2-f482b701e53d",
-   "security": "auto",
-   "alter_id": 0
   },
   {
    "type": "direct",
