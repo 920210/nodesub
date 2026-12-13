@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-12 15:42:52 UTC",
+ "updated": "2026-12-13 03:43:13 UTC",
  "target": "https://www.gstatic.com/generate_204",
- "candidates": 2716,
+ "candidates": 3000,
  "alive": 2,
  "verified": 2,
  "protocols": {
@@ -12,14 +12,14 @@
    "protocol": "shadowsocks",
    "host": "202.50.253.45",
    "port": 19999,
-   "latency": 1574,
+   "latency": 999,
    "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.45:19999#🇮🇹 Join+Telegram:@Farah_VPN 🇮🇹"
   },
   {
    "protocol": "shadowsocks",
    "host": "202.50.253.54",
    "port": 19999,
-   "latency": 1888,
+   "latency": 999,
    "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.54:19999#@vpnsal"
   }
  ]
