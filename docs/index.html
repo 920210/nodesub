@@ -47,6 +47,12 @@
       <button data-copy="suburl">复制</button>
       <a id="raw" href="nodes.txt" target="_blank"><button style="background:#30363d">查看明文</button></a>
     </div>
+    <div class="muted" style="margin:14px 0 6px">sing-box / SFA / SFI / SFM 订阅（JSON）</div>
+    <div class="row">
+      <input id="singurl" readonly value="">
+      <button data-copy="singurl">复制</button>
+      <a id="raws" href="singbox.json" target="_blank"><button style="background:#30363d">查看 JSON</button></a>
+    </div>
     <div class="stats">
       <div class="stat"><div class="muted">候选</div><b id="cand">-</b></div>
       <div class="stat"><div class="muted">一次存活</div><b id="alive">-</b></div>
@@ -69,6 +75,7 @@ const subInput = document.getElementById('suburl');
 const clashInput = document.getElementById('clashurl');
 subInput.value = location.origin + '/sub.txt';
 clashInput.value = location.origin + '/clash.yaml';
+document.getElementById('singurl').value = location.origin + '/singbox.json';
 
 document.querySelectorAll('button[data-copy]').forEach(btn => {
   btn.onclick = async () => {
