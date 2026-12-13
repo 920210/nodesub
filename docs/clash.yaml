@@ -1,5 +1,5 @@
 # nodesub / Clash Verge · mihomo 订阅
-# updated 2026-12-13 04:32:34 UTC
+# updated 2026-12-13 04:31:34 UTC
 
 mixed-port: 7890
 allow-lan: false
@@ -9,9 +9,9 @@ unified-delay: true
 tcp-concurrent: true
 
 proxies:
-  - name: "01-SHADOWSOCKS-202.50.253.63:19999"
+  - name: "01-SHADOWSOCKS-202.50.253.81:19999"
     type: ss
-    server: 202.50.253.63
+    server: 202.50.253.81
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -23,9 +23,9 @@ proxies:
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "03-SHADOWSOCKS-202.50.253.18:19999"
+  - name: "03-SHADOWSOCKS-202.50.253.63:19999"
     type: ss
-    server: 202.50.253.18
+    server: 202.50.253.63
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -37,54 +37,56 @@ proxies:
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "05-SHADOWSOCKS-202.50.253.81:19999"
+  - name: "05-SHADOWSOCKS-202.50.253.18:19999"
     type: ss
-    server: 202.50.253.81
+    server: 202.50.253.18
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "06-SHADOWSOCKS-202.50.253.54:19999"
-    type: ss
-    server: 202.50.253.54
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "07-SHADOWSOCKS-202.50.253.36:19999"
-    type: ss
-    server: 202.50.253.36
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "08-SHADOWSOCKS-202.50.253.45:19999"
-    type: ss
-    server: 202.50.253.45
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "09-VLESS-104.17.145.145:2083"
-    type: vless
-    server: 104.17.145.145
-    port: 2083
-    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-    udp: true
-    tls: true
-    servername: site.check-looks.space
-    network: ws
-    ws-opts:
-      path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560"
-      headers:
-        Host: site.check-looks.space
-  - name: "10-SHADOWSOCKS-202.50.253.27:19999"
+  - name: "06-SHADOWSOCKS-202.50.253.27:19999"
     type: ss
     server: 202.50.253.27
     port: 19999
     cipher: aes-256-gcm
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
+  - name: "07-SHADOWSOCKS-202.50.253.45:19999"
+    type: ss
+    server: 202.50.253.45
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "08-SHADOWSOCKS-202.50.253.36:19999"
+    type: ss
+    server: 202.50.253.36
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "09-SHADOWSOCKS-202.50.253.54:19999"
+    type: ss
+    server: 202.50.253.54
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "10-VMESS-172.64.145.93:443"
+    type: vmess
+    server: 172.64.145.93
+    port: 443
+    cipher: auto
+    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    alterId: 64
+    udp: true
+    tls: true
+    servername: guanwang.awsno.com
+    network: ws
+    ws-opts:
+      path: /hls/cctv5phd.m3u8
+      headers:
+        Host: guanwang.awsno.com
 
 proxy-groups:
   - name: PROXY
@@ -92,32 +94,32 @@ proxy-groups:
     proxies:
       - 自动选择
       - DIRECT
-      - "01-SHADOWSOCKS-202.50.253.63:19999"
+      - "01-SHADOWSOCKS-202.50.253.81:19999"
       - "02-SHADOWSOCKS-202.50.253.90:19999"
-      - "03-SHADOWSOCKS-202.50.253.18:19999"
+      - "03-SHADOWSOCKS-202.50.253.63:19999"
       - "04-SHADOWSOCKS-202.50.253.72:19999"
-      - "05-SHADOWSOCKS-202.50.253.81:19999"
-      - "06-SHADOWSOCKS-202.50.253.54:19999"
-      - "07-SHADOWSOCKS-202.50.253.36:19999"
-      - "08-SHADOWSOCKS-202.50.253.45:19999"
-      - "09-VLESS-104.17.145.145:2083"
-      - "10-SHADOWSOCKS-202.50.253.27:19999"
+      - "05-SHADOWSOCKS-202.50.253.18:19999"
+      - "06-SHADOWSOCKS-202.50.253.27:19999"
+      - "07-SHADOWSOCKS-202.50.253.45:19999"
+      - "08-SHADOWSOCKS-202.50.253.36:19999"
+      - "09-SHADOWSOCKS-202.50.253.54:19999"
+      - "10-VMESS-172.64.145.93:443"
   - name: 自动选择
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
     proxies:
-      - "01-SHADOWSOCKS-202.50.253.63:19999"
+      - "01-SHADOWSOCKS-202.50.253.81:19999"
       - "02-SHADOWSOCKS-202.50.253.90:19999"
-      - "03-SHADOWSOCKS-202.50.253.18:19999"
+      - "03-SHADOWSOCKS-202.50.253.63:19999"
       - "04-SHADOWSOCKS-202.50.253.72:19999"
-      - "05-SHADOWSOCKS-202.50.253.81:19999"
-      - "06-SHADOWSOCKS-202.50.253.54:19999"
-      - "07-SHADOWSOCKS-202.50.253.36:19999"
-      - "08-SHADOWSOCKS-202.50.253.45:19999"
-      - "09-VLESS-104.17.145.145:2083"
-      - "10-SHADOWSOCKS-202.50.253.27:19999"
+      - "05-SHADOWSOCKS-202.50.253.18:19999"
+      - "06-SHADOWSOCKS-202.50.253.27:19999"
+      - "07-SHADOWSOCKS-202.50.253.45:19999"
+      - "08-SHADOWSOCKS-202.50.253.36:19999"
+      - "09-SHADOWSOCKS-202.50.253.54:19999"
+      - "10-VMESS-172.64.145.93:443"
 
 rules:
   - MATCH,PROXY
