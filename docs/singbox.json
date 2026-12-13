@@ -1,0 +1,146 @@
+{
+ "log": {
+  "level": "info",
+  "timestamp": true
+ },
+ "outbounds": [
+  {
+   "type": "selector",
+   "tag": "节点选择",
+   "outbounds": [
+    "自动选择",
+    "01 SS 202.50.253.81 733ms",
+    "02 SS 202.50.253.90 774ms",
+    "03 SS 202.50.253.63 787ms",
+    "04 SS 202.50.253.72 827ms",
+    "05 SS 202.50.253.18 832ms",
+    "06 SS 202.50.253.27 887ms",
+    "07 SS 202.50.253.45 1940ms",
+    "08 SS 202.50.253.36 2259ms",
+    "09 SS 202.50.253.54 2394ms",
+    "10 VM 172.64.145.93 5443ms",
+    "direct"
+   ],
+   "default": "自动选择"
+  },
+  {
+   "type": "urltest",
+   "tag": "自动选择",
+   "outbounds": [
+    "01 SS 202.50.253.81 733ms",
+    "02 SS 202.50.253.90 774ms",
+    "03 SS 202.50.253.63 787ms",
+    "04 SS 202.50.253.72 827ms",
+    "05 SS 202.50.253.18 832ms",
+    "06 SS 202.50.253.27 887ms",
+    "07 SS 202.50.253.45 1940ms",
+    "08 SS 202.50.253.36 2259ms",
+    "09 SS 202.50.253.54 2394ms",
+    "10 VM 172.64.145.93 5443ms"
+   ],
+   "url": "https://www.gstatic.com/generate_204",
+   "interval": "10m",
+   "tolerance": 50
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "01 SS 202.50.253.81 733ms",
+   "server": "202.50.253.81",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "02 SS 202.50.253.90 774ms",
+   "server": "202.50.253.90",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "03 SS 202.50.253.63 787ms",
+   "server": "202.50.253.63",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "04 SS 202.50.253.72 827ms",
+   "server": "202.50.253.72",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "05 SS 202.50.253.18 832ms",
+   "server": "202.50.253.18",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "06 SS 202.50.253.27 887ms",
+   "server": "202.50.253.27",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "07 SS 202.50.253.45 1940ms",
+   "server": "202.50.253.45",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "08 SS 202.50.253.36 2259ms",
+   "server": "202.50.253.36",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "09 SS 202.50.253.54 2394ms",
+   "server": "202.50.253.54",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "vmess",
+   "tag": "10 VM 172.64.145.93 5443ms",
+   "server": "172.64.145.93",
+   "server_port": 443,
+   "uuid": "6a89a215-22bf-4bd7-9642-b95b2e09583a",
+   "security": "auto",
+   "alter_id": 64,
+   "transport": {
+    "type": "ws",
+    "path": "/hls/cctv5phd.m3u8",
+    "headers": {
+     "Host": "guanwang.awsno.com"
+    }
+   },
+   "tls": {
+    "enabled": true,
+    "server_name": "guanwang.awsno.com",
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    }
+   }
+  },
+  {
+   "type": "direct",
+   "tag": "direct"
+  }
+ ]
+}
