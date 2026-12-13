@@ -268,7 +268,7 @@ def validate(batch, bad_log):
     return validate(batch[:mid], bad_log) + validate(batch[mid:], bad_log)
 
 
-def probe_batch(batch):
+def probe_batch(batch, workers=None):
     """一个 xray 进程内，每个节点一个 inbound，返回每个节点的 HTTP 状态码。"""
     cfg = {'log': {'loglevel': 'none'}, 'inbounds': [], 'outbounds': [], 'routing': {'rules': []}}
     for j, item in enumerate(batch):
@@ -307,7 +307,7 @@ def probe_batch(batch):
             return '000', 0.0
 
     out = [('000', 0.0)] * len(batch)
-    with ThreadPoolExecutor(max_workers=min(64, len(batch))) as ex:
+    with ThreadPoolExecutor(max_workers=workers or min(64, len(batch))) as ex:
         futs = {ex.submit(one, j): j for j in range(len(batch))}
         for f in as_completed(futs):
             out[futs[f]] = f.result()
@@ -547,7 +547,7 @@ def main():
     second = []
     for start in range(0, min(len(alive), MAX_ALIVE * 2), BATCH):
         chunk = alive[start:start + BATCH]
-        res = probe_batch(chunk)
+        res = probe_batch(chunk, workers=4)
         if res is None:
             continue
         for item, (code, cost) in zip(chunk, res):
