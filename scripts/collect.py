@@ -131,8 +131,16 @@ def valid(ob):
             return srv['method'] in METHODS and bool(srv.get('password')) and 0 < int(srv['port']) < 65536
         if ob['protocol'] in ('vless', 'vmess'):
             v = ob['settings']['vnext'][0]
-            uid = str(v['users'][0].get('id') or '').replace('-', '')
-            return bool(v.get('address')) and 0 < int(v['port']) < 65536 and len(uid) >= 16
+            uid = str(v['users'][0].get('id') or '').strip()
+            if len(uid) == 32 and '-' not in uid:
+                uid = '-'.join([uid[:8], uid[8:12], uid[12:16], uid[16:20], uid[20:]])
+                v['users'][0]['id'] = uid
+            try:
+                import uuid as _uuid
+                _uuid.UUID(uid)
+            except Exception:
+                return False
+            return bool(v.get('address')) and 0 < int(v['port']) < 65536
         srv = ob['settings']['servers'][0]
         return bool(srv.get('address')) and bool(srv.get('password')) and 0 < int(srv['port']) < 65536
     except Exception:
@@ -219,6 +227,45 @@ def collect():
     random.seed(7)
     random.shuffle(cand)
     return cand[:MAX_TOTAL]
+
+
+def build_cfg(batch):
+    cfg = {'log': {'loglevel': 'none'}, 'inbounds': [], 'outbounds': [], 'routing': {'rules': []}}
+    for j, item in enumerate(batch):
+        cfg['inbounds'].append({'listen': '127.0.0.1', 'port': BASE_PORT + j, 'protocol': 'socks',
+                                'settings': {'udp': False}, 'tag': 'in%d' % j})
+        cfg['outbounds'].append(dict(item['ob'], tag='out%d' % j))
+        cfg['routing']['rules'].append({'type': 'field', 'inboundTag': ['in%d' % j], 'outboundTag': 'out%d' % j})
+    cfg['outbounds'].append({'protocol': 'freedom', 'tag': 'direct'})
+    path = os.path.join(tempfile.gettempdir(), 'xr_collect.json')
+    with open(path, 'w', encoding='utf-8') as f:
+        json.dump(cfg, f, ensure_ascii=False)
+    return path
+
+
+def cfg_ok(path):
+    try:
+        r = subprocess.run([XRAY, '-test', '-c', path], capture_output=True, text=True, timeout=25)
+    except Exception:
+        return False, 'test timeout'
+    if r.returncode == 0:
+        return True, ''
+    out = (r.stdout or '') + (r.stderr or '')
+    return False, out.strip().splitlines()[-1][:160] if out.strip() else 'unknown'
+
+
+def validate(batch, bad_log):
+    """只用 -test 递归筛掉会让整批配置失败的问题节点，不启动服务。"""
+    ok, msg = cfg_ok(build_cfg(batch))
+    if ok:
+        return batch
+    if len(batch) == 1:
+        if bad_log is not None:
+            bad_log.append((batch[0].get('uri', '')[:60], msg))
+            print('  x bad node: %s' % msg, flush=True)
+        return []
+    mid = len(batch) // 2
+    return validate(batch[:mid], bad_log) + validate(batch[mid:], bad_log)
 
 
 def probe_batch(batch):
@@ -409,19 +456,76 @@ def write_clash(final, stamp):
     return p
 
 
+def emit(final, cand_count, alive_count, upload=False):
+    """把结果写入 docs/；upload=True 时立刻推到 GitHub（断线也不丢已找到的节点）。"""
+    stamp = time.strftime('%Y-%m-%d %H:%M:%S UTC', time.gmtime())
+    plain = '\n'.join(i['uri'] for i in final) + ('\n' if final else '')
+    with open(os.path.join(DOCS, 'nodes.txt'), 'w', encoding='utf-8') as f:
+        f.write(plain)
+    with open(os.path.join(DOCS, 'sub.txt'), 'w', encoding='utf-8') as f:
+        f.write(base64.b64encode(plain.encode('utf-8')).decode('utf-8'))
+    with open(os.path.join(DOCS, 'sub_raw.txt'), 'w', encoding='utf-8') as f:
+        f.write(plain)
+    write_clash(final, stamp)
+    data = {'updated': stamp, 'target': TARGET, 'candidates': cand_count,
+            'alive': alive_count, 'verified': len(final),
+            'protocols': {}, 'nodes': []}
+    for i in final:
+        p = i['ob']['protocol']
+        data['protocols'][p] = data['protocols'].get(p, 0) + 1
+        try:
+            host, port = endpoint(i['ob'])
+        except Exception:
+            host, port = '', 0
+        data['nodes'].append({'protocol': p, 'host': host, 'port': port,
+                              'latency': i.get('latency', 0), 'uri': i['uri']})
+    with open(os.path.join(DOCS, 'data.json'), 'w', encoding='utf-8') as f:
+        json.dump(data, f, ensure_ascii=False, indent=1)
+    if upload:
+        up = os.path.join(ROOT, 'upload_docs.py')
+        if os.path.exists(up):
+            try:
+                subprocess.run([sys.executable, up], cwd=ROOT, stdout=subprocess.DEVNULL,
+                               stderr=subprocess.DEVNULL, timeout=180)
+            except Exception as e:
+                print('  ! upload failed: %s' % e, flush=True)
+
+
 def main():
     os.makedirs(DOCS, exist_ok=True)
     print('采集订阅源……', flush=True)
     cand = collect()
     print('候选节点 %d 条，开始验活（目标 %s）' % (len(cand), TARGET), flush=True)
-    cand = tcp_filter(cand)
-    print('TCP 可达 %d 条，进入协议拨测' % len(cand), flush=True)
+    if os.environ.get('TCP_FILTER', '1') == '1':
+        cand = tcp_filter(cand)
+        print('TCP 可达 %d 条，进入协议拨测' % len(cand), flush=True)
     alive, t0 = [], time.time()
+    # 把上一轮已验证的节点当种子，避免新一轮颗粒无收时把能用的节点冲掉
+    seed_path = os.path.join(DOCS, 'nodes.txt')
+    if os.path.exists(seed_path):
+        for line in open(seed_path, encoding='utf-8'):
+            uri = line.strip()
+            if not uri:
+                continue
+            ob = parse(uri)
+            if ob and valid(ob):
+                alive.append({'uri': uri, 'ob': ob, 'latency': 999, 'seed': True})
+    if alive:
+        print('沿用上一轮已验证节点 %d 条作为种子' % len(alive), flush=True)
+    bad_log = []
+    pushed = 0
     for start in range(0, len(cand), BATCH):
         try:
-            sweep(cand[start:start + BATCH], alive)
+            chunk = validate(cand[start:start + BATCH], bad_log)
+            if chunk:
+                sweep(chunk, alive)
         except Exception as e:
             print('  ! batch %d failed: %s' % (start, e), flush=True)
+        if len(alive) > pushed:
+            alive.sort(key=lambda x: x.get('latency', 9999))
+            emit(alive[:MAX_ALIVE], len(cand), len(alive), upload=True)
+            pushed = len(alive)
+            print('  ↑ 已上线 %d 条' % min(pushed, MAX_ALIVE), flush=True)
         print('  进度 %d/%d，存活 %d，用时 %ds' % (min(start + BATCH, len(cand)), len(cand), len(alive),
                                             int(time.time() - t0)), flush=True)
 
@@ -438,31 +542,8 @@ def main():
                 item['latency'] = round(cost * 1000)
                 second.append(item)
     second.sort(key=lambda x: x.get('latency', 9999))
-    final = second[:MAX_ALIVE]
-
-    stamp = time.strftime('%Y-%m-%d %H:%M:%S UTC', time.gmtime())
-    plain = '\n'.join(i['uri'] for i in final) + ('\n' if final else '')
-    with open(os.path.join(DOCS, 'nodes.txt'), 'w', encoding='utf-8') as f:
-        f.write(plain)
-    with open(os.path.join(DOCS, 'sub.txt'), 'w', encoding='utf-8') as f:
-        f.write(base64.b64encode(plain.encode('utf-8')).decode('utf-8'))
-    with open(os.path.join(DOCS, 'sub_raw.txt'), 'w', encoding='utf-8') as f:
-        f.write(plain)
-    write_clash(final, stamp)
-    data = {'updated': stamp, 'target': TARGET, 'candidates': len(cand),
-            'alive': len(alive), 'verified': len(final),
-            'protocols': {}, 'nodes': []}
-    for i in final:
-        p = i['ob']['protocol']
-        data['protocols'][p] = data['protocols'].get(p, 0) + 1
-        try:
-            host, port = endpoint(i['ob'])
-        except Exception:
-            host, port = '', 0
-        data['nodes'].append({'protocol': p, 'host': host, 'port': port,
-                              'latency': i.get('latency', 0), 'uri': i['uri']})
-    with open(os.path.join(DOCS, 'data.json'), 'w', encoding='utf-8') as f:
-        json.dump(data, f, ensure_ascii=False, indent=1)
+    final = (second or alive)[:MAX_ALIVE]
+    emit(final, len(cand), len(alive), upload=True)
     print('完成：候选 %d，一次存活 %d，复检通过 %d，已写入 docs/' % (len(cand), len(alive), len(final)), flush=True)
 
 
