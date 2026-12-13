@@ -103,5 +103,8 @@
    "type": "direct",
    "tag": "direct"
   }
- ]
+ ],
+ "route": {
+  "final": "PROXY"
+ }
 }
