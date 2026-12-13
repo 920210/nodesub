@@ -1,26 +1,83 @@
 {
- "updated": "2026-12-13 03:43:13 UTC",
+ "updated": "2026-12-13 04:04:48 UTC",
  "target": "https://www.gstatic.com/generate_204",
- "candidates": 3000,
- "alive": 2,
- "verified": 2,
+ "candidates": 9000,
+ "alive": 13,
+ "verified": 10,
  "protocols": {
-  "shadowsocks": 2
+  "shadowsocks": 9,
+  "vless": 1
  },
  "nodes": [
   {
    "protocol": "shadowsocks",
-   "host": "202.50.253.45",
+   "host": "202.50.253.63",
    "port": 19999,
-   "latency": 999,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.45:19999#🇮🇹 Join+Telegram:@Farah_VPN 🇮🇹"
+   "latency": 1346,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.63:19999#🇮🇹 Join+Telegram:@Farah_VPN 🇮🇹"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "202.50.253.90",
+   "port": 19999,
+   "latency": 1355,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.90:19999#@vpnsal"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "202.50.253.18",
+   "port": 19999,
+   "latency": 1399,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.18:19999#@vpnbaz🍋"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "202.50.253.72",
+   "port": 19999,
+   "latency": 1485,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.72:19999#🇮🇹 Join+Telegram:@Farah_VPN 🇮🇹"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "202.50.253.81",
+   "port": 19999,
+   "latency": 1501,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.81:19999#🇮🇹 Join+Telegram:@Farah_VPN 🇮🇹"
   },
   {
    "protocol": "shadowsocks",
    "host": "202.50.253.54",
    "port": 19999,
-   "latency": 999,
+   "latency": 1536,
    "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.54:19999#@vpnsal"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "202.50.253.36",
+   "port": 19999,
+   "latency": 1556,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.36:19999#@VPsave"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "202.50.253.45",
+   "port": 19999,
+   "latency": 1646,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.45:19999#🇮🇹 Join+Telegram:@Farah_VPN 🇮🇹"
+  },
+  {
+   "protocol": "vless",
+   "host": "104.17.145.145",
+   "port": 2083,
+   "latency": 3276,
+   "uri": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.145.145:2083?path=/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560&security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#Tel@MARAMBASHI 🇪🇪"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "202.50.253.27",
+   "port": 19999,
+   "latency": 3920,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.27:19999#🇮🇹 Join+Telegram:@Farah_VPN 🇮🇹"
   }
  ]
 }
