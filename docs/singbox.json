@@ -6,9 +6,9 @@
  "outbounds": [
   {
    "type": "selector",
-   "tag": "节点选择",
+   "tag": "PROXY",
    "outbounds": [
-    "自动选择",
+    "AUTO",
     "01 SS 202.50.253.81 950ms",
     "02 SS 202.50.253.63 875ms",
     "03 SS 202.50.253.18 894ms",
@@ -19,11 +19,11 @@
     "08 VM 172.64.145.93 5948ms",
     "direct"
    ],
-   "default": "自动选择"
+   "default": "AUTO"
   },
   {
    "type": "urltest",
-   "tag": "自动选择",
+   "tag": "AUTO",
    "outbounds": [
     "01 SS 202.50.253.81 950ms",
     "02 SS 202.50.253.63 875ms",
