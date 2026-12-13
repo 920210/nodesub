@@ -64,8 +64,8 @@
   <div class="card">
     <div class="muted">复检通过的节点按延迟排序，最多保留最新一批。</div>
     <table>
-      <thead><tr><th>#</th><th>协议</th><th>地址</th><th>延迟</th></tr></thead>
-      <tbody id="tbody"><tr><td colspan="4" class="muted">等着第一次采集任务跑完……</td></tr></tbody>
+      <thead><tr><th>#</th><th>地区</th><th>协议</th><th>地址</th><th>延迟</th></tr></thead>
+      <tbody id="tbody"><tr><td colspan="5" class="muted">等着第一次采集任务跑完……</td></tr></tbody>
     </table>
   </div>
 </div>
@@ -94,7 +94,7 @@ fetch('data.json?t=' + Date.now()).then(r => r.json()).then(d => {
   document.getElementById('verified').textContent = d.verified;
   document.getElementById('proto').textContent = Object.entries(d.protocols || {}).map(([k, v]) => k + ' ' + v).join(' · ') || '-';
   const rows = (d.nodes || []).map((n, i) => `
-    <tr><td>${i + 1}</td><td><span class="tag">${n.protocol}</span></td>
+    <tr><td>${i + 1}</td><td>${n.flag || ''} ${n.region || '-'}</td><td><span class="tag">${n.protocol}</span></td>
     <td class="mono">${n.host}:${n.port}</td><td>${n.latency} ms</td></tr>`).join('');
   if (rows) document.getElementById('tbody').innerHTML = rows;
 }).catch(() => {
