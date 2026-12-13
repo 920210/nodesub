@@ -224,7 +224,7 @@ def collect():
         print('  %s -> +%d (total %d)' % (src.split('/')[-1] or src, got, len(cand)), flush=True)
         if len(cand) >= MAX_TOTAL * 3:
             break
-    random.seed(7)
+    random.seed(int(os.environ.get('RAND_SEED', '7')))
     random.shuffle(cand)
     return cand[:MAX_TOTAL]
 
@@ -458,6 +458,19 @@ def write_clash(final, stamp):
 
 def emit(final, cand_count, alive_count, upload=False):
     """把结果写入 docs/；upload=True 时立刻推到 GitHub（断线也不丢已找到的节点）。"""
+    # 同一主机:端口只保留一条（不同订阅源的备注可能不同）
+    uniq, seen = [], set()
+    for it in final:
+        try:
+            host, port = endpoint(it['ob'])
+        except Exception:
+            continue
+        key = (host.lower(), port)
+        if key in seen:
+            continue
+        seen.add(key)
+        uniq.append(it)
+    final = uniq
     stamp = time.strftime('%Y-%m-%d %H:%M:%S UTC', time.gmtime())
     plain = '\n'.join(i['uri'] for i in final) + ('\n' if final else '')
     with open(os.path.join(DOCS, 'nodes.txt'), 'w', encoding='utf-8') as f:
@@ -481,7 +494,7 @@ def emit(final, cand_count, alive_count, upload=False):
                               'latency': i.get('latency', 0), 'uri': i['uri']})
     with open(os.path.join(DOCS, 'data.json'), 'w', encoding='utf-8') as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
-    if upload:
+    if upload and os.environ.get('UPLOAD', '0') == '1':
         up = os.path.join(ROOT, 'upload_docs.py')
         if os.path.exists(up):
             try:
