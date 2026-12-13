@@ -1,42 +1,22 @@
 {
- "updated": "2026-12-13 16:50:51 UTC",
+ "updated": "2026-12-13 16:59:59 UTC",
  "target": "https://www.gstatic.com/generate_204",
  "candidates": 9000,
- "alive": 13,
- "verified": 13,
+ "alive": 8,
+ "verified": 8,
  "protocols": {
-  "vless": 3,
-  "vmess": 5,
-  "trojan": 2,
-  "shadowsocks": 3
+  "vmess": 3,
+  "vless": 1,
+  "shadowsocks": 3,
+  "trojan": 1
  },
  "nodes": [
   {
-   "protocol": "vless",
-   "host": "135.84.74.152",
-   "port": 443,
-   "latency": 1566,
-   "uri": "vless://6202b230-417c-4d8e-b624-0f71afa9c75d@135.84.74.152:443?allowInsecure=1&encryption=none&host=sni.111000.dynv6.net&security=tls&sni=sni.111000.dynv6.net&type=ws#%3E%3E%40oneclickvpnkeys%3A%3AUS",
-   "region": "US",
-   "country": "United States",
-   "flag": "🇺🇸"
-  },
-  {
    "protocol": "vmess",
-   "host": "104.20.156.248",
+   "host": "104.16.6.70",
    "port": 443,
-   "latency": 1639,
-   "uri": "vmess://ewogICAgImFkZCI6ICIxMDQuMjAuMTU2LjI0OCIsCiAgICAiYWlkIjogMCwKICAgICJob3N0IjogIiIsCiAgICAiaWQiOiAiODI0YzU4YjEtNjViYS00NjgwLWE2MDktNjYzYTAwMGRiYjkyIiwKICAgICJuZXQiOiAid3MiLAogICAgInBhdGgiOiAiL3dzczEzODg5IiwKICAgICJwb3J0IjogNDQzLAogICAgInBzIjogIvCfj4FSRUxBWS0xMDQuMjAuMTU2LjI0OC04NjM4IiwKICAgICJ0bHMiOiAidGxzIiwKICAgICJ0eXBlIjogImF1dG8iLAogICAgInNlY3VyaXR5IjogImF1dG8iLAogICAgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlLAogICAgInNuaSI6ICIiCn0=",
-   "region": "CA",
-   "country": "Canada",
-   "flag": "🇨🇦"
-  },
-  {
-   "protocol": "vless",
-   "host": "104.194.145.26",
-   "port": 35546,
-   "latency": 2888,
-   "uri": "vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:35546?encryption=none&security=none&type=tcp#@VPsave",
+   "latency": 2196,
+   "uri": "vmess://eyJhZGQiOiIxMDQuMTYuNi43MCIsImFpZCI6MCwiaG9zdCI6Imd1YW53YW5nLmF3c25vLmNvbSIsImlkIjoiNmE4OWEyMTUtMjJiZi00YmQ3LTk2NDItYjk1YjJlMDk1ODNhIiwibmV0Ijoid3MiLCJwYXRoIjoiL2hscy9jY3R2NXBoZC5tM3U4IiwicG9ydCI6IjQ0MyIsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgNDJGOTE1Iiwic25pIjoiZ3VhbndhbmcuYXdzbm8uY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9",
    "region": "US",
    "country": "United States",
    "flag": "🇺🇸"
@@ -45,18 +25,8 @@
    "protocol": "vmess",
    "host": "172.64.145.93",
    "port": 443,
-   "latency": 3089,
+   "latency": 3088,
    "uri": "vmess://ewogICAgImFkZCI6ICIxNzIuNjQuMTQ1LjkzIiwKICAgICJhaWQiOiA2NCwKICAgICJob3N0IjogImd1YW53YW5nLmF3c25vLmNvbSIsCiAgICAiaWQiOiAiNmE4OWEyMTUtMjJiZi00YmQ3LTk2NDItYjk1YjJlMDk1ODNhIiwKICAgICJuZXQiOiAid3MiLAogICAgInBhdGgiOiAiL2hscy9jY3R2NXBoZC5tM3U4IiwKICAgICJwb3J0IjogNDQzLAogICAgInBzIjogIvCfj4FSRUxBWS0xNzIuNjQuMTQ1LjkzLTExMDEiLAogICAgInRscyI6ICJ0bHMiLAogICAgInR5cGUiOiAiYXV0byIsCiAgICAic2VjdXJpdHkiOiAiYXV0byIsCiAgICAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsCiAgICAic25pIjogIiIKfQ==",
-   "region": "US",
-   "country": "United States",
-   "flag": "🇺🇸"
-  },
-  {
-   "protocol": "trojan",
-   "host": "66.81.247.230",
-   "port": 2096,
-   "latency": 3291,
-   "uri": "trojan://Aimer@66.81.247.230:2096/?type=tcp&security=tls&sni=epmf.ambercc.filegear-sg.me#v2go%20%7C%20%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20TROJAN%20%7C%205323",
    "region": "US",
    "country": "United States",
    "flag": "🇺🇸"
@@ -65,18 +35,8 @@
    "protocol": "vmess",
    "host": "104.25.0.1",
    "port": 443,
-   "latency": 3372,
+   "latency": 5434,
    "uri": "vmess://eyJhZGQiOiIxMDQuMjUuMC4xIiwiYWlkIjowLCJob3N0IjoiZ3VhbndhbmcuYXdzbm8uY29tIiwiaWQiOiI2YTg5YTIxNS0yMmJmLTRiZDctOTY0Mi1iOTViMmUwOTU4M2EiLCJuZXQiOiJ3cyIsInBhdGgiOiIvaGxzL2NjdHY1cGhkLm0zdTgiLCJwb3J0IjoiNDQzIiwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCA1NDAyQTYiLCJzbmkiOiJndWFud2FuZy5hd3Nuby5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=",
-   "region": "US",
-   "country": "United States",
-   "flag": "🇺🇸"
-  },
-  {
-   "protocol": "vmess",
-   "host": "104.16.6.70",
-   "port": 443,
-   "latency": 3424,
-   "uri": "vmess://eyJhZGQiOiIxMDQuMTYuNi43MCIsImFpZCI6MCwiaG9zdCI6Imd1YW53YW5nLmF3c25vLmNvbSIsImlkIjoiNmE4OWEyMTUtMjJiZi00YmQ3LTk2NDItYjk1YjJlMDk1ODNhIiwibmV0Ijoid3MiLCJwYXRoIjoiL2hscy9jY3R2NXBoZC5tM3U4IiwicG9ydCI6IjQ0MyIsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgNDJGOTE1Iiwic25pIjoiZ3VhbndhbmcuYXdzbm8uY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9",
    "region": "US",
    "country": "United States",
    "flag": "🇺🇸"
@@ -85,37 +45,17 @@
    "protocol": "vless",
    "host": "104.26.14.111",
    "port": 2083,
-   "latency": 4616,
+   "latency": 6707,
    "uri": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.26.14.111:2083?path=/&security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#@ConfigV2RayNG جاوید شاه 👑 🇺🇸",
    "region": "US",
    "country": "United States",
    "flag": "🇺🇸"
   },
   {
-   "protocol": "trojan",
-   "host": "sclass-c2.catcat321.com",
-   "port": 20003,
-   "latency": 1528,
-   "uri": "trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com#%F0%9F%87%BA%F0%9F%87%B8US-157.254.38.210-0247",
-   "region": "SG",
-   "country": "Singapore",
-   "flag": "🇸🇬"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "202.50.253.36",
-   "port": 19999,
-   "latency": 1790,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.36:19999#@VPsave",
-   "region": "IT",
-   "country": "Italy",
-   "flag": "🇮🇹"
-  },
-  {
    "protocol": "shadowsocks",
    "host": "202.50.253.99",
    "port": 19999,
-   "latency": 1899,
+   "latency": 762,
    "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.99:19999#%F0%9F%87%AE%F0%9F%87%B9IT-202.50.253.99-0162",
    "region": "IT",
    "country": "Italy",
@@ -123,23 +63,33 @@
   },
   {
    "protocol": "shadowsocks",
-   "host": "202.50.253.45",
+   "host": "202.50.253.36",
    "port": 19999,
-   "latency": 2231,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.45:19999#🇮🇹 Join+Telegram:@Farah_VPN 🇮🇹",
+   "latency": 789,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.36:19999#@VPsave",
    "region": "IT",
    "country": "Italy",
    "flag": "🇮🇹"
   },
   {
-   "protocol": "vmess",
-   "host": "riality-germany4-cc.gamelip.ir",
-   "port": 110,
-   "latency": 2590,
-   "uri": "vmess://eyJhZGQiOiJyaWFsaXR5LWdlcm1hbnk0LWNjLmdhbWVsaXAuaXIiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNGVlN2ZiMzEtZjcxOS00MmVmLTg2YzItZjQ4MmI3MDFlNTNkIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMTAiLCJwcyI6IkRFIPCfh6nwn4eqIHwgQFJheWRpa2FseCB8IDI1RTYxNSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiJub25lIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9",
-   "region": "DE",
-   "country": "Germany",
-   "flag": "🇩🇪"
+   "protocol": "trojan",
+   "host": "sclass-c2.catcat321.com",
+   "port": 20003,
+   "latency": 1012,
+   "uri": "trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com#%F0%9F%87%BA%F0%9F%87%B8US-157.254.38.210-0247",
+   "region": "SG",
+   "country": "Singapore",
+   "flag": "🇸🇬"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "202.50.253.45",
+   "port": 19999,
+   "latency": 2194,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.45:19999#🇮🇹 Join+Telegram:@Farah_VPN 🇮🇹",
+   "region": "IT",
+   "country": "Italy",
+   "flag": "🇮🇹"
   }
  ]
 }
