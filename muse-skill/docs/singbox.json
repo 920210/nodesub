@@ -1,0 +1,183 @@
+{
+ "log": {
+  "level": "info",
+  "timestamp": true
+ },
+ "outbounds": [
+  {
+   "type": "selector",
+   "tag": "PROXY",
+   "outbounds": [
+    "AUTO",
+    "01 US VM 104.16.6.70 2196ms",
+    "02 US VM 172.64.145.93 3088ms",
+    "03 US VM 104.25.0.1 5434ms",
+    "04 US VL 104.26.14.111 6707ms",
+    "05 IT SS 202.50.253.99 762ms",
+    "06 IT SS 202.50.253.36 789ms",
+    "07 SG TJ sclass-c2.catcat321.com 1012ms",
+    "08 IT SS 202.50.253.45 2194ms",
+    "direct"
+   ],
+   "default": "AUTO"
+  },
+  {
+   "type": "urltest",
+   "tag": "AUTO",
+   "outbounds": [
+    "01 US VM 104.16.6.70 2196ms",
+    "02 US VM 172.64.145.93 3088ms",
+    "03 US VM 104.25.0.1 5434ms",
+    "04 US VL 104.26.14.111 6707ms",
+    "05 IT SS 202.50.253.99 762ms",
+    "06 IT SS 202.50.253.36 789ms",
+    "07 SG TJ sclass-c2.catcat321.com 1012ms",
+    "08 IT SS 202.50.253.45 2194ms"
+   ],
+   "url": "https://www.gstatic.com/generate_204",
+   "interval": "10m",
+   "tolerance": 50
+  },
+  {
+   "type": "vmess",
+   "tag": "01 US VM 104.16.6.70 2196ms",
+   "server": "104.16.6.70",
+   "server_port": 443,
+   "uuid": "6a89a215-22bf-4bd7-9642-b95b2e09583a",
+   "security": "auto",
+   "alter_id": 0,
+   "transport": {
+    "type": "ws",
+    "path": "/hls/cctv5phd.m3u8",
+    "headers": {
+     "Host": "guanwang.awsno.com"
+    }
+   },
+   "tls": {
+    "enabled": true,
+    "server_name": "guanwang.awsno.com",
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    }
+   }
+  },
+  {
+   "type": "vmess",
+   "tag": "02 US VM 172.64.145.93 3088ms",
+   "server": "172.64.145.93",
+   "server_port": 443,
+   "uuid": "6a89a215-22bf-4bd7-9642-b95b2e09583a",
+   "security": "auto",
+   "alter_id": 64,
+   "transport": {
+    "type": "ws",
+    "path": "/hls/cctv5phd.m3u8",
+    "headers": {
+     "Host": "guanwang.awsno.com"
+    }
+   },
+   "tls": {
+    "enabled": true,
+    "server_name": "guanwang.awsno.com",
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    },
+    "insecure": true
+   }
+  },
+  {
+   "type": "vmess",
+   "tag": "03 US VM 104.25.0.1 5434ms",
+   "server": "104.25.0.1",
+   "server_port": 443,
+   "uuid": "6a89a215-22bf-4bd7-9642-b95b2e09583a",
+   "security": "auto",
+   "alter_id": 0,
+   "transport": {
+    "type": "ws",
+    "path": "/hls/cctv5phd.m3u8",
+    "headers": {
+     "Host": "guanwang.awsno.com"
+    }
+   },
+   "tls": {
+    "enabled": true,
+    "server_name": "guanwang.awsno.com",
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    }
+   }
+  },
+  {
+   "type": "vless",
+   "tag": "04 US VL 104.26.14.111 6707ms",
+   "server": "104.26.14.111",
+   "server_port": 2083,
+   "uuid": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
+   "tls": {
+    "enabled": true,
+    "server_name": "site.check-looks.space",
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    }
+   },
+   "transport": {
+    "type": "ws",
+    "path": "/",
+    "headers": {
+     "Host": "site.check-looks.space"
+    }
+   }
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "05 IT SS 202.50.253.99 762ms",
+   "server": "202.50.253.99",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "06 IT SS 202.50.253.36 789ms",
+   "server": "202.50.253.36",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "trojan",
+   "tag": "07 SG TJ sclass-c2.catcat321.com 1012ms",
+   "server": "sclass-c2.catcat321.com",
+   "server_port": 20003,
+   "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
+   "tls": {
+    "enabled": true,
+    "server_name": "hk.catxstar.com",
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    }
+   }
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "08 IT SS 202.50.253.45 2194ms",
+   "server": "202.50.253.45",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "type": "direct",
+   "tag": "direct"
+  }
+ ],
+ "route": {
+  "final": "PROXY"
+ }
+}

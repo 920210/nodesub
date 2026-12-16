@@ -126,6 +126,7 @@ def read_summary():
         'clash_file': os.path.join(DOCS, 'clash.yaml'),
         'nodes_file': os.path.join(DOCS, 'nodes.txt'),
         'data_file': os.path.join(DOCS, 'data.json'),
+        
     }
 
 
@@ -147,6 +148,7 @@ def main():
     sub = ap.add_subparsers(dest='cmd')
     sub.add_parser('collect')
     sub.add_parser('status')
+    sub.add_parser('prepare')
     s1 = sub.add_parser('serve')
     s1.add_argument('--port', type=int, default=int(os.environ.get('PORT', '8787')))
     s1.add_argument('--no-collect', action='store_true')
@@ -156,6 +158,9 @@ def main():
     s2.add_argument('--no-collect', action='store_true')
     a = ap.parse_args()
 
+    if a.cmd == 'prepare':
+        print(ensure_xray())
+        return 0
     if a.cmd == 'status':
         print(json.dumps(read_summary(), ensure_ascii=False, indent=2))
         return 0

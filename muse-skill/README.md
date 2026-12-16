@@ -19,6 +19,7 @@
 ## 手动验证（可选）
 
 ```bash
+bash install.sh          # 一键启动：验活采集 + 自动循环 + 订阅服务
 python3 run.py status    # 看当前结果
 python3 run.py collect   # 跑一轮完整采集
 ```
