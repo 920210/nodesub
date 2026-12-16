@@ -1,0 +1,63 @@
+---
+name: nodesub-collect
+description: 节点订阅采集——从 15 个公开订阅源抓取免费代理节点，用 xray 实测可用性，生成可直接导入的订阅链接文件（sub.txt / clash.yaml / nodes.txt / data.json）并可在沙箱内起网页看板。当用户说“采集节点 / 更新节点 / 跑一次采集 / 生成订阅 / 节点订阅 / 看看现在有多少可用节点”时使用。
+---
+
+# 节点订阅采集（Muse 虚拟机技能）
+
+## 何时使用
+
+- 用户说「采集节点 / 更新节点 / 跑一轮采集 / 拉取最新订阅 / 节点订阅」。
+- 用户要看当前可用节点数量或最新订阅内容。
+- 用户想在本机/沙箱里有一个订阅地址（`http://<主机>:8787/sub.txt`）。
+
+## 环境要求
+
+- Linux（Muse Secure VM / Altare 均可），Python 3.8+，**无需 root、无需 Docker、无需 systemd**。
+- 需要外网访问（下载 xray-core 与订阅源）。首次运行会自动把 xray 下载到技能目录 `xray/xray`。
+- 运行过程中会占用本机 9600 起的端口做本地拨测，请勿同时跑两份采集。
+
+## 怎么调用
+
+在技能目录（本文件所在目录）执行：
+
+```bash
+# 1) 跑一轮采集（约 5~10 分钟，结束后打印 JSON 汇总）
+python3 run.py collect
+
+# 2) 只看当前结果摘要（秒出）
+python3 run.py status
+
+# 3) 先采集，再起网页看板（前台运行，默认端口 8787）
+python3 run.py serve --port 8787
+
+# 4) 后台常驻：定时采集 + 网页看板（每 6 小时一轮）
+nohup python3 run.py loop --port 8787 --interval 21600 > logs/loop.out 2>&1 &
+
+# 5) 已有结果，只想立刻起网页服务
+python3 run.py serve --no-collect --port 8787
+```
+
+可选环境变量：`MAX_TOTAL`（每轮最多抽检候选数，默认 9000）、`MAX_ALIVE`（最多输出节点数，默认 200）、`TEST_TIMEOUT`（单节点拨测超时秒，默认 4）。
+
+## 输出
+
+结果全部在 `docs/` 目录：
+
+| 文件 | 用途 |
+|---|---|
+| `sub.txt` | base64 整包订阅（v2rayN / Shadowrocket / NekoBox 等直接导入） |
+| `sub_raw.txt` | 明文 URI 列表 |
+| `nodes.txt` | 明文 URI 列表（同 sub_raw） |
+| `clash.yaml` | Clash / Mihomo 订阅 |
+| `data.json` | 汇总：`updated`、`verified`、`protocols`、节点列表 |
+| `index.html` | 简单网页看板 |
+
+网页服务起来后：`http://<沙箱公网地址>:8787/` 看板，`/sub.txt`、`/clash.yaml` 为订阅地址。
+
+## 给 Muse 的执行提示
+
+1. 用户说“采集/更新节点”时：运行 `python3 run.py collect`，等待其结束（可能要几分钟，属于正常），然后把最后一行 JSON 里的 `updated`、`verified`、`protocols` 用中文简短汇报。
+2. 需要订阅地址时：`nohup python3 run.py loop --port 8787 > logs/loop.out 2>&1 &`，然后告诉用户订阅地址（需沙箱面板放行 8787 端口）。
+3. 想增删采集源：直接编辑 `sources.txt`（一行一个 URL，# 开头为注释），支持 base64 整包或明文 URI，不解析 Clash YAML。
+4. 采集失败先看 `logs/collect.log` 或命令输出；网络被拦时先确认沙箱能访问 github.com / raw.githubusercontent.com。
