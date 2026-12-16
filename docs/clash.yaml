@@ -1,5 +1,5 @@
 # nodesub / Clash Verge · mihomo 订阅
-# updated 2026-12-13 16:59:59 UTC
+# updated 2026-12-16 16:26:20 UTC
 
 mixed-port: 7890
 allow-lan: false
@@ -9,24 +9,1235 @@ unified-delay: true
 tcp-concurrent: true
 
 proxies:
-  - name: "01-US-VMESS-104.16.6.70:443"
+  - name: "01-VMESS-129.146.77.248:39495"
     type: vmess
-    server: 104.16.6.70
-    port: 443
+    server: 129.146.77.248
+    port: 39495
     cipher: auto
-    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    uuid: f836c736-87fc-4fde-aabc-00857ecdff3e
+    alterId: 0
+    udp: true
+    network: ws
+    ws-opts:
+      path: /cctv13.m3u8
+      headers:
+        Host: 129.146.77.248
+  - name: "02-SHADOWSOCKS-95.215.201.18:19999"
+    type: ss
+    server: 95.215.201.18
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "03-SHADOWSOCKS-67.220.70.102:19999"
+    type: ss
+    server: 67.220.70.102
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "04-SHADOWSOCKS-169.197.142.68:19999"
+    type: ss
+    server: 169.197.142.68
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "05-SHADOWSOCKS-23.150.152.38:19999"
+    type: ss
+    server: 23.150.152.38
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "06-SHADOWSOCKS-38.68.134.29:19999"
+    type: ss
+    server: 38.68.134.29
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "07-SHADOWSOCKS-167.88.62.69:19999"
+    type: ss
+    server: 167.88.62.69
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "08-SHADOWSOCKS-185.215.132.9:19999"
+    type: ss
+    server: 185.215.132.9
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "09-SHADOWSOCKS-185.215.132.18:19999"
+    type: ss
+    server: 185.215.132.18
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "10-SHADOWSOCKS-92.113.194.9:19999"
+    type: ss
+    server: 92.113.194.9
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "11-SHADOWSOCKS-176.116.34.18:19999"
+    type: ss
+    server: 176.116.34.18
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "12-SHADOWSOCKS-172.111.36.123:19999"
+    type: ss
+    server: 172.111.36.123
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "13-VMESS-84.17.41.2:18000"
+    type: vmess
+    server: 84.17.41.2
+    port: 18000
+    cipher: auto
+    uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+    alterId: 0
+    udp: true
+    network: tcp
+  - name: "14-SHADOWSOCKS-108.181.88.2:443"
+    type: ss
+    server: 108.181.88.2
+    port: 443
+    cipher: chacha20-ietf-poly1305
+    password: 6yzcGxLalx0T
+    udp: true
+  - name: "15-SHADOWSOCKS-172.111.38.72:19999"
+    type: ss
+    server: 172.111.38.72
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "16-SHADOWSOCKS-38.121.43.18:19999"
+    type: ss
+    server: 38.121.43.18
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "17-SHADOWSOCKS-185.116.172.18:19999"
+    type: ss
+    server: 185.116.172.18
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "18-SHADOWSOCKS-38.107.226.88:19999"
+    type: ss
+    server: 38.107.226.88
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "19-SHADOWSOCKS-172.111.36.27:19999"
+    type: ss
+    server: 172.111.36.27
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "20-SHADOWSOCKS-216.122.186.18:19999"
+    type: ss
+    server: 216.122.186.18
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "21-VMESS-23.150.152.65:1270"
+    type: vmess
+    server: 23.150.152.65
+    port: 1270
+    cipher: auto
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     udp: true
     tls: true
-    servername: guanwang.awsno.com
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "22-SHADOWSOCKS-109.104.152.88:19999"
+    type: ss
+    server: 109.104.152.88
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "23-SHADOWSOCKS-142.214.215.218:19999"
+    type: ss
+    server: 142.214.215.218
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "24-SHADOWSOCKS-38.121.43.181:19999"
+    type: ss
+    server: 38.121.43.181
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "25-SHADOWSOCKS-193.151.160.18:19999"
+    type: ss
+    server: 193.151.160.18
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "26-SHADOWSOCKS-38.91.107.19:19999"
+    type: ss
+    server: 38.91.107.19
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "27-SHADOWSOCKS-162.251.61.109:19999"
+    type: ss
+    server: 162.251.61.109
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "28-SHADOWSOCKS-38.128.66.32:19999"
+    type: ss
+    server: 38.128.66.32
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "29-SHADOWSOCKS-199.189.85.67:19999"
+    type: ss
+    server: 199.189.85.67
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "30-SHADOWSOCKS-149.40.57.133:19999"
+    type: ss
+    server: 149.40.57.133
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "31-SHADOWSOCKS-38.91.107.188:19999"
+    type: ss
+    server: 38.91.107.188
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "32-SHADOWSOCKS-138.197.89.234:28960"
+    type: ss
+    server: 138.197.89.234
+    port: 28960
+    cipher: chacha20-ietf-poly1305
+    password: DZRy4Q3QH0jUGfKFl2jDCZ
+    udp: true
+  - name: "33-SHADOWSOCKS-23.154.136.130:19999"
+    type: ss
+    server: 23.154.136.130
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "34-SHADOWSOCKS-188.208.51.18:19999"
+    type: ss
+    server: 188.208.51.18
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "35-SHADOWSOCKS-149.40.57.138:19999"
+    type: ss
+    server: 149.40.57.138
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "36-VMESS-216.122.186.24:11371"
+    type: vmess
+    server: 216.122.186.24
+    port: 11371
+    cipher: auto
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "37-VMESS-162.251.62.31:1270"
+    type: vmess
+    server: 162.251.62.31
+    port: 1270
+    cipher: auto
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "38-SHADOWSOCKS-169.197.141.74:19999"
+    type: ss
+    server: 169.197.141.74
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "39-SHADOWSOCKS-176.116.32.18:19999"
+    type: ss
+    server: 176.116.32.18
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "40-VMESS-68.67.199.107:1270"
+    type: vmess
+    server: 68.67.199.107
+    port: 1270
+    cipher: auto
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "41-VMESS-68.67.199.26:1270"
+    type: vmess
+    server: 68.67.199.26
+    port: 1270
+    cipher: auto
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "42-VMESS-66.163.125.51:1270"
+    type: vmess
+    server: 66.163.125.51
+    port: 1270
+    cipher: auto
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "43-VMESS-178.93.212.51:11371"
+    type: vmess
+    server: 178.93.212.51
+    port: 11371
+    cipher: auto
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "44-SHADOWSOCKS-67.220.73.247:443"
+    type: ss
+    server: 67.220.73.247
+    port: 443
+    cipher: chacha20-ietf-poly1305
+    password: DGjtV63aPW3E
+    udp: true
+  - name: "45-VMESS-162.251.60.97:1270"
+    type: vmess
+    server: 162.251.60.97
+    port: 1270
+    cipher: auto
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "46-VMESS-38.128.66.249:1270"
+    type: vmess
+    server: 38.128.66.249
+    port: 1270
+    cipher: auto
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "47-SHADOWSOCKS-193.151.160.9:19999"
+    type: ss
+    server: 193.151.160.9
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "48-VMESS-68.67.199.78:11371"
+    type: vmess
+    server: 68.67.199.78
+    port: 11371
+    cipher: auto
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "49-VMESS-38.91.100.69:1270"
+    type: vmess
+    server: 38.91.100.69
+    port: 1270
+    cipher: auto
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "50-SHADOWSOCKS-152.233.17.98:19999"
+    type: ss
+    server: 152.233.17.98
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "51-SHADOWSOCKS-84.20.27.183:19999"
+    type: ss
+    server: 84.20.27.183
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "52-VMESS-142.202.48.87:1270"
+    type: vmess
+    server: 142.202.48.87
+    port: 1270
+    cipher: auto
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "53-SHADOWSOCKS-8.209.249.190:5555"
+    type: ss
+    server: 8.209.249.190
+    port: 5555
+    cipher: aes-256-gcm
+    password: 123456
+    udp: true
+  - name: "54-SHADOWSOCKS-47.91.15.175:5555"
+    type: ss
+    server: 47.91.15.175
+    port: 5555
+    cipher: aes-256-gcm
+    password: 123456
+    udp: true
+  - name: "55-SHADOWSOCKS-135.148.42.13:8388"
+    type: ss
+    server: 135.148.42.13
+    port: 8388
+    cipher: aes-256-gcm
+    password: itzvpn@321
+    udp: true
+  - name: "56-SHADOWSOCKS-152.233.17.88:19999"
+    type: ss
+    server: 152.233.17.88
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "57-SHADOWSOCKS-8.216.19.169:5555"
+    type: ss
+    server: 8.216.19.169
+    port: 5555
+    cipher: aes-256-gcm
+    password: 123456
+    udp: true
+  - name: "58-VMESS-157.254.251.17:1270"
+    type: vmess
+    server: 157.254.251.17
+    port: 1270
+    cipher: auto
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "59-VMESS-67.220.74.188:1270"
+    type: vmess
+    server: 67.220.74.188
+    port: 1270
+    cipher: auto
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "60-SHADOWSOCKS-15.204.247.244:443"
+    type: ss
+    server: 15.204.247.244
+    port: 443
+    cipher: aes-256-gcm
+    password: pKEW8JPByTVTLtM
+    udp: true
+  - name: "61-SHADOWSOCKS-163.8.44.9:19999"
+    type: ss
+    server: 163.8.44.9
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "62-SHADOWSOCKS-47.74.18.249:5555"
+    type: ss
+    server: 47.74.18.249
+    port: 5555
+    cipher: aes-256-gcm
+    password: 123456
+    udp: true
+  - name: "63-VMESS-38.64.138.187:1270"
+    type: vmess
+    server: 38.64.138.187
+    port: 1270
+    cipher: auto
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "64-VMESS-162.251.62.44:1270"
+    type: vmess
+    server: 162.251.62.44
+    port: 1270
+    cipher: auto
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "65-SHADOWSOCKS-8.216.18.167:5555"
+    type: ss
+    server: 8.216.18.167
+    port: 5555
+    cipher: aes-256-gcm
+    password: 123456
+    udp: true
+  - name: "66-VMESS-68.67.199.6:11371"
+    type: vmess
+    server: 68.67.199.6
+    port: 11371
+    cipher: auto
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "67-SHADOWSOCKS-8.216.5.89:5555"
+    type: ss
+    server: 8.216.5.89
+    port: 5555
+    cipher: aes-256-gcm
+    password: 123456
+    udp: true
+  - name: "68-SHADOWSOCKS-141.98.101.181:443"
+    type: ss
+    server: 141.98.101.181
+    port: 443
+    cipher: aes-128-gcm
+    password: shadowsocks
+    udp: true
+  - name: "69-SHADOWSOCKS-87.83.235.9:19999"
+    type: ss
+    server: 87.83.235.9
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "70-SHADOWSOCKS-38.114.120.221:19999"
+    type: ss
+    server: 38.114.120.221
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "71-SHADOWSOCKS-193.29.139.168:8080"
+    type: ss
+    server: 193.29.139.168
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: QCXDxuDlTTMD7jtgHUjIoj
+    udp: true
+  - name: "72-SHADOWSOCKS-82.38.31.165:443"
+    type: ss
+    server: 82.38.31.165
+    port: 443
+    cipher: chacha20-ietf-poly1305
+    password: oZIoA69Q8yhcQV8ka3Pa3A
+    udp: true
+  - name: "73-SHADOWSOCKS-167.17.64.27:19999"
+    type: ss
+    server: 167.17.64.27
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "74-SHADOWSOCKS-82.38.31.157:8080"
+    type: ss
+    server: 82.38.31.157
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: oZIoA69Q8yhcQV8ka3Pa3A
+    udp: true
+  - name: "75-SHADOWSOCKS-193.29.139.234:8080"
+    type: ss
+    server: 193.29.139.234
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: 4a2rfixophdjffa8KVA4Aa
+    udp: true
+  - name: "76-SHADOWSOCKS-172.99.189.142:19999"
+    type: ss
+    server: 172.99.189.142
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "77-SHADOWSOCKS-79.137.99.183:19999"
+    type: ss
+    server: 79.137.99.183
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "78-SHADOWSOCKS-141.98.101.178:443"
+    type: ss
+    server: 141.98.101.178
+    port: 443
+    cipher: aes-128-gcm
+    password: shadowsocks
+    udp: true
+  - name: "79-SHADOWSOCKS-167.17.64.175:19999"
+    type: ss
+    server: 167.17.64.175
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "80-SHADOWSOCKS-82.38.31.61:8080"
+    type: ss
+    server: 82.38.31.61
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: oZIoA69Q8yhcQV8ka3Pa3A
+    udp: true
+  - name: "81-SHADOWSOCKS-193.29.139.235:443"
+    type: ss
+    server: 193.29.139.235
+    port: 443
+    cipher: chacha20-ietf-poly1305
+    password: oZIoA69Q8yhcQV8ka3Pa3A
+    udp: true
+  - name: "82-VMESS-168.110.63.247:8081"
+    type: vmess
+    server: 168.110.63.247
+    port: 8081
+    cipher: auto
+    uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+    alterId: 0
+    udp: true
     network: ws
     ws-opts:
-      path: /hls/cctv5phd.m3u8
+      path: /vless
       headers:
-        Host: guanwang.awsno.com
-  - name: "02-US-VMESS-172.64.145.93:443"
+        Host: 168.110.63.247
+  - name: "83-SHADOWSOCKS-82.38.31.194:8080"
+    type: ss
+    server: 82.38.31.194
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    udp: true
+  - name: "84-SHADOWSOCKS-185.176.204.18:19999"
+    type: ss
+    server: 185.176.204.18
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "85-SHADOWSOCKS-82.38.31.195:8080"
+    type: ss
+    server: 82.38.31.195
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    udp: true
+  - name: "86-SHADOWSOCKS-82.38.31.217:8080"
+    type: ss
+    server: 82.38.31.217
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    udp: true
+  - name: "87-SHADOWSOCKS-202.50.253.81:19999"
+    type: ss
+    server: 202.50.253.81
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "88-SHADOWSOCKS-82.38.31.156:8080"
+    type: ss
+    server: 82.38.31.156
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: oZIoA69Q8yhcQV8ka3Pa3A
+    udp: true
+  - name: "89-SHADOWSOCKS-82.38.31.184:8080"
+    type: ss
+    server: 82.38.31.184
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    udp: true
+  - name: "90-SHADOWSOCKS-202.50.253.99:19999"
+    type: ss
+    server: 202.50.253.99
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "91-VMESS-136.176.200.6:11371"
     type: vmess
-    server: 172.64.145.93
+    server: 136.176.200.6
+    port: 11371
+    cipher: auto
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "92-SHADOWSOCKS-202.50.253.90:19999"
+    type: ss
+    server: 202.50.253.90
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "93-SHADOWSOCKS-158.173.196.73:19999"
+    type: ss
+    server: 158.173.196.73
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "94-SHADOWSOCKS-202.50.253.45:19999"
+    type: ss
+    server: 202.50.253.45
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "95-SHADOWSOCKS-23.166.88.189:19999"
+    type: ss
+    server: 23.166.88.189
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "96-SHADOWSOCKS-82.38.31.204:8080"
+    type: ss
+    server: 82.38.31.204
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    udp: true
+  - name: "97-SHADOWSOCKS-82.38.31.62:8080"
+    type: ss
+    server: 82.38.31.62
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: oZIoA69Q8yhcQV8ka3Pa3A
+    udp: true
+  - name: "98-SHADOWSOCKS-202.50.253.18:19999"
+    type: ss
+    server: 202.50.253.18
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "99-SHADOWSOCKS-82.38.31.214:8080"
+    type: ss
+    server: 82.38.31.214
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    udp: true
+  - name: "100-SHADOWSOCKS-45.159.13.9:19999"
+    type: ss
+    server: 45.159.13.9
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "101-SHADOWSOCKS-82.38.31.206:8080"
+    type: ss
+    server: 82.38.31.206
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    udp: true
+  - name: "102-SHADOWSOCKS-82.38.31.213:8080"
+    type: ss
+    server: 82.38.31.213
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    udp: true
+  - name: "103-SHADOWSOCKS-82.38.31.182:8080"
+    type: ss
+    server: 82.38.31.182
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    udp: true
+  - name: "104-SHADOWSOCKS-23.166.88.127:19999"
+    type: ss
+    server: 23.166.88.127
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "105-SHADOWSOCKS-82.38.31.203:8080"
+    type: ss
+    server: 82.38.31.203
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    udp: true
+  - name: "106-SHADOWSOCKS-152.233.16.130:19999"
+    type: ss
+    server: 152.233.16.130
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "107-SHADOWSOCKS-202.50.253.72:19999"
+    type: ss
+    server: 202.50.253.72
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "108-VMESS-178.105.180.142:4443"
+    type: vmess
+    server: 178.105.180.142
+    port: 4443
+    cipher: auto
+    uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
+    alterId: 0
+    udp: true
+    network: tcp
+  - name: "109-SHADOWSOCKS-178.83.185.156:8080"
+    type: ss
+    server: 178.83.185.156
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: oZIoA69Q8yhcQV8ka3Pa3A
+    udp: true
+  - name: "110-SHADOWSOCKS-138.199.55.243:19999"
+    type: ss
+    server: 138.199.55.243
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "111-SHADOWSOCKS-202.50.253.45:2999"
+    type: ss
+    server: 202.50.253.45
+    port: 2999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "112-SHADOWSOCKS-82.38.31.66:8080"
+    type: ss
+    server: 82.38.31.66
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: oZIoA69Q8yhcQV8ka3Pa3A
+    udp: true
+  - name: "113-SHADOWSOCKS-202.50.253.36:19999"
+    type: ss
+    server: 202.50.253.36
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "114-SHADOWSOCKS-82.38.31.48:8080"
+    type: ss
+    server: 82.38.31.48
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: oZIoA69Q8yhcQV8ka3Pa3A
+    udp: true
+  - name: "115-SHADOWSOCKS-152.53.1.57:8388"
+    type: ss
+    server: 152.53.1.57
+    port: 8388
+    cipher: chacha20-ietf-poly1305
+    password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+    udp: true
+  - name: "116-SHADOWSOCKS-82.38.31.46:8080"
+    type: ss
+    server: 82.38.31.46
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: oZIoA69Q8yhcQV8ka3Pa3A
+    udp: true
+  - name: "117-SHADOWSOCKS-108.181.124.226:443"
+    type: ss
+    server: 108.181.124.226
+    port: 443
+    cipher: chacha20-ietf-poly1305
+    password: 6daLqV3AjUb3
+    udp: true
+  - name: "118-SHADOWSOCKS-149.88.107.74:19999"
+    type: ss
+    server: 149.88.107.74
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "119-VMESS-149.88.23.202:18000"
+    type: vmess
+    server: 149.88.23.202
+    port: 18000
+    cipher: auto
+    uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+    alterId: 0
+    udp: true
+    network: tcp
+  - name: "120-VMESS-149.88.23.207:18000"
+    type: vmess
+    server: 149.88.23.207
+    port: 18000
+    cipher: auto
+    uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+    alterId: 0
+    udp: true
+    network: tcp
+  - name: "121-SHADOWSOCKS-149.88.107.47:19999"
+    type: ss
+    server: 149.88.107.47
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "122-SHADOWSOCKS-193.29.139.147:8080"
+    type: ss
+    server: 193.29.139.147
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    udp: true
+  - name: "123-VMESS-129.154.61.196:800"
+    type: vmess
+    server: 129.154.61.196
+    port: 800
+    cipher: auto
+    uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+    alterId: 0
+    udp: true
+    network: tcp
+  - name: "124-VMESS-217.217.212.17:1270"
+    type: vmess
+    server: 217.217.212.17
+    port: 1270
+    cipher: auto
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "125-VMESS-82.152.192.21:11371"
+    type: vmess
+    server: 82.152.192.21
+    port: 11371
+    cipher: auto
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "126-SHADOWSOCKS-82.38.31.181:8080"
+    type: ss
+    server: 82.38.31.181
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    udp: true
+  - name: "127-VMESS-82.152.192.64:11371"
+    type: vmess
+    server: 82.152.192.64
+    port: 11371
+    cipher: auto
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "128-SHADOWSOCKS-79.176.255.9:19999"
+    type: ss
+    server: 79.176.255.9
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "129-SHADOWSOCKS-152.233.3.33:19999"
+    type: ss
+    server: 152.233.3.33
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "130-VMESS-95.155.131.114:11371"
+    type: vmess
+    server: 95.155.131.114
+    port: 11371
+    cipher: auto
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "131-VMESS-46.105.222.155:1270"
+    type: vmess
+    server: 46.105.222.155
+    port: 1270
+    cipher: auto
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "132-VMESS-193.108.117.61:1270"
+    type: vmess
+    server: 193.108.117.61
+    port: 1270
+    cipher: auto
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "133-SHADOWSOCKS-8.216.4.158:5555"
+    type: ss
+    server: 8.216.4.158
+    port: 5555
+    cipher: aes-256-gcm
+    password: 123456
+    udp: true
+  - name: "134-VMESS-217.216.246.8:1270"
+    type: vmess
+    server: 217.216.246.8
+    port: 1270
+    cipher: auto
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "135-SHADOWSOCKS-8.216.14.14:5555"
+    type: ss
+    server: 8.216.14.14
+    port: 5555
+    cipher: aes-256-gcm
+    password: 123456
+    udp: true
+  - name: "136-VMESS-46.105.222.157:1270"
+    type: vmess
+    server: 46.105.222.157
+    port: 1270
+    cipher: auto
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "137-SHADOWSOCKS-67.159.56.5:8388"
+    type: ss
+    server: 67.159.56.5
+    port: 8388
+    cipher: chacha20-ietf-poly1305
+    password: "~4HT,}bC@heiRai"
+    udp: true
+  - name: "138-VMESS-91.134.35.72:1270"
+    type: vmess
+    server: 91.134.35.72
+    port: 1270
+    cipher: auto
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "139-VMESS-45.159.13.8:1270"
+    type: vmess
+    server: 45.159.13.8
+    port: 1270
+    cipher: auto
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "140-SHADOWSOCKS-208.69.78.133:443"
+    type: ss
+    server: 208.69.78.133
+    port: 443
+    cipher: chacha20-ietf-poly1305
+    password: ncIkubmoDGslAA
+    udp: true
+  - name: "141-SHADOWSOCKS-178.94.237.9:19999"
+    type: ss
+    server: 178.94.237.9
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "142-VMESS-62.93.166.184:1270"
+    type: vmess
+    server: 62.93.166.184
+    port: 1270
+    cipher: auto
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "143-SHADOWSOCKS-141.98.101.182:443"
+    type: ss
+    server: 141.98.101.182
+    port: 443
+    cipher: aes-128-gcm
+    password: shadowsocks
+    udp: true
+  - name: "144-SHADOWSOCKS-45.133.192.254:19999"
+    type: ss
+    server: 45.133.192.254
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "145-VMESS-151.247.88.87:11371"
+    type: vmess
+    server: 151.247.88.87
+    port: 11371
+    cipher: auto
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "146-VMESS-151.247.88.44:1270"
+    type: vmess
+    server: 151.247.88.44
+    port: 1270
+    cipher: auto
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "147-VMESS-162.19.82.57:1270"
+    type: vmess
+    server: 162.19.82.57
+    port: 1270
+    cipher: auto
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "148-SHADOWSOCKS-79.127.184.104:19999"
+    type: ss
+    server: 79.127.184.104
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "149-SHADOWSOCKS-57.131.27.21:8388"
+    type: ss
+    server: 57.131.27.21
+    port: 8388
+    cipher: aes-256-gcm
+    password: itzvpn@321
+    udp: true
+  - name: "150-VMESS-95.177.87.46:11371"
+    type: vmess
+    server: 95.177.87.46
+    port: 11371
+    cipher: auto
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "151-VMESS-151.247.44.8:1270"
+    type: vmess
+    server: 151.247.44.8
+    port: 1270
+    cipher: auto
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "152-VMESS-178.95.224.8:1270"
+    type: vmess
+    server: 178.95.224.8
+    port: 1270
+    cipher: auto
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "153-VMESS-172.67.190.164:443"
+    type: vmess
+    server: 172.67.190.164
     port: 443
     cipher: auto
     uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
@@ -39,22 +1250,408 @@ proxies:
       path: /hls/cctv5phd.m3u8
       headers:
         Host: guanwang.awsno.com
-  - name: "03-US-VMESS-104.25.0.1:443"
+  - name: "154-VMESS-95.177.87.56:11371"
     type: vmess
-    server: 104.25.0.1
-    port: 443
+    server: 95.177.87.56
+    port: 11371
     cipher: auto
-    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     udp: true
     tls: true
-    servername: guanwang.awsno.com
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "155-VMESS-149.88.107.51:1270"
+    type: vmess
+    server: 149.88.107.51
+    port: 1270
+    cipher: auto
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "156-VMESS-178.83.114.26:1270"
+    type: vmess
+    server: 178.83.114.26
+    port: 1270
+    cipher: auto
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "157-TROJAN-sclass-c2.catcat321.com:20003"
+    type: trojan
+    server: sclass-c2.catcat321.com
+    port: 20003
+    password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+    udp: true
+    tls: true
+    servername: hk.catxstar.com
+    sni: hk.catxstar.com
+    network: tcp
+  - name: "158-VMESS-103.88.232.55:1270"
+    type: vmess
+    server: 103.88.232.55
+    port: 1270
+    cipher: auto
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "159-SHADOWSOCKS-82.38.31.208:8080"
+    type: ss
+    server: 82.38.31.208
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    udp: true
+  - name: "160-VMESS-103.14.27.207:1270"
+    type: vmess
+    server: 103.14.27.207
+    port: 1270
+    cipher: auto
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "161-TROJAN-185.14.47.138:443"
+    type: trojan
+    server: 185.14.47.138
+    port: 443
+    password: UX82473651
+    udp: true
+    tls: true
+    servername: peaceful-lamprey.otter826.click
+    sni: peaceful-lamprey.otter826.click
+    network: tcp
+  - name: "162-VLESS-185.125.50.21:2096"
+    type: vless
+    server: 185.125.50.21
+    port: 2096
+    uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+    udp: true
+    tls: true
+    servername: st3b6e5.rumedia-cdn.com
     network: ws
     ws-opts:
-      path: /hls/cctv5phd.m3u8
+      path: /cdn/v3/live
       headers:
-        Host: guanwang.awsno.com
-  - name: "04-US-VLESS-104.26.14.111:2083"
+        Host: st3b6e5.rumedia-cdn.com
+  - name: "163-SHADOWSOCKS-leviko-hr8386.shopingggg.ir:19999"
+    type: ss
+    server: leviko-hr8386.shopingggg.ir
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "164-VLESS-46.62.152.237:8009"
+    type: vless
+    server: 46.62.152.237
+    port: 8009
+    uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+    udp: true
+    tls: true
+    servername: hy.cksurge.ir
+    network: tcp
+  - name: "165-SHADOWSOCKS-82.38.31.185:8080"
+    type: ss
+    server: 82.38.31.185
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    udp: true
+  - name: "166-SHADOWSOCKS-172.105.39.124:7002"
+    type: ss
+    server: 172.105.39.124
+    port: 7002
+    cipher: aes-256-gcm
+    password: RexnBgU7EV5ADxG
+    udp: true
+  - name: "167-SHADOWSOCKS-102.133.165.160:16233"
+    type: ss
+    server: 102.133.165.160
+    port: 16233
+    cipher: chacha20-ietf-poly1305
+    password: Xsy8Ox4yOV3xLlpxtjzs3X
+    udp: true
+  - name: "168-VLESS-sync.2ml.bid:443"
+    type: vless
+    server: sync.2ml.bid
+    port: 443
+    uuid: 8344360f-0349-4784-a19f-33fd92e89389
+    udp: true
+    tls: true
+    network: grpc
+    grpc-opts:
+      grpc-service-name: v3-direct
+  - name: "169-VMESS-31.77.75.78.sslip.io:2096"
+    type: vmess
+    server: 31.77.75.78.sslip.io
+    port: 2096
+    cipher: auto
+    uuid: 55eb34d8-5d1a-4417-9ef8-93d7afdbf721
+    alterId: 0
+    udp: true
+    tls: true
+    network: ws
+    ws-opts:
+      path: /ws
+      headers:
+        Host: 31.77.75.78.sslip.io
+  - name: "170-SHADOWSOCKS-82.38.31.198:8080"
+    type: ss
+    server: 82.38.31.198
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    udp: true
+  - name: "171-SHADOWSOCKS-82.38.31.193:8080"
+    type: ss
+    server: 82.38.31.193
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    udp: true
+  - name: "172-SHADOWSOCKS-84.247.155.196:443"
+    type: ss
+    server: 84.247.155.196
+    port: 443
+    cipher: aes-256-gcm
+    password: 3eOFeNssde7PYYMv
+    udp: true
+  - name: "173-SHADOWSOCKS-8.216.9.154:5555"
+    type: ss
+    server: 8.216.9.154
+    port: 5555
+    cipher: aes-256-gcm
+    password: 123456
+    udp: true
+  - name: "174-VLESS-passgertuntls04.passershopir9803.top:443"
+    type: vless
+    server: passgertuntls04.passershopir9803.top
+    port: 443
+    uuid: a049f3d8-e46c-48ce-9dfc-f90aeb2b60a0
+    udp: true
+    tls: true
+    servername: passgerdir02.passershopir9803.top
+    network: ws
+    ws-opts:
+      path: /vr1027
+      headers:
+        Host: passgerdir02.passershopir9803.top
+  - name: "175-SHADOWSOCKS-8.216.16.98:5555"
+    type: ss
+    server: 8.216.16.98
+    port: 5555
+    cipher: aes-256-gcm
+    password: 123456
+    udp: true
+  - name: "176-VLESS-144.31.171.1:443"
+    type: vless
+    server: 144.31.171.1
+    port: 443
+    uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
+    udp: true
+    tls: true
+    servername: pl2.omgcloud.ru
+    network: grpc
+    grpc-opts:
+      grpc-service-name: ""
+  - name: "177-VLESS-104.19.0.1:443"
+    type: vless
+    server: 104.19.0.1
+    port: 443
+    uuid: 54b0b6d1-c378-47ae-b4f7-b1755bd6c63a
+    udp: true
+    tls: true
+    servername: orc.a56.me
+    network: ws
+    ws-opts:
+      path: /cdnws
+      headers:
+        Host: orc.a56.me
+  - name: "178-SHADOWSOCKS-8.216.9.42:5555"
+    type: ss
+    server: 8.216.9.42
+    port: 5555
+    cipher: aes-256-gcm
+    password: 123456
+    udp: true
+  - name: "179-SHADOWSOCKS-82.38.31.199:8080"
+    type: ss
+    server: 82.38.31.199
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    udp: true
+  - name: "180-SHADOWSOCKS-198.244.201.129:19999"
+    type: ss
+    server: 198.244.201.129
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "181-SHADOWSOCKS-8.216.10.204:5555"
+    type: ss
+    server: 8.216.10.204
+    port: 5555
+    cipher: aes-256-gcm
+    password: 123456
+    udp: true
+  - name: "182-SHADOWSOCKS-8.209.236.164:5555"
+    type: ss
+    server: 8.209.236.164
+    port: 5555
+    cipher: aes-256-gcm
+    password: 123456
+    udp: true
+  - name: "183-SHADOWSOCKS-47.74.24.29:5555"
+    type: ss
+    server: 47.74.24.29
+    port: 5555
+    cipher: aes-256-gcm
+    password: 123456
+    udp: true
+  - name: "184-SHADOWSOCKS-123.31.38.177:19999"
+    type: ss
+    server: 123.31.38.177
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "185-SHADOWSOCKS-161.123.241.15:19999"
+    type: ss
+    server: 161.123.241.15
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "186-VLESS-104.16.117.43:2083"
+    type: vless
+    server: 104.16.117.43
+    port: 2083
+    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+    udp: true
+    tls: true
+    servername: site.check-looks.space
+    network: ws
+    ws-opts:
+      path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560"
+      headers:
+        Host: site.check-looks.space
+  - name: "187-VLESS-104.17.145.145:2083"
+    type: vless
+    server: 104.17.145.145
+    port: 2083
+    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+    udp: true
+    tls: true
+    servername: site.check-looks.space
+    network: ws
+    ws-opts:
+      path: "/??ed=2048"
+      headers:
+        Host: site.check-looks.space
+  - name: "188-VLESS-185.193.30.94:2083"
+    type: vless
+    server: 185.193.30.94
+    port: 2083
+    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+    udp: true
+    tls: true
+    servername: site.check-looks.space
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: site.check-looks.space
+  - name: "189-VLESS-45.131.4.255:2083"
+    type: vless
+    server: 45.131.4.255
+    port: 2083
+    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+    udp: true
+    tls: true
+    servername: site.check-looks.space
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: site.check-looks.space
+  - name: "190-VLESS-144.31.171.20:443"
+    type: vless
+    server: 144.31.171.20
+    port: 443
+    uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+    udp: true
+    tls: true
+    servername: pl2.omgcloud.ru
+    network: grpc
+    grpc-opts:
+      grpc-service-name: ""
+  - name: "191-SHADOWSOCKS-82.38.31.200:8080"
+    type: ss
+    server: 82.38.31.200
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    udp: true
+  - name: "192-VLESS-xray-fqer2v7f-workspace-v5kuc1.cloady.io:443"
+    type: vless
+    server: xray-fqer2v7f-workspace-v5kuc1.cloady.io
+    port: 443
+    uuid: 04716e85-9051-f320-8d18-a6e4396b80ac
+    udp: true
+    tls: true
+    network: ws
+    ws-opts:
+      path: /ffeb22b7540ede98
+      headers:
+        Host: xray-fqer2v7f-workspace-v5kuc1.cloady.io
+  - name: "193-SHADOWSOCKS-8.211.132.94:5555"
+    type: ss
+    server: 8.211.132.94
+    port: 5555
+    cipher: aes-256-gcm
+    password: 123456
+    udp: true
+  - name: "194-SHADOWSOCKS-82.38.31.187:8080"
+    type: ss
+    server: 82.38.31.187
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    udp: true
+  - name: "195-SHADOWSOCKS-82.38.31.201:8080"
+    type: ss
+    server: 82.38.31.201
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    udp: true
+  - name: "196-SHADOWSOCKS-8.216.8.135:5555"
+    type: ss
+    server: 8.216.8.135
+    port: 5555
+    cipher: aes-256-gcm
+    password: 123456
+    udp: true
+  - name: "197-SHADOWSOCKS-185.164.175.81:19999"
+    type: ss
+    server: 185.164.175.81
+    port: 19999
+    cipher: aes-256-gcm
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "198-VLESS-104.26.14.111:2083"
     type: vless
     server: 104.26.14.111
     port: 2083
@@ -67,37 +1664,6 @@ proxies:
       path: /
       headers:
         Host: site.check-looks.space
-  - name: "05-IT-SHADOWSOCKS-202.50.253.99:19999"
-    type: ss
-    server: 202.50.253.99
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "06-IT-SHADOWSOCKS-202.50.253.36:19999"
-    type: ss
-    server: 202.50.253.36
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "07-SG-TROJAN-sclass-c2.catcat321.com:20003"
-    type: trojan
-    server: sclass-c2.catcat321.com
-    port: 20003
-    password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-    udp: true
-    tls: true
-    servername: hk.catxstar.com
-    sni: hk.catxstar.com
-    network: tcp
-  - name: "08-IT-SHADOWSOCKS-202.50.253.45:19999"
-    type: ss
-    server: 202.50.253.45
-    port: 19999
-    cipher: aes-256-gcm
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
 
 proxy-groups:
   - name: PROXY
@@ -105,28 +1671,408 @@ proxy-groups:
     proxies:
       - 自动选择
       - DIRECT
-      - "01-US-VMESS-104.16.6.70:443"
-      - "02-US-VMESS-172.64.145.93:443"
-      - "03-US-VMESS-104.25.0.1:443"
-      - "04-US-VLESS-104.26.14.111:2083"
-      - "05-IT-SHADOWSOCKS-202.50.253.99:19999"
-      - "06-IT-SHADOWSOCKS-202.50.253.36:19999"
-      - "07-SG-TROJAN-sclass-c2.catcat321.com:20003"
-      - "08-IT-SHADOWSOCKS-202.50.253.45:19999"
+      - "01-VMESS-129.146.77.248:39495"
+      - "02-SHADOWSOCKS-95.215.201.18:19999"
+      - "03-SHADOWSOCKS-67.220.70.102:19999"
+      - "04-SHADOWSOCKS-169.197.142.68:19999"
+      - "05-SHADOWSOCKS-23.150.152.38:19999"
+      - "06-SHADOWSOCKS-38.68.134.29:19999"
+      - "07-SHADOWSOCKS-167.88.62.69:19999"
+      - "08-SHADOWSOCKS-185.215.132.9:19999"
+      - "09-SHADOWSOCKS-185.215.132.18:19999"
+      - "10-SHADOWSOCKS-92.113.194.9:19999"
+      - "11-SHADOWSOCKS-176.116.34.18:19999"
+      - "12-SHADOWSOCKS-172.111.36.123:19999"
+      - "13-VMESS-84.17.41.2:18000"
+      - "14-SHADOWSOCKS-108.181.88.2:443"
+      - "15-SHADOWSOCKS-172.111.38.72:19999"
+      - "16-SHADOWSOCKS-38.121.43.18:19999"
+      - "17-SHADOWSOCKS-185.116.172.18:19999"
+      - "18-SHADOWSOCKS-38.107.226.88:19999"
+      - "19-SHADOWSOCKS-172.111.36.27:19999"
+      - "20-SHADOWSOCKS-216.122.186.18:19999"
+      - "21-VMESS-23.150.152.65:1270"
+      - "22-SHADOWSOCKS-109.104.152.88:19999"
+      - "23-SHADOWSOCKS-142.214.215.218:19999"
+      - "24-SHADOWSOCKS-38.121.43.181:19999"
+      - "25-SHADOWSOCKS-193.151.160.18:19999"
+      - "26-SHADOWSOCKS-38.91.107.19:19999"
+      - "27-SHADOWSOCKS-162.251.61.109:19999"
+      - "28-SHADOWSOCKS-38.128.66.32:19999"
+      - "29-SHADOWSOCKS-199.189.85.67:19999"
+      - "30-SHADOWSOCKS-149.40.57.133:19999"
+      - "31-SHADOWSOCKS-38.91.107.188:19999"
+      - "32-SHADOWSOCKS-138.197.89.234:28960"
+      - "33-SHADOWSOCKS-23.154.136.130:19999"
+      - "34-SHADOWSOCKS-188.208.51.18:19999"
+      - "35-SHADOWSOCKS-149.40.57.138:19999"
+      - "36-VMESS-216.122.186.24:11371"
+      - "37-VMESS-162.251.62.31:1270"
+      - "38-SHADOWSOCKS-169.197.141.74:19999"
+      - "39-SHADOWSOCKS-176.116.32.18:19999"
+      - "40-VMESS-68.67.199.107:1270"
+      - "41-VMESS-68.67.199.26:1270"
+      - "42-VMESS-66.163.125.51:1270"
+      - "43-VMESS-178.93.212.51:11371"
+      - "44-SHADOWSOCKS-67.220.73.247:443"
+      - "45-VMESS-162.251.60.97:1270"
+      - "46-VMESS-38.128.66.249:1270"
+      - "47-SHADOWSOCKS-193.151.160.9:19999"
+      - "48-VMESS-68.67.199.78:11371"
+      - "49-VMESS-38.91.100.69:1270"
+      - "50-SHADOWSOCKS-152.233.17.98:19999"
+      - "51-SHADOWSOCKS-84.20.27.183:19999"
+      - "52-VMESS-142.202.48.87:1270"
+      - "53-SHADOWSOCKS-8.209.249.190:5555"
+      - "54-SHADOWSOCKS-47.91.15.175:5555"
+      - "55-SHADOWSOCKS-135.148.42.13:8388"
+      - "56-SHADOWSOCKS-152.233.17.88:19999"
+      - "57-SHADOWSOCKS-8.216.19.169:5555"
+      - "58-VMESS-157.254.251.17:1270"
+      - "59-VMESS-67.220.74.188:1270"
+      - "60-SHADOWSOCKS-15.204.247.244:443"
+      - "61-SHADOWSOCKS-163.8.44.9:19999"
+      - "62-SHADOWSOCKS-47.74.18.249:5555"
+      - "63-VMESS-38.64.138.187:1270"
+      - "64-VMESS-162.251.62.44:1270"
+      - "65-SHADOWSOCKS-8.216.18.167:5555"
+      - "66-VMESS-68.67.199.6:11371"
+      - "67-SHADOWSOCKS-8.216.5.89:5555"
+      - "68-SHADOWSOCKS-141.98.101.181:443"
+      - "69-SHADOWSOCKS-87.83.235.9:19999"
+      - "70-SHADOWSOCKS-38.114.120.221:19999"
+      - "71-SHADOWSOCKS-193.29.139.168:8080"
+      - "72-SHADOWSOCKS-82.38.31.165:443"
+      - "73-SHADOWSOCKS-167.17.64.27:19999"
+      - "74-SHADOWSOCKS-82.38.31.157:8080"
+      - "75-SHADOWSOCKS-193.29.139.234:8080"
+      - "76-SHADOWSOCKS-172.99.189.142:19999"
+      - "77-SHADOWSOCKS-79.137.99.183:19999"
+      - "78-SHADOWSOCKS-141.98.101.178:443"
+      - "79-SHADOWSOCKS-167.17.64.175:19999"
+      - "80-SHADOWSOCKS-82.38.31.61:8080"
+      - "81-SHADOWSOCKS-193.29.139.235:443"
+      - "82-VMESS-168.110.63.247:8081"
+      - "83-SHADOWSOCKS-82.38.31.194:8080"
+      - "84-SHADOWSOCKS-185.176.204.18:19999"
+      - "85-SHADOWSOCKS-82.38.31.195:8080"
+      - "86-SHADOWSOCKS-82.38.31.217:8080"
+      - "87-SHADOWSOCKS-202.50.253.81:19999"
+      - "88-SHADOWSOCKS-82.38.31.156:8080"
+      - "89-SHADOWSOCKS-82.38.31.184:8080"
+      - "90-SHADOWSOCKS-202.50.253.99:19999"
+      - "91-VMESS-136.176.200.6:11371"
+      - "92-SHADOWSOCKS-202.50.253.90:19999"
+      - "93-SHADOWSOCKS-158.173.196.73:19999"
+      - "94-SHADOWSOCKS-202.50.253.45:19999"
+      - "95-SHADOWSOCKS-23.166.88.189:19999"
+      - "96-SHADOWSOCKS-82.38.31.204:8080"
+      - "97-SHADOWSOCKS-82.38.31.62:8080"
+      - "98-SHADOWSOCKS-202.50.253.18:19999"
+      - "99-SHADOWSOCKS-82.38.31.214:8080"
+      - "100-SHADOWSOCKS-45.159.13.9:19999"
+      - "101-SHADOWSOCKS-82.38.31.206:8080"
+      - "102-SHADOWSOCKS-82.38.31.213:8080"
+      - "103-SHADOWSOCKS-82.38.31.182:8080"
+      - "104-SHADOWSOCKS-23.166.88.127:19999"
+      - "105-SHADOWSOCKS-82.38.31.203:8080"
+      - "106-SHADOWSOCKS-152.233.16.130:19999"
+      - "107-SHADOWSOCKS-202.50.253.72:19999"
+      - "108-VMESS-178.105.180.142:4443"
+      - "109-SHADOWSOCKS-178.83.185.156:8080"
+      - "110-SHADOWSOCKS-138.199.55.243:19999"
+      - "111-SHADOWSOCKS-202.50.253.45:2999"
+      - "112-SHADOWSOCKS-82.38.31.66:8080"
+      - "113-SHADOWSOCKS-202.50.253.36:19999"
+      - "114-SHADOWSOCKS-82.38.31.48:8080"
+      - "115-SHADOWSOCKS-152.53.1.57:8388"
+      - "116-SHADOWSOCKS-82.38.31.46:8080"
+      - "117-SHADOWSOCKS-108.181.124.226:443"
+      - "118-SHADOWSOCKS-149.88.107.74:19999"
+      - "119-VMESS-149.88.23.202:18000"
+      - "120-VMESS-149.88.23.207:18000"
+      - "121-SHADOWSOCKS-149.88.107.47:19999"
+      - "122-SHADOWSOCKS-193.29.139.147:8080"
+      - "123-VMESS-129.154.61.196:800"
+      - "124-VMESS-217.217.212.17:1270"
+      - "125-VMESS-82.152.192.21:11371"
+      - "126-SHADOWSOCKS-82.38.31.181:8080"
+      - "127-VMESS-82.152.192.64:11371"
+      - "128-SHADOWSOCKS-79.176.255.9:19999"
+      - "129-SHADOWSOCKS-152.233.3.33:19999"
+      - "130-VMESS-95.155.131.114:11371"
+      - "131-VMESS-46.105.222.155:1270"
+      - "132-VMESS-193.108.117.61:1270"
+      - "133-SHADOWSOCKS-8.216.4.158:5555"
+      - "134-VMESS-217.216.246.8:1270"
+      - "135-SHADOWSOCKS-8.216.14.14:5555"
+      - "136-VMESS-46.105.222.157:1270"
+      - "137-SHADOWSOCKS-67.159.56.5:8388"
+      - "138-VMESS-91.134.35.72:1270"
+      - "139-VMESS-45.159.13.8:1270"
+      - "140-SHADOWSOCKS-208.69.78.133:443"
+      - "141-SHADOWSOCKS-178.94.237.9:19999"
+      - "142-VMESS-62.93.166.184:1270"
+      - "143-SHADOWSOCKS-141.98.101.182:443"
+      - "144-SHADOWSOCKS-45.133.192.254:19999"
+      - "145-VMESS-151.247.88.87:11371"
+      - "146-VMESS-151.247.88.44:1270"
+      - "147-VMESS-162.19.82.57:1270"
+      - "148-SHADOWSOCKS-79.127.184.104:19999"
+      - "149-SHADOWSOCKS-57.131.27.21:8388"
+      - "150-VMESS-95.177.87.46:11371"
+      - "151-VMESS-151.247.44.8:1270"
+      - "152-VMESS-178.95.224.8:1270"
+      - "153-VMESS-172.67.190.164:443"
+      - "154-VMESS-95.177.87.56:11371"
+      - "155-VMESS-149.88.107.51:1270"
+      - "156-VMESS-178.83.114.26:1270"
+      - "157-TROJAN-sclass-c2.catcat321.com:20003"
+      - "158-VMESS-103.88.232.55:1270"
+      - "159-SHADOWSOCKS-82.38.31.208:8080"
+      - "160-VMESS-103.14.27.207:1270"
+      - "161-TROJAN-185.14.47.138:443"
+      - "162-VLESS-185.125.50.21:2096"
+      - "163-SHADOWSOCKS-leviko-hr8386.shopingggg.ir:19999"
+      - "164-VLESS-46.62.152.237:8009"
+      - "165-SHADOWSOCKS-82.38.31.185:8080"
+      - "166-SHADOWSOCKS-172.105.39.124:7002"
+      - "167-SHADOWSOCKS-102.133.165.160:16233"
+      - "168-VLESS-sync.2ml.bid:443"
+      - "169-VMESS-31.77.75.78.sslip.io:2096"
+      - "170-SHADOWSOCKS-82.38.31.198:8080"
+      - "171-SHADOWSOCKS-82.38.31.193:8080"
+      - "172-SHADOWSOCKS-84.247.155.196:443"
+      - "173-SHADOWSOCKS-8.216.9.154:5555"
+      - "174-VLESS-passgertuntls04.passershopir9803.top:443"
+      - "175-SHADOWSOCKS-8.216.16.98:5555"
+      - "176-VLESS-144.31.171.1:443"
+      - "177-VLESS-104.19.0.1:443"
+      - "178-SHADOWSOCKS-8.216.9.42:5555"
+      - "179-SHADOWSOCKS-82.38.31.199:8080"
+      - "180-SHADOWSOCKS-198.244.201.129:19999"
+      - "181-SHADOWSOCKS-8.216.10.204:5555"
+      - "182-SHADOWSOCKS-8.209.236.164:5555"
+      - "183-SHADOWSOCKS-47.74.24.29:5555"
+      - "184-SHADOWSOCKS-123.31.38.177:19999"
+      - "185-SHADOWSOCKS-161.123.241.15:19999"
+      - "186-VLESS-104.16.117.43:2083"
+      - "187-VLESS-104.17.145.145:2083"
+      - "188-VLESS-185.193.30.94:2083"
+      - "189-VLESS-45.131.4.255:2083"
+      - "190-VLESS-144.31.171.20:443"
+      - "191-SHADOWSOCKS-82.38.31.200:8080"
+      - "192-VLESS-xray-fqer2v7f-workspace-v5kuc1.cloady.io:443"
+      - "193-SHADOWSOCKS-8.211.132.94:5555"
+      - "194-SHADOWSOCKS-82.38.31.187:8080"
+      - "195-SHADOWSOCKS-82.38.31.201:8080"
+      - "196-SHADOWSOCKS-8.216.8.135:5555"
+      - "197-SHADOWSOCKS-185.164.175.81:19999"
+      - "198-VLESS-104.26.14.111:2083"
   - name: 自动选择
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
     proxies:
-      - "01-US-VMESS-104.16.6.70:443"
-      - "02-US-VMESS-172.64.145.93:443"
-      - "03-US-VMESS-104.25.0.1:443"
-      - "04-US-VLESS-104.26.14.111:2083"
-      - "05-IT-SHADOWSOCKS-202.50.253.99:19999"
-      - "06-IT-SHADOWSOCKS-202.50.253.36:19999"
-      - "07-SG-TROJAN-sclass-c2.catcat321.com:20003"
-      - "08-IT-SHADOWSOCKS-202.50.253.45:19999"
+      - "01-VMESS-129.146.77.248:39495"
+      - "02-SHADOWSOCKS-95.215.201.18:19999"
+      - "03-SHADOWSOCKS-67.220.70.102:19999"
+      - "04-SHADOWSOCKS-169.197.142.68:19999"
+      - "05-SHADOWSOCKS-23.150.152.38:19999"
+      - "06-SHADOWSOCKS-38.68.134.29:19999"
+      - "07-SHADOWSOCKS-167.88.62.69:19999"
+      - "08-SHADOWSOCKS-185.215.132.9:19999"
+      - "09-SHADOWSOCKS-185.215.132.18:19999"
+      - "10-SHADOWSOCKS-92.113.194.9:19999"
+      - "11-SHADOWSOCKS-176.116.34.18:19999"
+      - "12-SHADOWSOCKS-172.111.36.123:19999"
+      - "13-VMESS-84.17.41.2:18000"
+      - "14-SHADOWSOCKS-108.181.88.2:443"
+      - "15-SHADOWSOCKS-172.111.38.72:19999"
+      - "16-SHADOWSOCKS-38.121.43.18:19999"
+      - "17-SHADOWSOCKS-185.116.172.18:19999"
+      - "18-SHADOWSOCKS-38.107.226.88:19999"
+      - "19-SHADOWSOCKS-172.111.36.27:19999"
+      - "20-SHADOWSOCKS-216.122.186.18:19999"
+      - "21-VMESS-23.150.152.65:1270"
+      - "22-SHADOWSOCKS-109.104.152.88:19999"
+      - "23-SHADOWSOCKS-142.214.215.218:19999"
+      - "24-SHADOWSOCKS-38.121.43.181:19999"
+      - "25-SHADOWSOCKS-193.151.160.18:19999"
+      - "26-SHADOWSOCKS-38.91.107.19:19999"
+      - "27-SHADOWSOCKS-162.251.61.109:19999"
+      - "28-SHADOWSOCKS-38.128.66.32:19999"
+      - "29-SHADOWSOCKS-199.189.85.67:19999"
+      - "30-SHADOWSOCKS-149.40.57.133:19999"
+      - "31-SHADOWSOCKS-38.91.107.188:19999"
+      - "32-SHADOWSOCKS-138.197.89.234:28960"
+      - "33-SHADOWSOCKS-23.154.136.130:19999"
+      - "34-SHADOWSOCKS-188.208.51.18:19999"
+      - "35-SHADOWSOCKS-149.40.57.138:19999"
+      - "36-VMESS-216.122.186.24:11371"
+      - "37-VMESS-162.251.62.31:1270"
+      - "38-SHADOWSOCKS-169.197.141.74:19999"
+      - "39-SHADOWSOCKS-176.116.32.18:19999"
+      - "40-VMESS-68.67.199.107:1270"
+      - "41-VMESS-68.67.199.26:1270"
+      - "42-VMESS-66.163.125.51:1270"
+      - "43-VMESS-178.93.212.51:11371"
+      - "44-SHADOWSOCKS-67.220.73.247:443"
+      - "45-VMESS-162.251.60.97:1270"
+      - "46-VMESS-38.128.66.249:1270"
+      - "47-SHADOWSOCKS-193.151.160.9:19999"
+      - "48-VMESS-68.67.199.78:11371"
+      - "49-VMESS-38.91.100.69:1270"
+      - "50-SHADOWSOCKS-152.233.17.98:19999"
+      - "51-SHADOWSOCKS-84.20.27.183:19999"
+      - "52-VMESS-142.202.48.87:1270"
+      - "53-SHADOWSOCKS-8.209.249.190:5555"
+      - "54-SHADOWSOCKS-47.91.15.175:5555"
+      - "55-SHADOWSOCKS-135.148.42.13:8388"
+      - "56-SHADOWSOCKS-152.233.17.88:19999"
+      - "57-SHADOWSOCKS-8.216.19.169:5555"
+      - "58-VMESS-157.254.251.17:1270"
+      - "59-VMESS-67.220.74.188:1270"
+      - "60-SHADOWSOCKS-15.204.247.244:443"
+      - "61-SHADOWSOCKS-163.8.44.9:19999"
+      - "62-SHADOWSOCKS-47.74.18.249:5555"
+      - "63-VMESS-38.64.138.187:1270"
+      - "64-VMESS-162.251.62.44:1270"
+      - "65-SHADOWSOCKS-8.216.18.167:5555"
+      - "66-VMESS-68.67.199.6:11371"
+      - "67-SHADOWSOCKS-8.216.5.89:5555"
+      - "68-SHADOWSOCKS-141.98.101.181:443"
+      - "69-SHADOWSOCKS-87.83.235.9:19999"
+      - "70-SHADOWSOCKS-38.114.120.221:19999"
+      - "71-SHADOWSOCKS-193.29.139.168:8080"
+      - "72-SHADOWSOCKS-82.38.31.165:443"
+      - "73-SHADOWSOCKS-167.17.64.27:19999"
+      - "74-SHADOWSOCKS-82.38.31.157:8080"
+      - "75-SHADOWSOCKS-193.29.139.234:8080"
+      - "76-SHADOWSOCKS-172.99.189.142:19999"
+      - "77-SHADOWSOCKS-79.137.99.183:19999"
+      - "78-SHADOWSOCKS-141.98.101.178:443"
+      - "79-SHADOWSOCKS-167.17.64.175:19999"
+      - "80-SHADOWSOCKS-82.38.31.61:8080"
+      - "81-SHADOWSOCKS-193.29.139.235:443"
+      - "82-VMESS-168.110.63.247:8081"
+      - "83-SHADOWSOCKS-82.38.31.194:8080"
+      - "84-SHADOWSOCKS-185.176.204.18:19999"
+      - "85-SHADOWSOCKS-82.38.31.195:8080"
+      - "86-SHADOWSOCKS-82.38.31.217:8080"
+      - "87-SHADOWSOCKS-202.50.253.81:19999"
+      - "88-SHADOWSOCKS-82.38.31.156:8080"
+      - "89-SHADOWSOCKS-82.38.31.184:8080"
+      - "90-SHADOWSOCKS-202.50.253.99:19999"
+      - "91-VMESS-136.176.200.6:11371"
+      - "92-SHADOWSOCKS-202.50.253.90:19999"
+      - "93-SHADOWSOCKS-158.173.196.73:19999"
+      - "94-SHADOWSOCKS-202.50.253.45:19999"
+      - "95-SHADOWSOCKS-23.166.88.189:19999"
+      - "96-SHADOWSOCKS-82.38.31.204:8080"
+      - "97-SHADOWSOCKS-82.38.31.62:8080"
+      - "98-SHADOWSOCKS-202.50.253.18:19999"
+      - "99-SHADOWSOCKS-82.38.31.214:8080"
+      - "100-SHADOWSOCKS-45.159.13.9:19999"
+      - "101-SHADOWSOCKS-82.38.31.206:8080"
+      - "102-SHADOWSOCKS-82.38.31.213:8080"
+      - "103-SHADOWSOCKS-82.38.31.182:8080"
+      - "104-SHADOWSOCKS-23.166.88.127:19999"
+      - "105-SHADOWSOCKS-82.38.31.203:8080"
+      - "106-SHADOWSOCKS-152.233.16.130:19999"
+      - "107-SHADOWSOCKS-202.50.253.72:19999"
+      - "108-VMESS-178.105.180.142:4443"
+      - "109-SHADOWSOCKS-178.83.185.156:8080"
+      - "110-SHADOWSOCKS-138.199.55.243:19999"
+      - "111-SHADOWSOCKS-202.50.253.45:2999"
+      - "112-SHADOWSOCKS-82.38.31.66:8080"
+      - "113-SHADOWSOCKS-202.50.253.36:19999"
+      - "114-SHADOWSOCKS-82.38.31.48:8080"
+      - "115-SHADOWSOCKS-152.53.1.57:8388"
+      - "116-SHADOWSOCKS-82.38.31.46:8080"
+      - "117-SHADOWSOCKS-108.181.124.226:443"
+      - "118-SHADOWSOCKS-149.88.107.74:19999"
+      - "119-VMESS-149.88.23.202:18000"
+      - "120-VMESS-149.88.23.207:18000"
+      - "121-SHADOWSOCKS-149.88.107.47:19999"
+      - "122-SHADOWSOCKS-193.29.139.147:8080"
+      - "123-VMESS-129.154.61.196:800"
+      - "124-VMESS-217.217.212.17:1270"
+      - "125-VMESS-82.152.192.21:11371"
+      - "126-SHADOWSOCKS-82.38.31.181:8080"
+      - "127-VMESS-82.152.192.64:11371"
+      - "128-SHADOWSOCKS-79.176.255.9:19999"
+      - "129-SHADOWSOCKS-152.233.3.33:19999"
+      - "130-VMESS-95.155.131.114:11371"
+      - "131-VMESS-46.105.222.155:1270"
+      - "132-VMESS-193.108.117.61:1270"
+      - "133-SHADOWSOCKS-8.216.4.158:5555"
+      - "134-VMESS-217.216.246.8:1270"
+      - "135-SHADOWSOCKS-8.216.14.14:5555"
+      - "136-VMESS-46.105.222.157:1270"
+      - "137-SHADOWSOCKS-67.159.56.5:8388"
+      - "138-VMESS-91.134.35.72:1270"
+      - "139-VMESS-45.159.13.8:1270"
+      - "140-SHADOWSOCKS-208.69.78.133:443"
+      - "141-SHADOWSOCKS-178.94.237.9:19999"
+      - "142-VMESS-62.93.166.184:1270"
+      - "143-SHADOWSOCKS-141.98.101.182:443"
+      - "144-SHADOWSOCKS-45.133.192.254:19999"
+      - "145-VMESS-151.247.88.87:11371"
+      - "146-VMESS-151.247.88.44:1270"
+      - "147-VMESS-162.19.82.57:1270"
+      - "148-SHADOWSOCKS-79.127.184.104:19999"
+      - "149-SHADOWSOCKS-57.131.27.21:8388"
+      - "150-VMESS-95.177.87.46:11371"
+      - "151-VMESS-151.247.44.8:1270"
+      - "152-VMESS-178.95.224.8:1270"
+      - "153-VMESS-172.67.190.164:443"
+      - "154-VMESS-95.177.87.56:11371"
+      - "155-VMESS-149.88.107.51:1270"
+      - "156-VMESS-178.83.114.26:1270"
+      - "157-TROJAN-sclass-c2.catcat321.com:20003"
+      - "158-VMESS-103.88.232.55:1270"
+      - "159-SHADOWSOCKS-82.38.31.208:8080"
+      - "160-VMESS-103.14.27.207:1270"
+      - "161-TROJAN-185.14.47.138:443"
+      - "162-VLESS-185.125.50.21:2096"
+      - "163-SHADOWSOCKS-leviko-hr8386.shopingggg.ir:19999"
+      - "164-VLESS-46.62.152.237:8009"
+      - "165-SHADOWSOCKS-82.38.31.185:8080"
+      - "166-SHADOWSOCKS-172.105.39.124:7002"
+      - "167-SHADOWSOCKS-102.133.165.160:16233"
+      - "168-VLESS-sync.2ml.bid:443"
+      - "169-VMESS-31.77.75.78.sslip.io:2096"
+      - "170-SHADOWSOCKS-82.38.31.198:8080"
+      - "171-SHADOWSOCKS-82.38.31.193:8080"
+      - "172-SHADOWSOCKS-84.247.155.196:443"
+      - "173-SHADOWSOCKS-8.216.9.154:5555"
+      - "174-VLESS-passgertuntls04.passershopir9803.top:443"
+      - "175-SHADOWSOCKS-8.216.16.98:5555"
+      - "176-VLESS-144.31.171.1:443"
+      - "177-VLESS-104.19.0.1:443"
+      - "178-SHADOWSOCKS-8.216.9.42:5555"
+      - "179-SHADOWSOCKS-82.38.31.199:8080"
+      - "180-SHADOWSOCKS-198.244.201.129:19999"
+      - "181-SHADOWSOCKS-8.216.10.204:5555"
+      - "182-SHADOWSOCKS-8.209.236.164:5555"
+      - "183-SHADOWSOCKS-47.74.24.29:5555"
+      - "184-SHADOWSOCKS-123.31.38.177:19999"
+      - "185-SHADOWSOCKS-161.123.241.15:19999"
+      - "186-VLESS-104.16.117.43:2083"
+      - "187-VLESS-104.17.145.145:2083"
+      - "188-VLESS-185.193.30.94:2083"
+      - "189-VLESS-45.131.4.255:2083"
+      - "190-VLESS-144.31.171.20:443"
+      - "191-SHADOWSOCKS-82.38.31.200:8080"
+      - "192-VLESS-xray-fqer2v7f-workspace-v5kuc1.cloady.io:443"
+      - "193-SHADOWSOCKS-8.211.132.94:5555"
+      - "194-SHADOWSOCKS-82.38.31.187:8080"
+      - "195-SHADOWSOCKS-82.38.31.201:8080"
+      - "196-SHADOWSOCKS-8.216.8.135:5555"
+      - "197-SHADOWSOCKS-185.164.175.81:19999"
+      - "198-VLESS-104.26.14.111:2083"
 
 rules:
   - MATCH,PROXY
