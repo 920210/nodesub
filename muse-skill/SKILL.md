@@ -61,3 +61,21 @@ python3 run.py serve --no-collect --port 8787
 2. 需要订阅地址时：`nohup python3 run.py loop --port 8787 > logs/loop.out 2>&1 &`，然后告诉用户订阅地址（需沙箱面板放行 8787 端口）。
 3. 想增删采集源：直接编辑 `sources.txt`（一行一个 URL，# 开头为注释），支持 base64 整包或明文 URI，不解析 Clash YAML。
 4. 采集失败先看 `logs/collect.log` 或命令输出；网络被拦时先确认沙箱能访问 github.com / raw.githubusercontent.com。
+
+## 实时自动采集 + 返回订阅链接
+
+用户要求“实时自动采集 / 持续更新并给订阅链接”时：
+
+1. 后台启动（每 10 分钟一轮，采集本身约 5~10 分钟，等于不间断滚动更新；首轮立即开始）：
+   ```bash
+   mkdir -p logs
+   nohup python3 run.py loop --port 8787 --interval 600 > logs/loop.out 2>&1 &
+   ```
+2. 确认进程和端口：
+   ```bash
+   pgrep -af "run.py loop"; python3 run.py status
+   ```
+3. 把订阅链接发给用户：
+   - 沙箱有公网地址/已映射 8787 端口时：`http://<公网地址>:8787/sub.txt`（base64 整包订阅）、`http://<公网地址>:8787/clash.yaml`（Clash）、`http://<公网地址>:8787/`（看板）。
+   - 沙箱没有可暴露的公网端口时，直接说明限制，并改为把 `docs/sub.txt`、`docs/clash.yaml` 的内容或文件发给用户（每次采集完重新发最新版）。
+4. 每轮结束后 `docs/data.json` 的 `updated` / `verified` 会更新；用户再问“现在多少节点”时运行 `python3 run.py status` 回答。
