@@ -1,0 +1,62 @@
+name: collect
+
+on:
+  schedule:
+    - cron: "30 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    env:
+      XRAY_BIN: ${{ github.workspace }}/xray/xray
+      MAX_TOTAL: "9000"
+      MAX_ALIVE: "200"
+      BATCH: "200"
+      TEST_TIMEOUT: "4"
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 安装 xray-core
+        run: |
+          curl -sL -o xray.zip https://github.com/XTLS/Xray-core/releases/latest/download/Xray-linux-64.zip
+          mkdir -p xray && unzip -oq xray.zip -d xray && chmod +x xray/xray
+          ./xray/xray version
+
+      - name: 采集 + 验活
+        run: python3 scripts/collect.py
+
+      - name: 回写 docs 到仓库
+        run: |
+          git config user.name "920210"
+          git config user.email "920210@users.noreply.github.com"
+          git add docs
+          if ! git diff --staged --quiet; then
+            git commit -m "auto: refresh nodes $(date -u '+%F %T UTC')"
+            git pull --rebase origin master
+            git push origin master
+          fi
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+  deploy:
+    needs: collect
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
