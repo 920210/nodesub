@@ -1,1365 +1,1414 @@
 {
- "updated": "2026-12-20 21:56:33 UTC",
+ "updated": "2026-12-21 06:05:15 UTC",
  "target": "https://www.gstatic.com/generate_204",
- "candidates": 6659,
- "alive": 574,
- "verified": 193,
+ "candidates": 6668,
+ "alive": 641,
+ "verified": 200,
  "protocols": {
-  "shadowsocks": 123,
-  "vmess": 69,
-  "vless": 1
+  "shadowsocks": 97,
+  "vmess": 77,
+  "vless": 26
  },
  "nodes": [
   {
    "protocol": "shadowsocks",
-   "host": "167.88.62.68",
+   "host": "162.251.61.239",
    "port": 19999,
-   "latency": 56,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.88.62.68:19999#%F0%9F%87%BA%F0%9F%87%B8US-167.88.62.68-0283"
+   "latency": 109,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@162.251.61.239:19999#برای اتصال دائمی جوین شو👑 TelegramID ⌲Express_freevpn 🪩"
   },
   {
    "protocol": "shadowsocks",
-   "host": "167.88.62.39",
+   "host": "38.64.138.67",
    "port": 19999,
-   "latency": 60,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.88.62.39:19999#🇺🇸246192 | ⚡️Telegram = t.me/SOSkeyNET"
+   "latency": 110,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.64.138.67:19999#تو کانال نتورلد نباشید قطع میشن@networld_vpn"
   },
   {
    "protocol": "shadowsocks",
-   "host": "67.220.73.178",
-   "port": 19999,
-   "latency": 64,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@67.220.73.178:19999#[✅] [🇺🇸 US] SS | src:0xradikal-all | 18ms"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "216.106.178.224",
-   "port": 19999,
-   "latency": 72,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.106.178.224:19999#🇺🇸US-🚀@VPNine1"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "178.93.212.171",
-   "port": 19999,
-   "latency": 91,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.171:19999#%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.171-1849"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "142.202.49.80",
-   "port": 19999,
-   "latency": 92,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@142.202.49.80:19999#@Nexus_Panell چنل تلگرام"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "216.106.178.221",
-   "port": 19999,
-   "latency": 100,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.106.178.221:19999#⚡18 | ⚡Telegram = t.me/ex_proxies"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "38.86.135.35",
-   "port": 19999,
-   "latency": 103,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.86.135.35:19999#ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🐞"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "38.107.226.37",
-   "port": 19999,
-   "latency": 103,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.107.226.37:19999#[🇺🇸]t.me/ConfigsHub"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "38.91.100.35",
-   "port": 19999,
-   "latency": 103,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.91.100.35:19999#⚡07 | ⚡Telegram = t.me/ex_proxies"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "23.154.136.117",
-   "port": 19999,
-   "latency": 105,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.154.136.117:19999#@Nexus_Panell چنل تلگرام"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "173.232.186.36",
-   "port": 19999,
-   "latency": 106,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.186.36:19999#⚡17 | ⚡Telegram = t.me/ex_proxies"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "172.111.38.72",
-   "port": 19999,
-   "latency": 111,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.38.72:19999#%F0%9F%87%BA%F0%9F%87%B8US-172.111.38.72-0286"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "172.111.38.161",
-   "port": 19999,
-   "latency": 112,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.111.38.161:19999#تو کانال نتورلد نباشید قطع میشن@networld_vpn"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "38.107.226.111",
-   "port": 19999,
-   "latency": 115,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.107.226.111:19999#تو کانال نتورلد نباشید قطع میشن@networld_vpn"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "176.116.33.18",
-   "port": 19999,
-   "latency": 115,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@176.116.33.18:19999#[✅] [🇺🇸 US] SS | src:0xradikal-all | 8ms"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "38.128.66.83",
+   "host": "162.251.60.117",
    "port": 19999,
    "latency": 116,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.128.66.83:19999#@ConfigV2RayNG"
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@162.251.60.117:19999#تو کانال نتورلد نباشید قطع میشن@networld_vpn"
   },
   {
    "protocol": "shadowsocks",
-   "host": "66.163.122.94",
-   "port": 19999,
-   "latency": 116,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@66.163.122.94:19999#@VPsave"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "185.230.230.18",
-   "port": 19999,
-   "latency": 116,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.230.230.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-185.230.230.18-0144"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "173.232.182.45",
+   "host": "216.106.178.169",
    "port": 19999,
    "latency": 118,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.182.45:19999#@ConfigV2RayNG"
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@216.106.178.169:19999#%F0%9F%87%BA%F0%9F%87%B8US-216.106.178.169-0324"
   },
   {
    "protocol": "shadowsocks",
-   "host": "172.111.38.241",
+   "host": "216.106.178.235",
    "port": 19999,
-   "latency": 118,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.111.38.241:19999#[✅] [🇺🇸 US] SS | src:0xradikal-all | 2ms"
+   "latency": 120,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.106.178.235:19999#@ConfigV2RayNG"
   },
   {
    "protocol": "shadowsocks",
-   "host": "142.202.49.107",
-   "port": 19999,
-   "latency": 119,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@142.202.49.107:19999#@Nexus_Panell چنل تلگرام"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "135.148.42.13",
-   "port": 8388,
-   "latency": 121,
-   "uri": "ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@135.148.42.13:8388#🏳️ @ELiV2Ray- 622698"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "66.163.123.120",
-   "port": 19999,
-   "latency": 121,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@66.163.123.120:19999#[✅] [🇺🇸 US] SS | src:0xradikal-all | 7ms"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "178.93.212.162",
-   "port": 19999,
-   "latency": 121,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.162:19999#[✅] [🇨🇦 CA] SS | src:0xradikal-all | 21ms"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "172.111.38.114",
+   "host": "92.113.194.9",
    "port": 19999,
    "latency": 122,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.111.38.114:19999#@Nexus_Panell چنل تلگرام"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "15.204.247.244",
-   "port": 443,
-   "latency": 123,
-   "uri": "ss://YWVzLTI1Ni1nY206cEtFVzhKUEJ5VFZUTHRN@15.204.247.244:443?#🇺🇸227415 | ⚡️Telegram = t.me%2v2ray_configs_pools"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "178.93.212.72",
-   "port": 19999,
-   "latency": 126,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.72:19999#%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.72-0256"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "172.111.38.170",
-   "port": 19999,
-   "latency": 128,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.38.170:19999#%F0%9F%87%BA%F0%9F%87%B8US-172.111.38.170-0327"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "23.154.136.86",
-   "port": 19999,
-   "latency": 129,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.154.136.86:19999#%F0%9F%87%BA%F0%9F%87%B8US-23.154.136.86-0224"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "23.154.136.113",
-   "port": 19999,
-   "latency": 135,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.154.136.113:19999#%F0%9F%87%BA%F0%9F%87%B8US-23.154.136.113-0605"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "38.128.66.32",
-   "port": 19999,
-   "latency": 135,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.128.66.32:19999#%F0%9F%87%BA%F0%9F%87%B8US-38.128.66.32-0174"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "172.111.38.103",
-   "port": 19999,
-   "latency": 137,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.111.38.103:19999#[✅] [🇺🇸 US] SS | src:0xradikal-all | 3ms"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "216.106.177.118",
-   "port": 19999,
-   "latency": 139,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.106.177.118:19999#@ConfigV2RayNG"
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@92.113.194.9:19999#[21258] - Telegram : @V2All"
   },
   {
    "protocol": "shadowsocks",
    "host": "216.152.155.204",
    "port": 19999,
-   "latency": 141,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.152.155.204:19999#🇺🇸247260 | ⚡️Telegram = t.me/SOSkeyNET"
-  },
-  {
-   "protocol": "vmess",
-   "host": "67.220.85.46",
-   "port": 18000,
-   "latency": 141,
-   "uri": "vmess://eyJhZGQiOiI2Ny4yMjAuODUuNDYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6Ii8/VGVsZWdyYW0tLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQiLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTgwMDAiLCJwcyI6IlRlbGVncmFtIPCfkYnwn4+8IEBwbGFuQl9uZXQgIOKAoiAwOSIsInNjeSI6ImF1dG8iLCJzbmkiOiJjb21tdW5pdHkuZmFzdGx5LnN0ZWFtc3RhdGljLmNvbSIsInRscyI6Im5vbmUiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0="
-  },
-  {
-   "protocol": "vmess",
-   "host": "45.86.51.17",
-   "port": 1270,
-   "latency": 144,
-   "uri": "vmess://eyJhZGQiOiI0NS44Ni41MS4xNyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6IkBWMnJheV9BbHBoYfCfg48gNiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ=="
+   "latency": 132,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.152.155.204:19999#@ConfigV2RayNG"
   },
   {
    "protocol": "shadowsocks",
-   "host": "162.251.60.26",
+   "host": "173.232.182.45",
    "port": 19999,
-   "latency": 145,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@162.251.60.26:19999#⚡16 | ⚡Telegram = t.me/ex_proxies"
+   "latency": 135,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.182.45:19999#@ConfigV2RayNG"
   },
   {
    "protocol": "shadowsocks",
-   "host": "173.232.186.18",
-   "port": 19999,
-   "latency": 146,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.186.18:19999#[✅] [🇺🇸 US] SS | src:0xradikal-all | 7ms"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "38.107.226.124",
+   "host": "67.220.73.222",
    "port": 19999,
    "latency": 150,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.107.226.124:19999#[✅] [🇺🇸 US] SS | src:0xradikal-all | 2ms"
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@67.220.73.222:19999#نتورلد تو تلگرام جستجو کنید‼️‼️"
+  },
+  {
+   "protocol": "vmess",
+   "host": "216.122.186.51",
+   "port": 11371,
+   "latency": 153,
+   "uri": "vmess://eyJhZGQiOiIyMTYuMTIyLjE4Ni41MSIsImFpZCI6IjAiLCJhbHBuIjpudWxsLCJmcCI6bnVsbCwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgRUY3MjA3IiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoxMTM3MSwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCBFRjcyMDciLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjpudWxsLCJ2IjpudWxsfQ=="
   },
   {
    "protocol": "shadowsocks",
-   "host": "45.86.51.18",
+   "host": "38.128.66.211",
    "port": 19999,
-   "latency": 158,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.51.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-45.86.51.18-0144"
+   "latency": 156,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.128.66.211:19999#@ConfigV2RayNG"
   },
   {
    "protocol": "shadowsocks",
-   "host": "193.151.163.18",
-   "port": 19999,
-   "latency": 158,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.163.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-193.151.163.18-0142"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "172.111.38.94",
-   "port": 19999,
-   "latency": 158,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.38.94:19999#🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "38.128.66.190",
-   "port": 19999,
-   "latency": 160,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.128.66.190:19999#@ConfigV2RayNG"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "38.91.100.228",
-   "port": 19999,
-   "latency": 162,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.91.100.228:19999#[✅] [🇺🇸 US] SS | src:0xradikal-all | 8ms"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "38.91.107.57",
-   "port": 19999,
-   "latency": 164,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.91.107.57:19999#@ConfigV2RayNG"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "216.106.183.189",
+   "host": "38.64.138.103",
    "port": 19999,
    "latency": 165,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@216.106.183.189:19999#🇺🇸US-🚀@VPNine1"
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.64.138.103:19999#تو کانال نتورلد نباشید قطع میشن@networld_vpn"
   },
   {
    "protocol": "shadowsocks",
-   "host": "172.111.36.156",
+   "host": "67.220.73.178",
    "port": 19999,
    "latency": 166,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.111.36.156:19999#@ConfigV2RayNG"
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@67.220.73.178:19999#@ConfigV2RayNG"
   },
   {
    "protocol": "shadowsocks",
-   "host": "38.128.66.98",
+   "host": "172.111.38.72",
    "port": 19999,
    "latency": 169,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.128.66.98:19999#تو کانال نتورلد نباشید قطع میشن@networld_vpn"
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.38.72:19999#%F0%9F%87%BA%F0%9F%87%B8US-172.111.38.72-0327"
   },
   {
    "protocol": "shadowsocks",
-   "host": "142.202.49.109",
+   "host": "216.106.177.118",
    "port": 19999,
-   "latency": 170,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@142.202.49.109:19999#تو کانال نتورلد نباشید قطع میشن@networld_vpn"
+   "latency": 174,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.106.177.118:19999#@ConfigV2RayNG"
   },
   {
    "protocol": "vmess",
-   "host": "38.91.100.98",
-   "port": 1270,
-   "latency": 180,
-   "uri": "vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HuvCfh7gyNDY1MDEgfCDimqHvuI9UZWxlZ3JhbSA9IHQubWUvU09Ta2V5TkVUIiwgImFkZCI6ICIzOC45MS4xMDAuOTgiLCAicG9ydCI6IDEyNzAsICJhaWQiOiAwLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAidGxzIjogInRscyIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAieG1maGxweS5jb20ifQ=="
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "178.93.212.144",
-   "port": 19999,
-   "latency": 189,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.144:19999#%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.144-0162"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "178.93.212.117",
-   "port": 19999,
-   "latency": 189,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.117:19999#%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.117-0629"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "193.151.163.9",
-   "port": 19999,
-   "latency": 190,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@193.151.163.9:19999#@ConfigV2RayNG"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "178.93.212.216",
-   "port": 19999,
-   "latency": 191,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.216:19999#%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.216-0481"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "185.155.103.209",
-   "port": 19999,
-   "latency": 194,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.155.103.209:19999#%F0%9F%87%BA%F0%9F%87%B8US-185.155.103.209-0593"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "40.27.216.27",
-   "port": 19999,
-   "latency": 194,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@40.27.216.27:19999#%F0%9F%87%BA%F0%9F%87%B8US-40.27.216.27-0597"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "185.215.132.9",
-   "port": 19999,
-   "latency": 195,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.215.132.9:19999"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "67.220.67.32",
-   "port": 19999,
-   "latency": 196,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@67.220.67.32:19999#@ConfigV2RayNG"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "172.111.38.112",
-   "port": 19999,
-   "latency": 196,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.111.38.112:19999#@ConfigV2RayNG"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "23.108.41.71",
-   "port": 19999,
-   "latency": 198,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.108.41.71:19999#%F0%9F%87%BA%F0%9F%87%B8US-23.108.41.71-0156"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "178.93.212.36",
-   "port": 19999,
-   "latency": 199,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.36:19999#%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.36-0482"
-  },
-  {
-   "protocol": "vmess",
-   "host": "76.9.109.53",
-   "port": 1270,
-   "latency": 199,
-   "uri": "vmess://eyJhZGQiOiAiNzYuOS4xMDkuNTMiLCAiYWlkIjogIjAiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIiwgImhvc3QiOiAiIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJpbnNlY3VyZSI6ICIwIiwgIm5ldCI6ICJ0Y3AiLCAicGF0aCI6ICIiLCAicGNzIjogIiIsICJwb3J0IjogIjEyNzAiLCAicHMiOiAiXHU3ZjhlXHU1NmZkIFx1ODA1NFx1NTQwOFx1ODIyYVx1N2E3YVx1OTAxYVx1NGZlMVx1N2Y1MVx1N2VkYyhcdTUzMTdcdTkwZThcdTkwMWFcdTc1MjgpIiwgInNjeSI6ICJhdXRvIiwgInNlY3VyaXR5IjogImF1dG8iLCAic25pIjogInhtZmhscHkuY29tIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICJub25lIiwgInYiOiAiMiIsICJ2Y24iOiAiIn0="
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "172.111.36.151",
-   "port": 19999,
-   "latency": 201,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.36.151:19999#%F0%9F%87%BA%F0%9F%87%B8US-172.111.36.151-0289"
-  },
-  {
-   "protocol": "vmess",
-   "host": "216.122.186.26",
-   "port": 1270,
-   "latency": 202,
-   "uri": "vmess://eyJhZGQiOiIyMTYuMTIyLjE4Ni4yNiIsImFpZCI6IjAiLCJhbHBuIjpudWxsLCJmcCI6bnVsbCwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgQzQ1MTQzIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoxMjcwLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IEM0NTE0MyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOm51bGwsInYiOm51bGx9"
-  },
-  {
-   "protocol": "vmess",
-   "host": "68.67.199.242",
-   "port": 1270,
-   "latency": 209,
-   "uri": "vmess://eyJhZGQiOiI2OC42Ny4xOTkuMjQyIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmFtZSI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IEQyMjg0NSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoxMjcwLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IEQyMjg0NSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ=="
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "193.151.160.9",
-   "port": 19999,
-   "latency": 210,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.160.9:19999#%F0%9F%87%BA%F0%9F%87%B8US-193.151.160.9-0161"
-  },
-  {
-   "protocol": "vmess",
-   "host": "173.232.182.161",
-   "port": 1270,
-   "latency": 212,
-   "uri": "vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HuvCfh7hVU185fDIuMU1CL3MiLCAiYWRkIjogIjE3My4yMzIuMTgyLjE2MSIsICJwb3J0IjogMTI3MCwgImFpZCI6IDAsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJ0bHMiOiAidGxzIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJzbmkiOiAieG1maGxweS5jb20iLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWV9"
-  },
-  {
-   "protocol": "vmess",
-   "host": "193.151.163.6",
+   "host": "173.249.164.33",
    "port": 11371,
-   "latency": 213,
-   "uri": "vmess://eyJ2IjoiMiIsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgMUUxODA4IiwiYWRkIjoiMTkzLjE1MS4xNjMuNiIsInBvcnQiOiIxMTM3MSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoiIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20ifQ=="
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "207.210.125.9",
-   "port": 19999,
-   "latency": 213,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@207.210.125.9:19999#%DA%A9%D8%A7%D9%86%D8%A7%D9%84%20%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%DB%8C%20%D9%85%D8%A7%20%F0%9D%99%AB%F0%9D%9F%AE%F0%9D%99%A7%F0%9D%99%96%F0%9D%99%AE%F0%9D%99%89%F0%9D%99%82_%F0%9D%99%88%F0%9D%99%96%F0%9D%99%A9%F0%9D%99%A8%F0%9D%99%AA%F0%9D%99%A7%F0%9D%99%9E%40"
+   "latency": 174,
+   "uri": "vmess://eyJhZGQiOiIxNzMuMjQ5LjE2NC4zMyIsImFpZCI6IjAiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBvcnQiOiIxMTM3MSIsInBzIjoi4pqhMTYgfCDimqFUZWxlZ3JhbSA9IHQubWUvZXhfcHJveGllcyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiIiLCJ2IjoiMiJ9"
   },
   {
    "protocol": "vmess",
-   "host": "67.220.95.205",
-   "port": 11371,
-   "latency": 214,
-   "uri": "vmess://eyJhZGQiOiI2Ny4yMjAuOTUuMjA1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTEzNzEiLCJwcyI6Itiq2Ygg2qnYp9mG2KfZhCDZhtiq2YjYsdmE2K8g2YbYqNin2LTbjNivINmC2LfYuSDZhduM2LTZhlxuQG5ldHdvcmxkX3ZwbiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiIiLCJ2IjoiMiJ9"
-  },
-  {
-   "protocol": "vmess",
-   "host": "31.59.70.8",
+   "host": "38.64.138.6",
    "port": 1270,
-   "latency": 216,
-   "uri": "vmess://eyJhZGQiOiIzMS41OS43MC44IiwiYWlkIjoiMCIsImFscG4iOm51bGwsImZwIjpudWxsLCJob3N0IjoieG1maGxweS5jb20iLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCBBMEQwRTMiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOjEyNzAsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgQTBEMEUzIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6bnVsbCwidiI6bnVsbH0="
+   "latency": 174,
+   "uri": "vmess://eyJhZGQiOiIzOC42NC4xMzguNiIsImFpZCI6IjAiLCJhbHBuIjpudWxsLCJmcCI6bnVsbCwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgRjlDOTk5IiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoxMjcwLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IEY5Qzk5OSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOm51bGwsInYiOm51bGx9"
   },
   {
    "protocol": "vmess",
-   "host": "173.232.182.35",
+   "host": "173.232.182.134",
    "port": 1270,
-   "latency": 219,
-   "uri": "vmess://eyJhZGQiOiIxNzMuMjMyLjE4Mi4zNSIsImFpZCI6IjAiLCJhbHBuIjpudWxsLCJmcCI6bnVsbCwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgMUFFN0VBIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoxMjcwLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDFBRTdFQSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOm51bGwsInYiOm51bGx9"
+   "latency": 175,
+   "uri": "vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HuvCfh7hVU18xOXwxLjZNQi9zIiwgImFkZCI6ICIxNzMuMjMyLjE4Mi4xMzQiLCAicG9ydCI6IDEyNzAsICJhaWQiOiAwLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAidGxzIjogInRscyIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAic25pIjogInhtZmhscHkuY29tIiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlfQ=="
+  },
+  {
+   "protocol": "vless",
+   "host": "162.159.228.255",
+   "port": 443,
+   "latency": 178,
+   "uri": "vless://b135a1e0-ebdb-4d46-b3fa-bd1e78580244@162.159.228.255:443?security=tls&type=ws&path=/@Marisa_kristi&host=wjwkhoaftdgrt8qus.mp8pmwdgwf3sdapasouszjobjr57nrxxgtx9n.workers.dev&packetEncoding=xudp&sni=wjwkhoaftdgrt8qus.mp8pmwdgwf3sdapasouszjobjr57nrxxgtx9n.workers.dev&fp=chrome#CF%E4%B8%AD%E8%BD%AC_1221117817"
   },
   {
    "protocol": "shadowsocks",
    "host": "216.152.155.208",
    "port": 19999,
-   "latency": 221,
+   "latency": 182,
    "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.152.155.208:19999#@ConfigV2RayNG"
   },
   {
    "protocol": "shadowsocks",
-   "host": "84.20.18.99",
+   "host": "67.220.74.86",
    "port": 19999,
-   "latency": 221,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@84.20.18.99:19999#%F0%9F%87%BA%F0%9F%87%B8US-84.20.18.99-0168"
+   "latency": 183,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@67.220.74.86:19999#%F0%9F%87%BA%F0%9F%87%B8US-67.220.74.86-0251"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "76.9.109.18",
+   "port": 19999,
+   "latency": 186,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@76.9.109.18:19999#🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "68.233.42.146",
+   "port": 19999,
+   "latency": 187,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.233.42.146:19999#@ConfigV2RayNG"
   },
   {
    "protocol": "vmess",
-   "host": "173.232.182.98",
-   "port": 1270,
-   "latency": 222,
-   "uri": "vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HuvCfh7gyNDc5MTkgfCDimqHvuI9UZWxlZ3JhbSA9IHQubWUvU09Ta2V5TkVUIiwgImFkZCI6ICIxNzMuMjMyLjE4Mi45OCIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAieG1maGxweS5jb20iLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20ifQ=="
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "216.106.182.134",
-   "port": 19999,
-   "latency": 223,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.106.182.134:19999#@ConfigV2RayNG"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "45.129.133.9",
-   "port": 19999,
-   "latency": 229,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.129.133.9:19999#@ConfigV2RayNG"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "45.86.50.9",
-   "port": 19999,
-   "latency": 230,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.50.9:19999#%F0%9F%87%BA%F0%9F%87%B8US-45.86.50.9-0239"
-  },
-  {
-   "protocol": "vmess",
-   "host": "68.67.199.114",
+   "host": "216.122.186.60",
    "port": 11371,
-   "latency": 234,
-   "uri": "vmess://eyJhZGQiOiI2OC42Ny4xOTkuMTE0IiwiYWlkIjoiMCIsImFscG4iOm51bGwsImZwIjpudWxsLCJob3N0IjoieG1maGxweS5jb20iLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCBFNUIxNzEiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOjExMzcxLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IEU1QjE3MSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOm51bGwsInYiOm51bGx9"
+   "latency": 189,
+   "uri": "vmess://eyJhZGQiOiIyMTYuMTIyLjE4Ni42MCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgQkUxODBCIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOjExMzcxLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IEJFMTgwQiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ=="
   },
   {
    "protocol": "shadowsocks",
-   "host": "176.126.194.45",
+   "host": "149.40.57.138",
    "port": 19999,
-   "latency": 234,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@176.126.194.45:19999#%F0%9F%87%BA%F0%9F%87%B8US-176.126.194.45-0174"
+   "latency": 190,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.40.57.138:19999#%F0%9F%87%BA%F0%9F%87%B8US-149.40.57.138-0248"
   },
   {
    "protocol": "vmess",
-   "host": "38.64.138.187",
-   "port": 1270,
-   "latency": 236,
-   "uri": "vmess://eyJhZGQiOiIzOC42NC4xMzguMTg3IiwiYWlkIjoiMCIsImFscG4iOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6Ilx1ZDgzY1x1ZGRmYVx1ZDgzY1x1ZGRmOCBKb2luK1RlbGVncmFtOkBGYXJhaF9WUE4gXHVkODNjXHVkZGZhXHVkODNjXHVkZGY4Iiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInNraXAtY2VydC12ZXJpZnkiOnRydWV9"
-  },
-  {
-   "protocol": "vmess",
-   "host": "45.43.206.15",
+   "host": "173.232.182.42",
    "port": 11371,
-   "latency": 239,
-   "uri": "vmess://eyJhZGQiOiI0NS40My4yMDYuMTUiLCJhaWQiOiIwIiwiYWxwbiI6bnVsbCwiZnAiOm51bGwsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmFtZSI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDdBNDBGQiIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6MTEzNzEsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgN0E0MEZCIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6bnVsbCwidiI6bnVsbH0="
+   "latency": 196,
+   "uri": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGZhXHVkODNjXHVkZGY4IEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZmFcdWQ4M2NcdWRkZjgiLCJhZGQiOiIxNzMuMjMyLjE4Mi40MiIsInBvcnQiOjExMzcxLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsInRscyI6InRscyIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1Iiwic25pIjoieG1maGxweS5jb20iLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlfQ=="
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "178.93.212.45",
+   "port": 19999,
+   "latency": 198,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.45:19999#%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.45-0195"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "76.9.109.63",
+   "port": 19999,
+   "latency": 199,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@76.9.109.63:19999#%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.63-0140"
   },
   {
    "protocol": "vmess",
-   "host": "68.67.199.78",
+   "host": "68.67.199.159",
    "port": 11371,
-   "latency": 241,
-   "uri": "vmess://eyJhZGQiOiI2OC42Ny4xOTkuNzgiLCJhaWQiOiIwIiwiYWxwbiI6bnVsbCwiZnAiOm51bGwsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmFtZSI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDhGMDM3MyIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6MTEzNzEsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgOEYwMzczIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6bnVsbCwidiI6bnVsbH0="
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "149.40.57.133",
-   "port": 19999,
-   "latency": 243,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.40.57.133:19999#%F0%9F%87%BA%F0%9F%87%B8US-149.40.57.133-0337"
+   "latency": 202,
+   "uri": "vmess://eyJhZGQiOiI2OC42Ny4xOTkuMTU5IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCAxMEVCMzMiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6MTEzNzEsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgMTBFQjMzIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9"
   },
   {
    "protocol": "vmess",
-   "host": "38.86.135.183",
+   "host": "67.220.73.211",
    "port": 1270,
-   "latency": 244,
-   "uri": "vmess://eyJhZGQiOiIzOC44Ni4xMzUuMTgzIiwiYWlkIjoiMCIsImFscG4iOm51bGwsImZwIjpudWxsLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgQ0Q2NjVEIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoxMjcwLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IENENjY1RCIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOm51bGwsInYiOm51bGx9"
+   "latency": 203,
+   "uri": "vmess://eyJhZGQiOiI2Ny4yMjAuNzMuMjExIiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IEM5Qzc1QSIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9"
+  },
+  {
+   "protocol": "vmess",
+   "host": "68.67.199.105",
+   "port": 11371,
+   "latency": 203,
+   "uri": "vmess://eyJhZGQiOiI2OC42Ny4xOTkuMTA1IiwiYWlkIjoiMCIsImFscG4iOm51bGwsImZwIjpudWxsLCJob3N0IjoieG1maGxweS5jb20iLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCBFOTEyMUMiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOjExMzcxLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IEU5MTIxQyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOm51bGwsInYiOm51bGx9"
+  },
+  {
+   "protocol": "vmess",
+   "host": "68.67.199.141",
+   "port": 11371,
+   "latency": 204,
+   "uri": "vmess://eyJhZGQiOiI2OC42Ny4xOTkuMTQxIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCAzRkQyNTEiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6MTEzNzEsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgM0ZEMjUxIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9"
   },
   {
    "protocol": "shadowsocks",
-   "host": "178.93.212.18",
+   "host": "216.106.178.233",
    "port": 19999,
-   "latency": 245,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.18:19999#🇨🇦[openproxylist.com] ss-CA"
+   "latency": 205,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.106.178.233:19999#@VPsave"
   },
   {
    "protocol": "shadowsocks",
-   "host": "173.232.182.81",
+   "host": "84.20.27.183",
    "port": 19999,
-   "latency": 248,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@173.232.182.81:19999#⚡05 | ⚡Telegram = t.me/ex_proxies"
+   "latency": 205,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@84.20.27.183:19999#%F0%9F%87%BA%F0%9F%87%B8US-84.20.27.183-0167"
+  },
+  {
+   "protocol": "vless",
+   "host": "104.18.83.84",
+   "port": 8443,
+   "latency": 207,
+   "uri": "vless://2e87dd5b-ca5b-4d8b-9bf0-0ed9dfa43da2@104.18.83.84:8443?security=tls&type=ws&path=%2F&host=worker3.hiyere5918.workers.dev&packetEncoding=xudp&sni=worker3.hiyere5918.workers.dev&fp=firefox#CF%E4%B8%AD%E8%BD%AC_1221114046"
+  },
+  {
+   "protocol": "vmess",
+   "host": "38.83.113.86",
+   "port": 1270,
+   "latency": 208,
+   "uri": "vmess://eyJhZGQiOiIzOC44My4xMTMuODYiLCJhaWQiOjAsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCA4MDhCRTEiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ=="
+  },
+  {
+   "protocol": "vless",
+   "host": "172.66.44.200",
+   "port": 443,
+   "latency": 208,
+   "uri": "vless://3dc83518-4002-485e-a066-d3bbcaaa2b2e@172.66.44.200:443?security=tls&type=ws&path=%2F1WWzkWgNslKTcceU%3Fed%3D2560&host=k9-85j.pages.dev&packetEncoding=xudp&sni=K9-85J.paGEs.Dev&fp=randomized#CF%E4%B8%AD%E8%BD%AC_1221117646"
+  },
+  {
+   "protocol": "vless",
+   "host": "172.67.204.145",
+   "port": 2053,
+   "latency": 208,
+   "uri": "vless://40af9131-d540-448a-bc56-5bba147a1dc3@172.67.204.145:2053?security=tls&type=ws&path=%2F&host=proxy-1cu.pages.dev&packetEncoding=xudp&alpn=http%2F1.1&sni=proxy-1cu.pages.dev&fp=random&encryption=none#CF%E4%B8%AD%E8%BD%AC_1221114203"
   },
   {
    "protocol": "shadowsocks",
-   "host": "157.254.251.9",
-   "port": 19999,
-   "latency": 250,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@157.254.251.9:19999#%F0%9F%87%BA%F0%9F%87%B8US-157.254.251.9-0664"
+   "host": "138.197.89.234",
+   "port": 28960,
+   "latency": 209,
+   "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpEWlJ5NFEzUUgwalVHZktGbDJqRENa@138.197.89.234:28960#@AZARBAYJB1"
+  },
+  {
+   "protocol": "vless",
+   "host": "190.93.244.166",
+   "port": 2096,
+   "latency": 210,
+   "uri": "vless://b2853d19-fada-44dc-8d44-967d1af122e0@190.93.244.166:2096?security=tls&type=ws&path=%2FeyJqdW5rIjoiWmFzVk5rd2siLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByZWZpeCIsInBhbmVsSVBzIjpbIlsyYTAyOjg5ODoxNDY6NjQ6Ol0iXX0%3D&host=wqa3miojjr8fyozhiui--su3-ucg1gdx.pages.dev&packetEncoding=xudp&sni=wqa3miojjr8fyozhiui--su3-ucg1gdx.pages.dev&fp=chrome#CF%E4%B8%AD%E8%BD%AC_1221116907"
+  },
+  {
+   "protocol": "vmess",
+   "host": "45.43.206.114",
+   "port": 11371,
+   "latency": 211,
+   "uri": "vmess://eyJhZGQiOiI0NS40My4yMDYuMTE0IiwiYWlkIjoiMCIsImFscG4iOm51bGwsImZwIjpudWxsLCJob3N0IjoieG1maGxweS5jb20iLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCA3QTIxOUQiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOjExMzcxLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDdBMjE5RCIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOm51bGwsInYiOm51bGx9"
+  },
+  {
+   "protocol": "vless",
+   "host": "172.64.146.100",
+   "port": 2096,
+   "latency": 213,
+   "uri": "vless://13a35482-25e7-4939-831f-4fb3b70c493a@172.64.146.100:2096?sni=jghj-4yv.pages.dev&type=ws&host=jghj-4yv.pages.dev&path=/res/downloads/image/proxyip=ProxyIP.US.CMLiussss.netfp=chrome&security=tls#CF%E4%B8%AD%E8%BD%AC_1221112307"
   },
   {
    "protocol": "shadowsocks",
-   "host": "173.232.182.162",
+   "host": "38.121.43.38",
    "port": 19999,
-   "latency": 251,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.182.162:19999#تو کانال نتورلد نباشید قطع میشن@networld_vpn"
+   "latency": 214,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.121.43.38:19999#%F0%9F%87%BA%F0%9F%87%B8US-38.121.43.38-0193"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "40.27.216.9",
+   "port": 19999,
+   "latency": 216,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@40.27.216.9:19999#%F0%9F%87%BA%F0%9F%87%B8US-40.27.216.9-0162"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "178.93.212.162",
+   "port": 19999,
+   "latency": 217,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.162:19999#%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.162-2881"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "176.116.35.9",
+   "port": 19999,
+   "latency": 218,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@176.116.35.9:19999#@ConfigV2RayNG"
   },
   {
    "protocol": "shadowsocks",
    "host": "38.110.1.151",
    "port": 19999,
-   "latency": 252,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.110.1.151:19999#[21114] - Telegram : @V2All"
+   "latency": 219,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.110.1.151:19999#@VPsave"
   },
   {
    "protocol": "shadowsocks",
-   "host": "67.220.70.102",
+   "host": "66.163.123.48",
    "port": 19999,
-   "latency": 252,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@67.220.70.102:19999#%F0%9F%87%BA%F0%9F%87%B8US-67.220.70.102-0276"
+   "latency": 219,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@66.163.123.48:19999#@ConfigV2RayNG"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "172.111.38.93",
+   "port": 19999,
+   "latency": 219,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.111.38.93:19999#@ConfigV2RayNG"
   },
   {
    "protocol": "vmess",
-   "host": "178.93.212.89",
+   "host": "45.86.51.17",
    "port": 1270,
-   "latency": 253,
-   "uri": "vmess://eyJhZGQiOiIxNzguOTMuMjEyLjg5IiwiYWlkIjoiMCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmFtZSI6IkNBIPCfh6jwn4emIHwgQFJheWRpa2FseCB8IDJERDdDRSIsIm5ldCI6InRjcCIsInBvcnQiOjEyNzAsInBzIjoiQ0Eg8J+HqPCfh6YgfCBAUmF5ZGlrYWx4IHwgMkREN0NFIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6IiIsInYiOiIyIn0="
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "95.215.201.18",
-   "port": 19999,
-   "latency": 254,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@95.215.201.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-95.215.201.18-0170"
+   "latency": 219,
+   "uri": "vmess://eyJhZGQiOiAiNDUuODYuNTEuMTciLCAiYWlkIjogIjAiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIiwgImhvc3QiOiAiIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJpbnNlY3VyZSI6ICIwIiwgIm5ldCI6ICJ0Y3AiLCAicGF0aCI6ICIiLCAicGNzIjogIiIsICJwb3J0IjogIjEyNzAiLCAicHMiOiAiXHVkODNkXHVkZDM1QGNoaWxsZ3V5X3ZwbiIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAieG1maGxweS5jb20iLCAidGxzIjogInRscyIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIiwgInZjbiI6ICIifQ=="
   },
   {
    "protocol": "vmess",
-   "host": "45.43.206.141",
-   "port": 11371,
-   "latency": 254,
-   "uri": "vmess://eyJhZGQiOiI0NS40My4yMDYuMTQxIiwiYWlkIjoiMCIsImFscG4iOm51bGwsImZwIjpudWxsLCJob3N0IjoieG1maGxweS5jb20iLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCA5MTA3RTUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOjExMzcxLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDkxMDdFNSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOm51bGwsInYiOm51bGx9"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "178.93.212.27",
-   "port": 19999,
-   "latency": 255,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.27:19999#%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.27-0615"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "51.222.12.127",
-   "port": 445,
-   "latency": 255,
-   "uri": "ss://YWVzLTI1Ni1nY206ekROVmVkUkZQUWV4Rzl2@51.222.12.127:445#%F0%9F%87%A8%F0%9F%87%A6CA-51.222.12.127-0486"
-  },
-  {
-   "protocol": "vmess",
-   "host": "76.9.109.6",
-   "port": 11371,
-   "latency": 255,
-   "uri": "vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HuvCfh7hVU18xNHwyLjVNQi9zIiwgImFkZCI6ICI3Ni45LjEwOS42IiwgInBvcnQiOiAxMTM3MSwgImFpZCI6IDAsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJ0bHMiOiAidGxzIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJzbmkiOiAieG1maGxweS5jb20iLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWV9"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "67.220.74.42",
-   "port": 19999,
-   "latency": 258,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@67.220.74.42:19999#@ConfigV2RayNG"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "79.110.53.2",
-   "port": 19999,
-   "latency": 261,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.110.53.2:19999#🇺🇸247865 | ⚡️Telegram = t.me/SOSkeyNET"
-  },
-  {
-   "protocol": "vmess",
-   "host": "45.43.206.161",
+   "host": "173.232.182.17",
    "port": 1270,
-   "latency": 261,
-   "uri": "vmess://eyJhZGQiOiI0NS40My4yMDYuMTYxIiwiYWlkIjoiMCIsImFscG4iOm51bGwsImZwIjpudWxsLCJob3N0IjoieG1maGxweS5jb20iLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCA1RDc0RTAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOjEyNzAsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgNUQ3NEUwIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6bnVsbCwidiI6bnVsbH0="
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "216.106.182.85",
-   "port": 19999,
-   "latency": 263,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@216.106.182.85:19999#%F0%9F%87%BA%F0%9F%87%B8US-216.106.182.85-0312"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "15.204.106.165",
-   "port": 19999,
-   "latency": 263,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@15.204.106.165:19999#%F0%9F%87%BA%F0%9F%87%B8US-15.204.106.165-0297"
-  },
-  {
-   "protocol": "vmess",
-   "host": "31.56.102.6",
-   "port": 11371,
-   "latency": 263,
-   "uri": "vmess://eyJhZGQiOiIzMS41Ni4xMDIuNiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjExMzcxIiwicHMiOiJUZWwtQFByb3h5TXRBbHBoYfCflrzvuI8gNyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ=="
-  },
-  {
-   "protocol": "vmess",
-   "host": "68.67.199.222",
-   "port": 11371,
-   "latency": 263,
-   "uri": "vmess://eyJhZGQiOiI2OC42Ny4xOTkuMjIyIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCBBQTYyOTciLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6MTEzNzEsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgQUE2Mjk3Iiwic2N5IjoiYXV0byIsInNraXAtY2VydC12ZXJpZnkiOnRydWUsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9"
-  },
-  {
-   "protocol": "vmess",
-   "host": "176.116.33.15",
-   "port": 11371,
-   "latency": 264,
-   "uri": "vmess://eyJhZGQiOiIxNzYuMTE2LjMzLjE1IiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjExMzcxIiwicHMiOiLimqEwOCB8IOKaoVRlbGVncmFtID0gdC5tZS9leF9wcm94aWVzIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0="
-  },
-  {
-   "protocol": "vmess",
-   "host": "173.232.182.80",
-   "port": 1270,
-   "latency": 268,
-   "uri": "vmess://eyJhZGQiOiIxNzMuMjMyLjE4Mi44MCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiJjaHJvbWUiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6IkB2MnJheTMxMyDaqdin2YbYp9mE2YXZiNmGIPCfh6nwn4eqIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9"
-  },
-  {
-   "protocol": "vmess",
-   "host": "178.93.212.150",
-   "port": 11371,
-   "latency": 269,
-   "uri": "vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HqPCfh6ZDQV8zfDEuNU1CL3MiLCAiYWRkIjogIjE3OC45My4yMTIuMTUwIiwgInBvcnQiOiAxMTM3MSwgImFpZCI6IDAsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJ0bHMiOiAidGxzIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJzbmkiOiAieG1maGxweS5jb20ifQ=="
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "178.93.212.108",
-   "port": 19999,
-   "latency": 271,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.108:19999#🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦"
-  },
-  {
-   "protocol": "vmess",
-   "host": "45.43.192.44",
-   "port": 1270,
-   "latency": 273,
-   "uri": "vmess://eyJhZGQiOiI0NS40My4xOTIuNDQiLCJhaWQiOiIwIiwiYWxwbiI6bnVsbCwiZnAiOm51bGwsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmFtZSI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDgxQUU1NyIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6MTI3MCwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCA4MUFFNTciLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjpudWxsLCJ2IjpudWxsfQ=="
-  },
-  {
-   "protocol": "vmess",
-   "host": "50.3.39.44",
-   "port": 1270,
-   "latency": 275,
-   "uri": "vmess://eyJhZGQiOiI1MC4zLjM5LjQ0IiwiYWlkIjowLCJob3N0IjoieG1maGxweS5jb20iLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoxMjcwLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDAwNjZCMyIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCAwMDY2QjMiLCJzY3kiOiJhdXRvIn0="
-  },
-  {
-   "protocol": "vmess",
-   "host": "40.27.216.8",
-   "port": 1270,
-   "latency": 278,
-   "uri": "vmess://eyJhZGQiOiI0MC4yNy4yMTYuOCIsImFpZCI6MCwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6MTI3MCwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCAyOUVBQTYiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgMjlFQUE2Iiwic2N5IjoiYXV0byJ9"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "67.220.67.172",
-   "port": 19999,
-   "latency": 279,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@67.220.67.172:19999#@ConfigV2RayNG"
-  },
-  {
-   "protocol": "vmess",
-   "host": "207.210.125.15",
-   "port": 11371,
-   "latency": 280,
-   "uri": "vmess://eyJhZGQiOiIyMDcuMjEwLjEyNS4xNSIsImFpZCI6IjAiLCJhbHBuIjpudWxsLCJmcCI6bnVsbCwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgNDg1NzdFIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoxMTM3MSwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCA0ODU3N0UiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjpudWxsLCJ2IjpudWxsfQ=="
-  },
-  {
-   "protocol": "vmess",
-   "host": "40.27.216.71",
-   "port": 1270,
-   "latency": 282,
-   "uri": "vmess://eyJhZGQiOiI0MC4yNy4yMTYuNzEiLCJhaWQiOjAsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOjEyNzAsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgQzJFMTA1Iiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9"
-  },
-  {
-   "protocol": "vmess",
-   "host": "38.64.138.197",
-   "port": 1270,
-   "latency": 283,
-   "uri": "vmess://eyJhZGQiOiIzOC42NC4xMzguMTk3IiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgRTM5ODlCIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOjEyNzAsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgRTM5ODlCIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "152.233.17.88",
-   "port": 19999,
-   "latency": 284,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@152.233.17.88:19999#%F0%9F%87%BA%F0%9F%87%B8US-152.233.17.88-0169"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "158.173.4.209",
-   "port": 19999,
-   "latency": 288,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.4.209:19999#%F0%9F%87%BA%F0%9F%87%B8US-158.173.4.209-0171"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "178.93.212.234",
-   "port": 19999,
-   "latency": 291,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.234:19999#%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.234-0610"
-  },
-  {
-   "protocol": "vmess",
-   "host": "68.67.199.186",
-   "port": 11371,
-   "latency": 291,
-   "uri": "vmess://eyJhZGQiOiI2OC42Ny4xOTkuMTg2IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmFtZSI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDc0RDQ0MyIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoxMTM3MSwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCA3NEQ0NDMiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0="
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "38.121.43.208",
-   "port": 19999,
-   "latency": 294,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.121.43.208:19999#@ConfigV2RayNG"
-  },
-  {
-   "protocol": "vmess",
-   "host": "38.128.66.119",
-   "port": 1270,
-   "latency": 295,
-   "uri": "vmess://eyJhZGQiOiIzOC4xMjguNjYuMTE5IiwiYWlkIjoiMCIsImFscG4iOm51bGwsImZwIjpudWxsLCJob3N0IjoieG1maGxweS5jb20iLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCA3M0Y4ODMiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOjEyNzAsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgNzNGODgzIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6bnVsbCwidiI6bnVsbH0="
-  },
-  {
-   "protocol": "vmess",
-   "host": "207.210.125.6",
-   "port": 11371,
-   "latency": 300,
-   "uri": "vmess://eyJhZGQiOiIyMDcuMjEwLjEyNS42IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCAyMTYyMkUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6MTEzNzEsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgMjE2MjJFIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9"
-  },
-  {
-   "protocol": "vmess",
-   "host": "178.93.212.233",
-   "port": 1270,
-   "latency": 300,
-   "uri": "vmess://eyJhZGQiOiAiMTc4LjkzLjIxMi4yMzMiLCAiYWlkIjogMCwgImFscG4iOiAiIiwgImZwIjogIiIsICJob3N0IjogIiIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAibmV0IjogInRjcCIsICJwYXRoIjogIiIsICJwb3J0IjogMTI3MCwgInBzIjogIlx1NGU0Y1x1NTE0Ylx1NTE3MCBWMkNST1NTLkNPTSIsICJzY3kiOiAiYXV0byIsICJzZWN1cml0eSI6ICJhdXRvIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIifQ=="
-  },
-  {
-   "protocol": "vmess",
-   "host": "68.67.199.233",
-   "port": 1270,
-   "latency": 301,
-   "uri": "vmess://eyJhZGQiOiI2OC42Ny4xOTkuMjMzIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmFtZSI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDk4MzQzMSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoxMjcwLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDk4MzQzMSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ=="
-  },
-  {
-   "protocol": "vmess",
-   "host": "50.3.39.60",
-   "port": 11371,
-   "latency": 301,
-   "uri": "vmess://eyJhZGQiOiI1MC4zLjM5LjYwIiwiYWlkIjoiMCIsImFscG4iOm51bGwsImZwIjpudWxsLCJob3N0IjoieG1maGxweS5jb20iLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCBGMUE2RTYiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOjExMzcxLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IEYxQTZFNiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOm51bGwsInYiOm51bGx9"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "40.27.216.72",
-   "port": 19999,
-   "latency": 309,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@40.27.216.72:19999#🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸"
-  },
-  {
-   "protocol": "vmess",
-   "host": "178.93.212.186",
-   "port": 11371,
-   "latency": 310,
-   "uri": "vmess://eyJhZGQiOiIxNzguOTMuMjEyLjE4NiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjExMzcxIiwicHMiOiLwn4eo8J+HpjE4IHwg4pqhVGVsZWdyYW0gPSB0Lm1lL2V4X3Byb3hpZXMiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0="
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "38.64.138.138",
-   "port": 19999,
-   "latency": 311,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.64.138.138:19999?udp=1#🇺🇸247929 | ⚡️Telegram = t.me/SOSkeyNET"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "173.244.56.6",
-   "port": 443,
-   "latency": 312,
-   "uri": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@173.244.56.6:443#%F0%9F%87%BA%F0%9F%87%B8US-173.244.56.6-0234"
-  },
-  {
-   "protocol": "vmess",
-   "host": "45.43.206.42",
-   "port": 11371,
-   "latency": 312,
-   "uri": "vmess://eyJhZGQiOiI0NS40My4yMDYuNDIiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgRDBGMUQzIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOjExMzcxLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IEQwRjFEMyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ=="
-  },
-  {
-   "protocol": "vmess",
-   "host": "158.173.4.208",
-   "port": 1270,
-   "latency": 314,
-   "uri": "vmess://eyJ2IjogbnVsbCwgInBzIjogIlsyMTExOF0gLSBUZWxlZ3JhbSA6IEBWMkFsbCIsICJhZGQiOiAiMTU4LjE3My40LjIwOCIsICJwb3J0IjogMTI3MCwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiBudWxsLCAibmV0IjogInRjcCIsICJ0eXBlIjogbnVsbCwgImhvc3QiOiAieG1maGxweS5jb20iLCAiYWxwbiI6IG51bGwsICJwYXRoIjogIi8iLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiZnAiOiBudWxsfQ=="
-  },
-  {
-   "protocol": "vmess",
-   "host": "173.232.201.8",
-   "port": 1270,
-   "latency": 316,
-   "uri": "vmess://eyJhZGQiOiIxNzMuMjMyLjIwMS44IiwiYWlkIjoiMCIsImFscG4iOm51bGwsImZwIjpudWxsLCJob3N0IjoieG1maGxweS5jb20iLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCAxQTdGRDYiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOjEyNzAsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgMUE3RkQ2Iiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6bnVsbCwidiI6bnVsbH0="
-  },
-  {
-   "protocol": "vmess",
-   "host": "68.67.199.132",
-   "port": 11371,
-   "latency": 318,
-   "uri": "vmess://eyJhZGQiOiI2OC42Ny4xOTkuMTMyIiwiYWlkIjoiMCIsImFscG4iOm51bGwsImZwIjpudWxsLCJob3N0IjoieG1maGxweS5jb20iLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCAwNjUwQjEiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOjExMzcxLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDA2NTBCMSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOm51bGwsInYiOm51bGx9"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "40.27.216.81",
-   "port": 19999,
-   "latency": 322,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@40.27.216.81:19999#@ConfigV2RayNG"
-  },
-  {
-   "protocol": "vmess",
-   "host": "38.91.107.49",
-   "port": 18000,
-   "latency": 322,
-   "uri": "vmess://eyJhZGQiOiIzOC45MS4xMDcuNDkiLCJhaWQiOjAsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwicG9ydCI6MTgwMDAsInBzIjoi8J+HuvCfh7hfVVNf576O5Zu9IMK3IHByb3h5X3Bvb2w6VjJSYXlBdXRvQ29uZmlnIiwic2VjdXJpdHkiOiJhdXRvIn0="
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "157.254.251.18",
-   "port": 19999,
-   "latency": 323,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@157.254.251.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-157.254.251.18-0211"
-  },
-  {
-   "protocol": "vmess",
-   "host": "45.43.206.87",
-   "port": 11371,
-   "latency": 323,
-   "uri": "vmess://eyJhZGQiOiI0NS40My4yMDYuODciLCJhaWQiOjAsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOjExMzcxLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IEI2NzNENSIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCBCNjczRDUiLCJzY3kiOiJhdXRvIn0="
-  },
-  {
-   "protocol": "vmess",
-   "host": "185.116.172.6",
-   "port": 11371,
-   "latency": 324,
-   "uri": "vmess://eyJhZGQiOiIxODUuMTE2LjE3Mi42IiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjExMzcxIiwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCBFM0I4NEUiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ=="
-  },
-  {
-   "protocol": "vmess",
-   "host": "173.232.201.26",
-   "port": 1270,
-   "latency": 330,
-   "uri": "vmess://eyJhZGQiOiIxNzMuMjMyLjIwMS4yNiIsImFpZCI6IjAiLCJhbHBuIjpudWxsLCJmcCI6bnVsbCwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgNUExMEQ1IiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoxMjcwLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDVBMTBENSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOm51bGwsInYiOm51bGx9"
-  },
-  {
-   "protocol": "vmess",
-   "host": "50.3.39.6",
-   "port": 11371,
-   "latency": 331,
-   "uri": "vmess://eyJhZGQiOiI1MC4zLjM5LjYiLCJhaWQiOiIwIiwiYWxwbiI6bnVsbCwiZnAiOm51bGwsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmFtZSI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IEI2OEJEMyIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6MTEzNzEsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgQjY4QkQzIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6bnVsbCwidiI6bnVsbH0="
-  },
-  {
-   "protocol": "vmess",
-   "host": "142.202.49.106",
-   "port": 11371,
-   "latency": 333,
-   "uri": "vmess://eyJhZGQiOiIxNDIuMjAyLjQ5LjEwNiIsImFpZCI6IjAiLCJhbHBuIjpudWxsLCJmcCI6bnVsbCwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmFtZSI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDcyNDVFRiIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6MTEzNzEsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgNzI0NUVGIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6bnVsbCwidiI6bnVsbH0="
-  },
-  {
-   "protocol": "vmess",
-   "host": "68.67.199.42",
-   "port": 11371,
-   "latency": 334,
-   "uri": "vmess://eyJhZGQiOiI2OC42Ny4xOTkuNDIiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgRTBCRUZCIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOjExMzcxLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IEUwQkVGQiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ=="
-  },
-  {
-   "protocol": "vmess",
-   "host": "68.67.199.213",
-   "port": 11371,
-   "latency": 335,
-   "uri": "vmess://eyJhZGQiOiI2OC42Ny4xOTkuMjEzIiwiYWlkIjoiMCIsImFscG4iOm51bGwsImZwIjpudWxsLCJob3N0IjoieG1maGxweS5jb20iLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCBEOERBNDAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOjExMzcxLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IEQ4REE0MCIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOm51bGwsInYiOm51bGx9"
-  },
-  {
-   "protocol": "vmess",
-   "host": "178.93.212.80",
-   "port": 1270,
-   "latency": 342,
-   "uri": "vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HqPCfh6ZDQV81fDIuMU1CL3MiLCAiYWRkIjogIjE3OC45My4yMTIuODAiLCAicG9ydCI6IDEyNzAsICJhaWQiOiAwLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAidGxzIjogInRscyIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAic25pIjogInhtZmhscHkuY29tIn0="
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "158.173.6.209",
-   "port": 19999,
-   "latency": 342,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.6.209:19999#%F0%9F%87%BA%F0%9F%87%B8US-158.173.6.209-0594"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "151.241.19.36",
-   "port": 19999,
-   "latency": 346,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.241.19.36:19999#%F0%9F%87%A6%F0%9F%87%AAAE-151.241.19.36-0230"
+   "latency": 222,
+   "uri": "vmess://eyJhZGQiOiIxNzMuMjMyLjE4Mi4xNyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoieG1maGxweS5jb20iLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiXHVkODNjXHVkZGZhXHVkODNjXHVkZGY4W29wZW5wcm94eWxpc3QuY29tXSB2bWVzcy1VUyIsInNjeSI6ImF1dG8iLCJzZWN1cml0eSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlfQ=="
   },
   {
    "protocol": "vmess",
    "host": "216.122.186.53",
    "port": 1270,
-   "latency": 351,
+   "latency": 223,
    "uri": "vmess://eyJhZGQiOiIyMTYuMTIyLjE4Ni41MyIsImFpZCI6IjAiLCJhbHBuIjpudWxsLCJmcCI6bnVsbCwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgQTAwMzgzIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoxMjcwLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IEEwMDM4MyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOm51bGwsInYiOm51bGx9"
   },
   {
-   "protocol": "vmess",
-   "host": "68.67.199.26",
-   "port": 1270,
-   "latency": 351,
-   "uri": "vmess://eyJhZGQiOiI2OC42Ny4xOTkuMjYiLCJhaWQiOiIwIiwiYWxwbiI6bnVsbCwiZnAiOm51bGwsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmFtZSI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDJDRDcyOSIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6MTI3MCwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCAyQ0Q3MjkiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjpudWxsLCJ2IjpudWxsfQ=="
+   "protocol": "shadowsocks",
+   "host": "185.155.103.209",
+   "port": 19999,
+   "latency": 224,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.155.103.209:19999#%F0%9F%87%BA%F0%9F%87%B8US-185.155.103.209-0172"
   },
   {
    "protocol": "shadowsocks",
-   "host": "89.222.112.211",
+   "host": "142.202.49.107",
    "port": 19999,
-   "latency": 353,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@89.222.112.211:19999#%E2%9A%A1%40BaleNet%20%7C%20%DA%86%D9%86%D9%84%20%DA%A9%D8%A7%D9%86%D9%81%DB%8C%DA%AF%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%E2%9A%A1%EF%B8%8F"
+   "latency": 224,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@142.202.49.107:19999#@Nexus_Panell چنل تلگرام"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "23.82.138.28",
+   "port": 19999,
+   "latency": 224,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.82.138.28:19999#@ConfigV2RayNG"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "152.233.17.98",
+   "port": 19999,
+   "latency": 225,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@152.233.17.98:19999#%F0%9F%87%BA%F0%9F%87%B8US-152.233.17.98-0189"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "207.210.125.9",
+   "port": 19999,
+   "latency": 226,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@207.210.125.9:19999#%DA%A9%D8%A7%D9%86%D8%A7%D9%84%20%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%DB%8C%20%D9%85%D8%A7%20%F0%9D%99%AB%F0%9D%9F%AE%F0%9D%99%A7%F0%9D%99%96%F0%9D%99%AE%F0%9D%99%89%F0%9D%99%82_%F0%9D%99%88%F0%9D%99%96%F0%9D%99%A9%F0%9D%99%A8%F0%9D%99%AA%F0%9D%99%A7%F0%9D%99%9E%40"
   },
   {
    "protocol": "vmess",
-   "host": "68.67.199.224",
+   "host": "68.67.199.89",
    "port": 1270,
-   "latency": 354,
-   "uri": "vmess://eyJhZGQiOiI2OC42Ny4xOTkuMjI0IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCAzNTkzOUQiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6MTI3MCwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCAzNTkzOUQiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0="
+   "latency": 226,
+   "uri": "vmess://eyJhZGQiOiI2OC42Ny4xOTkuODkiLCJhaWQiOiIwIiwiYWxwbiI6bnVsbCwiZnAiOm51bGwsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmFtZSI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDY2QjYzMiIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6MTI3MCwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCA2NkI2MzIiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjpudWxsLCJ2IjpudWxsfQ=="
+  },
+  {
+   "protocol": "vmess",
+   "host": "45.86.51.6",
+   "port": 11371,
+   "latency": 227,
+   "uri": "vmess://eyJhZGQiOiI0NS44Ni41MS42IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTEzNzEiLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IEY0ODI5RSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ=="
+  },
+  {
+   "protocol": "vmess",
+   "host": "23.162.200.198",
+   "port": 18000,
+   "latency": 227,
+   "uri": "vmess://eyJhZGQiOiIyMy4xNjIuMjAwLjE5OCIsImFpZCI6MCwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJwb3J0IjoxODAwMCwicHMiOiLwn4eo8J+Hpl9DQV/liqDmi7/lpKcgwrcgcHJveHlfcG9vbDpWMlJheUF1dG9Db25maWciLCJzZWN1cml0eSI6ImF1dG8ifQ=="
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "216.122.186.18",
+   "port": 19999,
+   "latency": 229,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@216.122.186.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-216.122.186.18-0157"
+  },
+  {
+   "protocol": "vmess",
+   "host": "76.9.109.71",
+   "port": 1270,
+   "latency": 229,
+   "uri": "vmess://eyJhZGQiOiI3Ni45LjEwOS43MSIsImFpZCI6IjAiLCJhbHBuIjpudWxsLCJmcCI6bnVsbCwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgNThGQ0I4IiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoxMjcwLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDU4RkNCOCIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOm51bGwsInYiOm51bGx9"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "167.88.63.15",
+   "port": 19999,
+   "latency": 230,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.88.63.15:19999#%F0%9F%87%BA%F0%9F%87%B8US-167.88.63.15-0338"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "167.17.69.247",
+   "port": 19999,
+   "latency": 230,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@167.17.69.247:19999#@ConfigV2RayNG"
   },
   {
    "protocol": "vless",
-   "host": "lfk45ky1.zibayeman.com",
-   "port": 8443,
-   "latency": 354,
-   "uri": "vless://75689fde-9424-4005-aece-5718bb202b8a@lfk45ky1.zibayeman.com:8443?path=/&security=tls&encryption=none&insecure=0&host=lfk45ky1.zibayeman.com&fp=chrome&type=ws&allowInsecure=0&sni=lfk45ky1.zibayeman.com#@ConfigV2RayNG"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "82.38.31.216",
-   "port": 8080,
-   "latency": 358,
-   "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.216:8080#%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.216-0196"
-  },
-  {
-   "protocol": "vmess",
-   "host": "176.126.194.44",
-   "port": 1270,
-   "latency": 359,
-   "uri": "vmess://eyJhZGQiOiIxNzYuMTI2LjE5NC40NCIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJAZmFzdGthbmZpZyIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "82.153.62.54",
-   "port": 19999,
-   "latency": 359,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.153.62.54:19999#%F0%9F%87%A9%F0%9F%87%AADE_19%7C1.5MB/s"
-  },
-  {
-   "protocol": "vmess",
-   "host": "178.93.212.96",
-   "port": 11371,
-   "latency": 361,
-   "uri": "vmess://eyJhZGQiOiAiMTc4LjkzLjIxMi45NiIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICJ4bWZobHB5LmNvbSIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiaW5zZWN1cmUiOiAiMCIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiIiwgInBjcyI6ICIiLCAicG9ydCI6ICIxMTM3MSIsICJwcyI6ICJcdTRlNGNcdTUxNGJcdTUxNzAgVjJDUk9TUy5DT00iLCAic2N5IjogImF1dG8iLCAic2VjdXJpdHkiOiAiYXV0byIsICJzbmkiOiAieG1maGxweS5jb20iLCAidGxzIjogInRscyIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIiwgInZjbiI6ICIifQ=="
-  },
-  {
-   "protocol": "vmess",
-   "host": "139.64.164.3",
-   "port": 1270,
-   "latency": 361,
-   "uri": "vmess://eyJhZGQiOiIxMzkuNjQuMTY0LjMiLCJhaWQiOiIwIiwiYWxwbiI6bnVsbCwiZnAiOm51bGwsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCAwOTVFN0YiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOjEyNzAsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgMDk1RTdGIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6bnVsbCwidiI6bnVsbH0="
-  },
-  {
-   "protocol": "vmess",
-   "host": "176.126.194.26",
-   "port": 1270,
-   "latency": 363,
-   "uri": "vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HrPCfh6dHQl81X0BTdXJmYm9hcmR2MnJheSIsICJhZGQiOiAiMTc2LjEyNi4xOTQuMjYiLCAicG9ydCI6IDEyNzAsICJhaWQiOiAwLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAidGxzIjogInRscyIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAieG1maGxweS5jb20ifQ=="
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "82.38.31.186",
-   "port": 8080,
-   "latency": 363,
-   "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.186:8080#%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.186-0255"
-  },
-  {
-   "protocol": "vmess",
-   "host": "79.110.53.2",
-   "port": 1270,
-   "latency": 364,
-   "uri": "vmess://eyJhZGQiOiI3OS4xMTAuNTMuMiIsImFpZCI6IjAiLCJhbHBuIjpudWxsLCJmcCI6bnVsbCwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmFtZSI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IEREM0ZDNiIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6MTI3MCwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCBERDNGQzYiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjpudWxsLCJ2IjpudWxsfQ=="
-  },
-  {
-   "protocol": "vmess",
-   "host": "45.43.192.33",
-   "port": 11371,
-   "latency": 364,
-   "uri": "vmess://eyJ2IjoiMiIsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgNjkwM0UwIiwiYWRkIjoiNDUuNDMuMTkyLjMzIiwicG9ydCI6IjExMzcxIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSJ9"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "87.83.235.9",
-   "port": 19999,
-   "latency": 364,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@87.83.235.9:19999#%F0%9F%87%AA%F0%9F%87%ACEG-87.83.235.9-0338"
-  },
-  {
-   "protocol": "vmess",
-   "host": "169.197.140.189",
-   "port": 11371,
-   "latency": 366,
-   "uri": "vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HuvCfh7hVU181X0BTdXJmYm9hcmR2MnJheSIsICJhZGQiOiAiMTY5LjE5Ny4xNDAuMTg5IiwgInBvcnQiOiAxMTM3MSwgImFpZCI6IDAsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJ0bHMiOiAidGxzIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwgInNuaSI6ICJ4bWZobHB5LmNvbSJ9"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "82.153.62.18",
-   "port": 19999,
-   "latency": 366,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.153.62.18:19999#%F0%9F%87%AC%F0%9F%87%A7GB-82.153.62.18-0616"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "79.127.141.103",
-   "port": 19999,
-   "latency": 366,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.141.103:19999#Channel%20%3A%20%40Daily_Configs%20"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "193.29.139.235",
+   "host": "104.21.9.150",
    "port": 443,
-   "latency": 369,
-   "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@193.29.139.235:443#@AZARBAYJB1🧐 1"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "151.241.19.29",
-   "port": 19999,
-   "latency": 372,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.241.19.29:19999#%F0%9F%87%A6%F0%9F%87%AAAE-151.241.19.29-0182"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "82.152.192.60",
-   "port": 19999,
-   "latency": 372,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@82.152.192.60:19999#@ICV2RAY"
-  },
-  {
-   "protocol": "vmess",
-   "host": "185.116.172.15",
-   "port": 11371,
-   "latency": 373,
-   "uri": "vmess://eyJhZGQiOiAiMTg1LjExNi4xNzIuMTUiLCAiYWlkIjogIjAiLCAiYWxwbiI6IG51bGwsICJmcCI6IG51bGwsICJob3N0IjogIiIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAibmFtZSI6ICJ2MmdvIHwg8J+HrPCfh6cgR0IgfCBWTUVTUyB8IDIwMiIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiLyIsICJwb3J0IjogMTEzNzEsICJwcyI6ICJbMjExMDRdIC0gVGVsZWdyYW0gOiBAVjJBbGwiLCAic2N5IjogImF1dG8iLCAic25pIjogInhtZmhscHkuY29tIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6IG51bGwsICJ2IjogbnVsbH0="
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "193.29.139.234",
-   "port": 8080,
-   "latency": 375,
-   "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0YTJyZml4b3BoZGpmZmE4S1ZBNEFh@193.29.139.234:8080#@MDvpnSEC 📍🇪🇺"
-  },
-  {
-   "protocol": "vmess",
-   "host": "50.3.39.62",
-   "port": 1270,
-   "latency": 377,
-   "uri": "vmess://eyJhZGQiOiI1MC4zLjM5LjYyIiwiYWlkIjoiMCIsImFscG4iOm51bGwsImZwIjpudWxsLCJob3N0IjoieG1maGxweS5jb20iLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCAxMjdBMTgiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOjEyNzAsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgMTI3QTE4Iiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6bnVsbCwidiI6bnVsbH0="
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "151.242.31.189",
-   "port": 19999,
-   "latency": 377,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.242.31.189:19999#@proxy_online_net"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "89.222.112.201",
-   "port": 19999,
-   "latency": 377,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@89.222.112.201:19999#%E2%9A%A1%40BaleNet%20%7C%20%DA%86%D9%86%D9%84%20%DA%A9%D8%A7%D9%86%D9%81%DB%8C%DA%AF%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%E2%9A%A1%EF%B8%8F"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "82.38.31.214",
-   "port": 8080,
-   "latency": 378,
-   "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.214:8080#%3E%3E%40v2ray_configs_pool%3A%3ANL"
-  },
-  {
-   "protocol": "vmess",
-   "host": "185.215.132.6",
-   "port": 11371,
-   "latency": 380,
-   "uri": "vmess://eyJ2IjoiMiIsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgODMyQjUxIiwiYWRkIjoiMTg1LjIxNS4xMzIuNiIsInBvcnQiOiIxMTM3MSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoiIiwidGxzIjoidGxzIiwiZnAiOiJjaHJvbWUiLCJzbmkiOiJ4bWZobHB5LmNvbSJ9"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "82.38.31.200",
-   "port": 8080,
-   "latency": 380,
-   "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.200:8080#@FarazV2ray"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "89.222.112.197",
-   "port": 19999,
-   "latency": 380,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@89.222.112.197:19999#%F0%9F%87%B3%F0%9F%87%B1NL-89.222.112.197-0568"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "40.27.216.54",
-   "port": 19999,
-   "latency": 381,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@40.27.216.54:19999#%F0%9F%87%BA%F0%9F%87%B8US-40.27.216.54-0148"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "89.222.112.208",
-   "port": 19999,
-   "latency": 382,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@89.222.112.208:19999#@v2rayyng7Irancell💛"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "82.38.31.208",
-   "port": 8080,
-   "latency": 382,
-   "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.208:8080#%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.208-0221"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "82.38.31.184",
-   "port": 8080,
-   "latency": 383,
-   "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.184:8080#%3E%3E%40configshub2%3A%3ANL"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "64.204.147.108",
-   "port": 19999,
-   "latency": 385,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@64.204.147.108:19999#%F0%9F%87%A9%F0%9F%87%AADE-64.204.147.108-1438"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "82.38.31.193",
-   "port": 8080,
-   "latency": 385,
-   "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.193:8080#%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.193-0214"
-  },
-  {
-   "protocol": "vmess",
-   "host": "50.3.39.26",
-   "port": 1270,
-   "latency": 386,
-   "uri": "vmess://eyJ2IjoiMiIsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgQURCRjNBIiwiYWRkIjoiNTAuMy4zOS4yNiIsInBvcnQiOiIxMjcwIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSJ9"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "172.99.190.149",
-   "port": 19999,
-   "latency": 386,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.99.190.149:19999#%F0%9F%87%AC%F0%9F%87%A7GB-172.99.190.149-0533"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "82.153.233.36",
-   "port": 19999,
-   "latency": 388,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.153.233.36:19999#%F0%9F%87%AC%F0%9F%87%A7GB-82.153.233.36-0626"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "64.204.147.243",
-   "port": 19999,
-   "latency": 388,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@64.204.147.243:19999#%F0%9F%87%A9%F0%9F%87%AADE_26%7C1.1MB/s"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "178.92.58.9",
-   "port": 19999,
-   "latency": 389,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.92.58.9:19999#@proxy_online_net"
-  },
-  {
-   "protocol": "vmess",
-   "host": "68.67.199.51",
-   "port": 11371,
-   "latency": 390,
-   "uri": "vmess://eyJhZGQiOiI2OC42Ny4xOTkuNTEiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmFtZSI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IEE2MThDQSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoxMTM3MSwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCBBNjE4Q0EiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0="
-  },
-  {
-   "protocol": "vmess",
-   "host": "66.163.123.39",
-   "port": 1270,
-   "latency": 390,
-   "uri": "vmess://eyJhZGQiOiI2Ni4xNjMuMTIzLjM5IiwiYWlkIjoiMCIsImFscG4iOm51bGwsImZwIjpudWxsLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgREM1QjMwIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoxMjcwLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IERDNUIzMCIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOm51bGwsInYiOm51bGx9"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "82.152.192.250",
-   "port": 19999,
-   "latency": 390,
-   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.152.192.250:19999#%F0%9F%87%A7%F0%9F%87%AABE-82.152.192.250-0233"
-  },
-  {
-   "protocol": "shadowsocks",
-   "host": "141.98.101.179",
-   "port": 443,
-   "latency": 391,
-   "uri": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.179:443#v2go%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20GB%20%7C%20SS%20%7C%201616"
+   "latency": 230,
+   "uri": "vless://3b01a777-55e7-49f6-8637-d94ee69607c6@104.21.9.150:443?security=tls&type=ws&path=%2F118.151.222.66%3D17317fp%3Dchrome&host=kozel.cc.cd&packetEncoding=xudp&sni=kozel.cc.cd&fp=chrome#CF%E4%B8%AD%E8%BD%AC_1221114589"
   },
   {
    "protocol": "vmess",
    "host": "157.254.251.15",
    "port": 11371,
-   "latency": 392,
+   "latency": 231,
    "uri": "vmess://eyJhZGQiOiIxNTcuMjU0LjI1MS4xNSIsImFpZCI6IjAiLCJhbHBuIjpudWxsLCJmcCI6bnVsbCwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgRTczMjY2IiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoxMTM3MSwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCBFNzMyNjYiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjpudWxsLCJ2IjpudWxsfQ=="
+  },
+  {
+   "protocol": "vless",
+   "host": "104.24.30.89",
+   "port": 443,
+   "latency": 231,
+   "uri": "vless://aebe5a70-0ca3-46ce-8208-8b5bab1346ce@104.24.30.89:443?sni=rAyAn-007.nAsTaRaN.DpDnS.OrG&type=ws&host=rayan-007.nastaran.dpdns.org&path=/fp=chrome&security=tls#CF%E4%B8%AD%E8%BD%AC_1221115273"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "176.116.34.18",
+   "port": 19999,
+   "latency": 231,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@176.116.34.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-176.116.34.18-0175"
+  },
+  {
+   "protocol": "vless",
+   "host": "104.19.50.28",
+   "port": 443,
+   "latency": 231,
+   "uri": "vless://2b181a3a-c001-4145-845a-5d43a43837d5@104.19.50.28:443?&security=tls&fp=chrome&sni=vpn-1fj.pages.dev&type=ws&headerType=none&host=vpn-1fj.pages.dev&path=%2F#CF%E4%B8%AD%E8%BD%AC_1221114275"
+  },
+  {
+   "protocol": "vmess",
+   "host": "178.93.212.42",
+   "port": 11371,
+   "latency": 232,
+   "uri": "vmess://eyJhZGQiOiIxNzguOTMuMjEyLjQyIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5hbWUiOiJDQSDwn4eo8J+HpiB8IEBSYXlkaWthbHggfCBGNDY1QzIiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6MTEzNzEsInBzIjoiQ0Eg8J+HqPCfh6YgfCBAUmF5ZGlrYWx4IHwgRjQ2NUMyIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "173.244.56.6",
+   "port": 443,
+   "latency": 234,
+   "uri": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@173.244.56.6:443#%F0%9F%87%BA%F0%9F%87%B8US-173.244.56.6-0234"
+  },
+  {
+   "protocol": "vmess",
+   "host": "68.67.199.195",
+   "port": 11371,
+   "latency": 234,
+   "uri": "vmess://eyJhZGQiOiI2OC42Ny4xOTkuMTk1IiwiYWlkIjoiMCIsImFscG4iOm51bGwsImZwIjpudWxsLCJob3N0IjoieG1maGxweS5jb20iLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCBFMURENTEiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOjExMzcxLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IEUxREQ1MSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOm51bGwsInYiOm51bGx9"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "23.154.136.117",
+   "port": 19999,
+   "latency": 235,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.154.136.117:19999#@ConfigV2RayNG"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "216.106.182.134",
+   "port": 19999,
+   "latency": 236,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.106.182.134:19999#@ConfigV2RayNG"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "178.93.212.99",
+   "port": 19999,
+   "latency": 237,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.99:19999#%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.99-0484"
+  },
+  {
+   "protocol": "vmess",
+   "host": "68.67.199.224",
+   "port": 1270,
+   "latency": 237,
+   "uri": "vmess://eyJhZGQiOiI2OC42Ny4xOTkuMjI0IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCAzNTkzOUQiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6MTI3MCwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCAzNTkzOUQiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0="
+  },
+  {
+   "protocol": "vmess",
+   "host": "178.93.212.96",
+   "port": 11371,
+   "latency": 237,
+   "uri": "vmess://eyJhZGQiOiIxNzguOTMuMjEyLjk2IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxMTM3MSIsInBzIjoiXHVkODNjXHVkZGU4XHVkODNjXHVkZGU2IEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZThcdWQ4M2NcdWRkZTYiLCJzY3kiOiJhdXRvIiwic2VjdXJpdHkiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZX0="
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "68.67.199.171",
+   "port": 19999,
+   "latency": 237,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@68.67.199.171:19999#%F0%9F%87%BA%F0%9F%87%B8US-68.67.199.171-0159"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "149.40.57.135",
+   "port": 19999,
+   "latency": 238,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.40.57.135:19999#@Selinc"
+  },
+  {
+   "protocol": "vmess",
+   "host": "45.43.206.80",
+   "port": 1270,
+   "latency": 238,
+   "uri": "vmess://eyJhZGQiOiI0NS40My4yMDYuODAiLCJhaWQiOiIwIiwiYWxwbiI6bnVsbCwiZnAiOm51bGwsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmFtZSI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IEEyMzcwMyIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6MTI3MCwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCBBMjM3MDMiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjpudWxsLCJ2IjpudWxsfQ=="
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "169.197.142.68",
+   "port": 19999,
+   "latency": 240,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@169.197.142.68:19999#%F0%9F%87%BA%F0%9F%87%B8US-169.197.142.68-0228"
+  },
+  {
+   "protocol": "vmess",
+   "host": "173.232.182.152",
+   "port": 1270,
+   "latency": 241,
+   "uri": "vmess://eyJhZGQiOiIxNzMuMjMyLjE4Mi4xNTIiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiLZhtiq2YjYsdmE2K8g2KrZiCDYqtmE2q/Ysdin2YUg2KzYs9iq2KzZiCDaqdmG24zYr+KAvO+4j+KAvO+4jyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiIiLCJ2IjoiMiJ9"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "216.106.182.85",
+   "port": 19999,
+   "latency": 241,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@216.106.182.85:19999#%F0%9F%87%BA%F0%9F%87%B8US-216.106.182.85-0336"
+  },
+  {
+   "protocol": "vmess",
+   "host": "178.93.212.15",
+   "port": 11371,
+   "latency": 242,
+   "uri": "vmess://eyJhZGQiOiIxNzguOTMuMjEyLjE1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJDQSDwn4eo8J+HpiB8IEBSYXlkaWthbHggfCBDQTNBNTYiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6MTEzNzEsInBzIjoiQ0Eg8J+HqPCfh6YgfCBAUmF5ZGlrYWx4IHwgQ0EzQTU2Iiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9"
+  },
+  {
+   "protocol": "vless",
+   "host": "104.18.47.140",
+   "port": 2096,
+   "latency": 245,
+   "uri": "vless://341832cc-ba98-425b-8225-b3db621a0da3@104.18.47.140:2096?&security=tls&sni=rainfall0705.cc.cd&type=ws&headerType=none&host=rainfall0705.cc.cd&path=%2F#CF%E4%B8%AD%E8%BD%AC_1221111218"
+  },
+  {
+   "protocol": "vmess",
+   "host": "178.93.212.62",
+   "port": 1270,
+   "latency": 245,
+   "uri": "vmess://eyJhZGQiOiIxNzguOTMuMjEyLjYyIiwiYWlkIjoiMCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicG9ydCI6IjEyNzAiLCJwcyI6IvCfh6jwn4emMTMgfCDimqFUZWxlZ3JhbSA9IHQubWUvZXhfcHJveGllcyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiIiLCJ2IjoiMiJ9"
+  },
+  {
+   "protocol": "vmess",
+   "host": "38.128.66.70",
+   "port": 1270,
+   "latency": 246,
+   "uri": "vmess://eyJhZGQiOiIzOC4xMjguNjYuNzAiLCJhaWQiOiIwIiwiYWxwbiI6bnVsbCwiZnAiOm51bGwsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCBERTM2MzQiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOjEyNzAsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgREUzNjM0Iiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6bnVsbCwidiI6bnVsbH0="
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "40.27.216.45",
+   "port": 19999,
+   "latency": 246,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@40.27.216.45:19999#%F0%9F%87%BA%F0%9F%87%B8US-40.27.216.45-0158"
+  },
+  {
+   "protocol": "vmess",
+   "host": "38.64.138.108",
+   "port": 1270,
+   "latency": 247,
+   "uri": "vmess://eyJhZGQiOiIzOC42NC4xMzguMTA4IiwiYWlkIjoiMCIsImFscG4iOm51bGwsImZwIjpudWxsLCJob3N0IjoieG1maGxweS5jb20iLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCAxNDRDQ0MiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOjEyNzAsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgMTQ0Q0NDIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6bnVsbCwidiI6bnVsbH0="
+  },
+  {
+   "protocol": "vmess",
+   "host": "38.86.135.183",
+   "port": 1270,
+   "latency": 248,
+   "uri": "vmess://eyJhZGQiOiIzOC44Ni4xMzUuMTgzIiwiYWlkIjoiMCIsImFscG4iOm51bGwsImZwIjpudWxsLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgQ0Q2NjVEIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoxMjcwLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IENENjY1RCIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOm51bGwsInYiOm51bGx9"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "40.27.216.63",
+   "port": 19999,
+   "latency": 249,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@40.27.216.63:19999#%F0%9F%87%BA%F0%9F%87%B8US-40.27.216.63-0160"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "216.106.178.224",
+   "port": 19999,
+   "latency": 251,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@216.106.178.224:19999#%F0%9F%87%BA%F0%9F%87%B8US-216.106.178.224-0333"
+  },
+  {
+   "protocol": "vmess",
+   "host": "45.86.50.17",
+   "port": 1270,
+   "latency": 251,
+   "uri": "vmess://eyJhZGQiOiI0NS44Ni41MC4xNyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDY4NUVDMCIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ=="
+  },
+  {
+   "protocol": "vmess",
+   "host": "173.232.182.125",
+   "port": 1270,
+   "latency": 253,
+   "uri": "vmess://eyJhZGQiOiIxNzMuMjMyLjE4Mi4xMjUiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgNkJDNUZCIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOjEyNzAsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgNkJDNUZCIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9"
+  },
+  {
+   "protocol": "vless",
+   "host": "netra-28e601.ruzgarsis053gmailcomsaccount.workers.dev",
+   "port": 443,
+   "latency": 253,
+   "uri": "vless://ccaa9413-2163-466e-a915-29c215b0be0a@netra-28e601.ruzgarsis053gmailcomsaccount.workers.dev:443?security=tls&type=ws&path=%2Fvl%2FD1utewa490l8iCymueVABy77F5t%3Fed%3D2560&host=netra-28e601.ruzgarsis053gmailcomsaccount.workers.dev&packetEncoding=xudp&alpn=http%2F1.1&sni=nEtRa-28e601.rUZgArSiS053GmAIlCoMsaccOunT.WORKERs.DEV&fp=chrome&encryption=none#%E6%9C%AA%E7%9F%A5_1221111440"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "62.169.132.209",
+   "port": 19999,
+   "latency": 254,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@62.169.132.209:19999#%F0%9F%87%BA%F0%9F%87%B8US-62.169.132.209-0180"
+  },
+  {
+   "protocol": "vmess",
+   "host": "68.67.199.71",
+   "port": 1270,
+   "latency": 254,
+   "uri": "vmess://eyJhZGQiOiI2OC42Ny4xOTkuNzEiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgQ0JDMDNDIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOjEyNzAsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgQ0JDMDNDIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9"
+  },
+  {
+   "protocol": "vless",
+   "host": "172.67.79.160",
+   "port": 2087,
+   "latency": 255,
+   "uri": "vless://a4a951b9-901d-4db8-8a7d-6df82c4b5c23@172.67.79.160:2087?sni=cvhpyn.pages.dev&type=ws&host=cvhpyn.pages.dev&path=/fp=chrome&security=tls#CF%E4%B8%AD%E8%BD%AC_1221117976"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "169.197.141.104",
+   "port": 19999,
+   "latency": 256,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@169.197.141.104:19999#@ConfigV2RayNG"
+  },
+  {
+   "protocol": "vmess",
+   "host": "68.67.199.17",
+   "port": 1270,
+   "latency": 256,
+   "uri": "vmess://eyJhZGQiOiI2OC42Ny4xOTkuMTciLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgRDFDNjZCIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOjEyNzAsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgRDFDNjZCIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "62.169.132.9",
+   "port": 19999,
+   "latency": 257,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@62.169.132.9:19999#%F0%9F%87%BA%F0%9F%87%B8US-62.169.132.9-0171"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "38.64.138.121",
+   "port": 19999,
+   "latency": 257,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.64.138.121:19999#@networld_vpn"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "67.220.70.102",
+   "port": 19999,
+   "latency": 258,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@67.220.70.102:19999#برای اتصال دائمی جوین شو👑 TelegramID ⌲Express_freevpn 🪩"
+  },
+  {
+   "protocol": "vmess",
+   "host": "45.43.206.87",
+   "port": 11371,
+   "latency": 260,
+   "uri": "vmess://eyJhZGQiOiI0NS40My4yMDYuODciLCJhaWQiOjAsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOjExMzcxLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IEI2NzNENSIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCBCNjczRDUiLCJzY3kiOiJhdXRvIn0="
+  },
+  {
+   "protocol": "vmess",
+   "host": "45.43.206.170",
+   "port": 1270,
+   "latency": 260,
+   "uri": "vmess://eyJhZGQiOiI0NS40My4yMDYuMTcwIiwiYWlkIjoiMCIsImFscG4iOm51bGwsImZwIjpudWxsLCJob3N0IjoieG1maGxweS5jb20iLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCBEM0ZEMzgiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOjEyNzAsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgRDNGRDM4Iiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6bnVsbCwidiI6bnVsbH0="
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "45.86.51.18",
+   "port": 19999,
+   "latency": 261,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.51.18:19999#%F0%9F%87%BA%F0%9F%87%B8US-45.86.51.18-0151"
+  },
+  {
+   "protocol": "vmess",
+   "host": "173.232.201.6",
+   "port": 11371,
+   "latency": 261,
+   "uri": "vmess://eyJhZGQiOiIxNzMuMjMyLjIwMS42IiwiYWlkIjoiMCIsImFscG4iOm51bGwsImZwIjpudWxsLCJob3N0IjoieG1maGxweS5jb20iLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCA2NDNEODQiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOjExMzcxLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDY0M0Q4NCIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOm51bGwsInYiOm51bGx9"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "149.40.57.133",
+   "port": 19999,
+   "latency": 263,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.40.57.133:19999"
+  },
+  {
+   "protocol": "vmess",
+   "host": "185.204.92.15",
+   "port": 11371,
+   "latency": 263,
+   "uri": "vmess://eyJhZGQiOiIxODUuMjA0LjkyLjE1IiwiYWlkIjoiMCIsImFscG4iOm51bGwsImZwIjpudWxsLCJob3N0IjoieG1maGxweS5jb20iLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCA2QTFBQjMiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOjExMzcxLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDZBMUFCMyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOm51bGwsInYiOm51bGx9"
+  },
+  {
+   "protocol": "vmess",
+   "host": "68.67.199.78",
+   "port": 11371,
+   "latency": 264,
+   "uri": "vmess://eyJhZGQiOiI2OC42Ny4xOTkuNzgiLCJhaWQiOiIwIiwiYWxwbiI6bnVsbCwiZnAiOm51bGwsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmFtZSI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDhGMDM3MyIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6MTEzNzEsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgOEYwMzczIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6bnVsbCwidiI6bnVsbH0="
+  },
+  {
+   "protocol": "vmess",
+   "host": "76.9.109.15",
+   "port": 11371,
+   "latency": 265,
+   "uri": "vmess://eyJhZGQiOiI3Ni45LjEwOS4xNSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgQzRDNjhGIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOjExMzcxLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IEM0QzY4RiIsInNjeSI6ImF1dG8iLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ=="
+  },
+  {
+   "protocol": "vmess",
+   "host": "178.93.212.186",
+   "port": 11371,
+   "latency": 266,
+   "uri": "vmess://eyJhZGQiOiIxNzguOTMuMjEyLjE4NiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjExMzcxIiwicHMiOiLwn4eo8J+HpjE2IHwg4pqhVGVsZWdyYW0gPSB0Lm1lL2V4X3Byb3hpZXMiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0="
+  },
+  {
+   "protocol": "vless",
+   "host": "104.19.58.106",
+   "port": 2083,
+   "latency": 266,
+   "uri": "vless://51a0af77-a60c-4d9b-81a4-f50e1b38d90b@104.19.58.106:2083?security=tls&type=ws&path=%2F&host=pilot4f8f.pages.dev&packetEncoding=xudp&sni=pilot4f8f.pages.dev&fp=chrome#CF%E4%B8%AD%E8%BD%AC_1221118527"
+  },
+  {
+   "protocol": "vmess",
+   "host": "173.232.201.26",
+   "port": 1270,
+   "latency": 266,
+   "uri": "vmess://eyJhZGQiOiIxNzMuMjMyLjIwMS4yNiIsImFpZCI6IjAiLCJhbHBuIjpudWxsLCJmcCI6bnVsbCwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgNUExMEQ1IiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoxMjcwLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDVBMTBENSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOm51bGwsInYiOm51bGx9"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "178.93.212.18",
+   "port": 19999,
+   "latency": 267,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.18:19999#@filembad"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "76.9.109.45",
+   "port": 19999,
+   "latency": 267,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@76.9.109.45:19999#%F0%9F%87%BA%F0%9F%87%B8US-76.9.109.45-0139"
+  },
+  {
+   "protocol": "vmess",
+   "host": "68.67.199.233",
+   "port": 1270,
+   "latency": 268,
+   "uri": "vmess://eyJhZGQiOiI2OC42Ny4xOTkuMjMzIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmFtZSI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDk4MzQzMSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoxMjcwLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDk4MzQzMSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ=="
+  },
+  {
+   "protocol": "vless",
+   "host": "104.16.106.32",
+   "port": 443,
+   "latency": 271,
+   "uri": "vless://08038e90-7fe9-49c9-bbdc-b7044d6bd348@104.16.106.32:443?security=tls&type=ws&path=%2F&host=worker3.notoj58234.workers.dev&packetEncoding=xudp&sni=worker3.notoj58234.workers.dev&fp=firefox#CF%E4%B8%AD%E8%BD%AC_1221114216"
+  },
+  {
+   "protocol": "vless",
+   "host": "substack.com",
+   "port": 443,
+   "latency": 271,
+   "uri": "vless://e818a20d-9bcd-4744-9061-ca51b9c8aeea@substack.com:443?security=tls&type=ws&path=%2F&host=wallweb-4ez.pages.dev&packetEncoding=xudp&sni=wallweb-4ez.pages.dev&fp=chrome#%E6%9C%AA%E7%9F%A5_122111175"
+  },
+  {
+   "protocol": "vless",
+   "host": "104.18.35.86",
+   "port": 2083,
+   "latency": 272,
+   "uri": "vless://a1de0630-5786-48a0-84f6-dc6f2de10d6d@104.18.35.86:2083?&security=tls&fp=chrome&sni=vlsovip.1d.mom&type=ws&headerType=none&host=vlsovip.1d.mom&path=%2Ffp%3Dunsafefp%3Dchrome#CF%E4%B8%AD%E8%BD%AC_122111898"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "178.93.212.234",
+   "port": 19999,
+   "latency": 274,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.234:19999#%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.234-0610"
+  },
+  {
+   "protocol": "vmess",
+   "host": "68.67.199.177",
+   "port": 11371,
+   "latency": 274,
+   "uri": "vmess://eyJhZGQiOiI2OC42Ny4xOTkuMTc3IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmFtZSI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDNBOEI4RCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoxMTM3MSwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCAzQThCOEQiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0="
+  },
+  {
+   "protocol": "vmess",
+   "host": "178.93.212.233",
+   "port": 1270,
+   "latency": 275,
+   "uri": "vmess://eyJhZGQiOiIxNzguOTMuMjEyLjIzMyIsImFpZCI6IjAiLCJhbHBuIjpudWxsLCJmcCI6bnVsbCwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiQ0Eg8J+HqPCfh6YgfCBAUmF5ZGlrYWx4IHwgNTA0QTIyIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoxMjcwLCJwcyI6IkNBIPCfh6jwn4emIHwgQFJheWRpa2FseCB8IDUwNEEyMiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOm51bGwsInYiOm51bGx9"
+  },
+  {
+   "protocol": "vmess",
+   "host": "207.210.125.6",
+   "port": 11371,
+   "latency": 275,
+   "uri": "vmess://eyJhZGQiOiIyMDcuMjEwLjEyNS42IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCAyMTYyMkUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6MTEzNzEsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgMjE2MjJFIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9"
+  },
+  {
+   "protocol": "vless",
+   "host": "172.67.128.201",
+   "port": 443,
+   "latency": 275,
+   "uri": "vless://65d3f9b3-d289-4a8e-9c87-90bba156de30@172.67.128.201:443?security=tls&type=ws&path=%2F&host=ld.235231.xyz&packetEncoding=xudp&sni=ld.235231.xyz&fp=chrome#CF%E4%B8%AD%E8%BD%AC_1221114049"
+  },
+  {
+   "protocol": "vless",
+   "host": "172.66.129.65",
+   "port": 443,
+   "latency": 277,
+   "uri": "vless://13a35482-25e7-4939-831f-4fb3b70c493a@172.66.129.65:443?&security=tls&fp=chrome&sni=jghj-4yv.pages.dev&type=ws&headerType=none&host=jghj-4yv.pages.dev&path=%2Fdocuments%2Fsort%2Fproxyip%3DProxyIP.US.CMLiussss.net#CF%E4%B8%AD%E8%BD%AC_1221118803"
+  },
+  {
+   "protocol": "vmess",
+   "host": "38.91.107.84",
+   "port": 1270,
+   "latency": 277,
+   "uri": "vmess://eyJhZGQiOiIzOC45MS4xMDcuODQiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiXHVkODNjXHVkZGZhXHVkODNjXHVkZGY4IEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZmFcdWQ4M2NcdWRkZjgiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZX0="
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "45.86.50.9",
+   "port": 19999,
+   "latency": 278,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.50.9:19999#%F0%9F%87%BA%F0%9F%87%B8US-45.86.50.9-0239"
+  },
+  {
+   "protocol": "vmess",
+   "host": "79.110.53.42",
+   "port": 1270,
+   "latency": 279,
+   "uri": "vmess://eyJhZGQiOiI3OS4xMTAuNTMuNDIiLCJhaWQiOjAsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgMjAyRDM0Iiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0="
+  },
+  {
+   "protocol": "vmess",
+   "host": "40.27.216.8",
+   "port": 1270,
+   "latency": 280,
+   "uri": "vmess://eyJhZGQiOiI0MC4yNy4yMTYuOCIsImFpZCI6MCwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6MTI3MCwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCAyOUVBQTYiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgMjlFQUE2Iiwic2N5IjoiYXV0byJ9"
+  },
+  {
+   "protocol": "vmess",
+   "host": "38.107.226.42",
+   "port": 11371,
+   "latency": 281,
+   "uri": "vmess://eyJhZGQiOiIzOC4xMDcuMjI2LjQyIiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgMzZFOTYzIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOjExMzcxLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDM2RTk2MyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ=="
+  },
+  {
+   "protocol": "vmess",
+   "host": "69.33.238.6",
+   "port": 11371,
+   "latency": 281,
+   "uri": "vmess://eyJhZGQiOiI2OS4zMy4yMzguNiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjExMzcxIiwicHMiOiJATmV4R296YXIgfCA2Iiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9"
+  },
+  {
+   "protocol": "vmess",
+   "host": "178.93.212.170",
+   "port": 1270,
+   "latency": 285,
+   "uri": "vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HqPCfh6ZDQV80fDEuMk1CL3MiLCAiYWRkIjogIjE3OC45My4yMTIuMTcwIiwgInBvcnQiOiAxMjcwLCAiYWlkIjogMCwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgInRscyI6ICJ0bHMiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJza2lwLWNlcnQtdmVyaWZ5IjogZmFsc2V9"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "67.220.71.53",
+   "port": 19999,
+   "latency": 285,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@67.220.71.53:19999#@ConfigV2RayNG"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "193.151.160.9",
+   "port": 19999,
+   "latency": 286,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@193.151.160.9:19999#%F0%9F%87%BA%F0%9F%87%B8US-193.151.160.9-0178"
+  },
+  {
+   "protocol": "vmess",
+   "host": "40.27.216.60",
+   "port": 11371,
+   "latency": 287,
+   "uri": "vmess://eyJhZGQiOiI0MC4yNy4yMTYuNjAiLCJhaWQiOjAsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMTM3MSIsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgNThFNTY1Iiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0="
+  },
+  {
+   "protocol": "vless",
+   "host": "190.93.245.187",
+   "port": 8443,
+   "latency": 288,
+   "uri": "vless://b2853d19-fada-44dc-8d44-967d1af122e0@190.93.245.187:8443?&security=tls&fp=chrome&sni=wqa3miojjr8fyozhiui--su3-ucg1gdx.pages.dev&type=ws&headerType=none&host=wqa3miojjr8fyozhiui--su3-ucg1gdx.pages.dev&path=%2FeyJqdW5rIjoiZTA0TGg3eENkIiwicHJvdG9jb2wiOiJ2bCIsIm1vZGUiOiJwcmVmaXgiLCJwYW5lbElQcyI6WyJbMmEwMjo4OTg6MTQ2OjY0OjpdIl19#CF%E4%B8%AD%E8%BD%AC_1221116747"
+  },
+  {
+   "protocol": "vmess",
+   "host": "38.86.135.125",
+   "port": 1270,
+   "latency": 289,
+   "uri": "vmess://eyJhZGQiOiIzOC44Ni4xMzUuMTI1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCAyN0NFNTAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6MTI3MCwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCAyN0NFNTAiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiIiwidiI6IjIifQ=="
+  },
+  {
+   "protocol": "vmess",
+   "host": "178.93.212.24",
+   "port": 11371,
+   "latency": 290,
+   "uri": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGU4XHVkODNjXHVkZGU2IEpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTiBcdWQ4M2NcdWRkZThcdWQ4M2NcdWRkZTYiLCJhZGQiOiIxNzguOTMuMjEyLjI0IiwicG9ydCI6MTEzNzEsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwidGxzIjoidGxzIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInNraXAtY2VydC12ZXJpZnkiOnRydWV9"
+  },
+  {
+   "protocol": "vmess",
+   "host": "139.64.165.128",
+   "port": 1270,
+   "latency": 290,
+   "uri": "vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HuvCfh7gyNDgxNDggfCDimqHvuI9UZWxlZ3JhbSA9IHQubWUvU09Ta2V5TkVUIiwgImFkZCI6ICIxMzkuNjQuMTY1LjEyOCIsICJwb3J0IjogMTI3MCwgImFpZCI6IDAsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJ0bHMiOiAidGxzIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwgInNuaSI6ICJ4bWZobHB5LmNvbSJ9"
+  },
+  {
+   "protocol": "vmess",
+   "host": "66.163.125.149",
+   "port": 1270,
+   "latency": 293,
+   "uri": "vmess://eyJ2IjpudWxsLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDQyODJBNyIsImFkZCI6IjY2LjE2My4xMjUuMTQ5IiwicG9ydCI6MTI3MCwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOm51bGwsImhvc3QiOiJ4bWZobHB5LmNvbSIsImFscG4iOm51bGwsInBhdGgiOiIvIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20iLCJmcCI6bnVsbCwibmFtZSI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDQyODJBNyJ9"
+  },
+  {
+   "protocol": "vless",
+   "host": "104.17.187.45",
+   "port": 443,
+   "latency": 296,
+   "uri": "vless://1cb47241-7a0b-4c21-85b6-b4833772487c@104.17.187.45:443?sni=io2.nnnr.me&type=ws&host=io2.nnnr.me&path=/jumping/proxyip=ProxyIP.SG.CMLiussss.net?ed=2560fp=chrome&security=tls#CF%E4%B8%AD%E8%BD%AC_1221113186"
+  },
+  {
+   "protocol": "vmess",
+   "host": "23.82.138.28",
+   "port": 1270,
+   "latency": 298,
+   "uri": "vmess://eyJhZGQiOiAiMjMuODIuMTM4LjI4IiwgImFpZCI6ICIwIiwgImFscG4iOiAiIiwgImZwIjogIiIsICJob3N0IjogIiIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAibmV0IjogInRjcCIsICJwYXRoIjogIiIsICJwb3J0IjogIjEyNzAiLCAicHMiOiAi8J+HuvCfh7gyNDgxNTIgfCDimqHvuI9UZWxlZ3JhbSA9IHQubWUvU09Ta2V5TkVUIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAiIiwgInYiOiAiMiJ9"
+  },
+  {
+   "protocol": "vmess",
+   "host": "45.86.49.17",
+   "port": 1270,
+   "latency": 298,
+   "uri": "vmess://eyJhZGQiOiI0NS44Ni40OS4xNyIsImFpZCI6IjAiLCJhbHBuIjpudWxsLCJmcCI6bnVsbCwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgQjlDMTMwIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoxMjcwLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IEI5QzEzMCIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOm51bGwsInYiOm51bGx9"
+  },
+  {
+   "protocol": "vmess",
+   "host": "178.93.212.33",
+   "port": 11371,
+   "latency": 299,
+   "uri": "vmess://eyJhZGQiOiIxNzguOTMuMjEyLjMzIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJDQSDwn4eo8J+HpiB8IEBSYXlkaWthbHggfCAwOEM4MkIiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6MTEzNzEsInBzIjoiQ0Eg8J+HqPCfh6YgfCBAUmF5ZGlrYWx4IHwgMDhDODJCIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9"
+  },
+  {
+   "protocol": "vmess",
+   "host": "178.93.212.107",
+   "port": 1270,
+   "latency": 299,
+   "uri": "vmess://eyJhZGQiOiIxNzguOTMuMjEyLjEwNyIsImFpZCI6MCwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOjEyNzAsInBzIjoiXHVkODNjXHVkZGU4XHVkODNjXHVkZGU2W29wZW5wcm94eWxpc3QuY29tXSB2bWVzcy1DQSIsInNjeSI6ImF1dG8iLCJzZWN1cml0eSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlfQ=="
+  },
+  {
+   "protocol": "vmess",
+   "host": "45.86.49.15",
+   "port": 11371,
+   "latency": 301,
+   "uri": "vmess://eyJhZGQiOiI0NS44Ni40OS4xNSIsImFpZCI6IjAiLCJhbHBuIjpudWxsLCJmcCI6bnVsbCwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgNzJFRTNGIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoxMTM3MSwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCA3MkVFM0YiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjpudWxsLCJ2IjpudWxsfQ=="
+  },
+  {
+   "protocol": "vmess",
+   "host": "68.67.199.240",
+   "port": 11371,
+   "latency": 302,
+   "uri": "vmess://eyJhZGQiOiI2OC42Ny4xOTkuMjQwIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmFtZSI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IEE0Q0I3QiIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoxMTM3MSwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCBBNENCN0IiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0="
+  },
+  {
+   "protocol": "vless",
+   "host": "14f7f5f0.mrbl69black.pages.dev",
+   "port": 443,
+   "latency": 303,
+   "uri": "vless://0d5a2112-789f-4755-88e6-61a1a8f8067b@14f7f5f0.mrbl69black.pages.dev:443?security=tls&type=ws&path=%2FI0IHonn0TGa2xaOO%3Fed%3D2560&host=14f7f5F0.MRBL69bLaCk.PagEs.dev&packetEncoding=xudp&alpn=h2%2Chttp%2F1.1&sni=14F7F5f0.mRBL69BlaCK.paGES.DeV&fp=chrome&encryption=none#%E6%9C%AA%E7%9F%A5_1221111764"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "158.173.16.9",
+   "port": 19999,
+   "latency": 305,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.16.9:19999#🇨🇦09 | ⚡Telegram = t.me/ex_proxies"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "149.22.94.213",
+   "port": 19999,
+   "latency": 305,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.22.94.213:19999#برای اتصال دائمی جوین شو🦠 TelegramID ⌲Express_freevpn 🪩"
+  },
+  {
+   "protocol": "vmess",
+   "host": "104.247.222.6",
+   "port": 11371,
+   "latency": 307,
+   "uri": "vmess://eyJhZGQiOiIxMDQuMjQ3LjIyMi42IiwiYWlkIjoiMCIsImFscG4iOm51bGwsImZwIjpudWxsLCJob3N0IjoieG1maGxweS5jb20iLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCA2OTYxNkYiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOjExMzcxLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDY5NjE2RiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOm51bGwsInYiOm51bGx9"
+  },
+  {
+   "protocol": "vmess",
+   "host": "38.91.106.13",
+   "port": 1270,
+   "latency": 310,
+   "uri": "vmess://eyJhZGQiOiAiMzguOTEuMTA2LjEzIiwgImFpZCI6ICIwIiwgImFscG4iOiAiIiwgImZwIjogIiIsICJob3N0IjogIiIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAibmV0IjogInRjcCIsICJwYXRoIjogIiIsICJwb3J0IjogIjEyNzAiLCAicHMiOiAi8J+HuvCfh7gyNDgxNTEgfCDimqHvuI9UZWxlZ3JhbSA9IHQubWUvU09Ta2V5TkVUIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAiIiwgInYiOiAiMiJ9"
+  },
+  {
+   "protocol": "vless",
+   "host": "172.64.149.65",
+   "port": 443,
+   "latency": 314,
+   "uri": "vless://5dc15e15-f285-4a9d-959b-0e4fbdd77b63@172.64.149.65:443?&security=tls&fp=chrome&sni=powered-by-surena.configfarsi695fcfe8a2e58.workers.dev&type=ws&headerType=none&host=powered-by-surena.configfarsi695fcfe8a2e58.workers.dev&path=%2F#CF%E4%B8%AD%E8%BD%AC_1221114643"
+  },
+  {
+   "protocol": "vmess",
+   "host": "162.251.62.31",
+   "port": 1270,
+   "latency": 315,
+   "uri": "vmess://eyJhZGQiOiIxNjIuMjUxLjYyLjMxIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiQE5leEdvemFyIHwgMyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ=="
+  },
+  {
+   "protocol": "vmess",
+   "host": "50.3.39.62",
+   "port": 1270,
+   "latency": 316,
+   "uri": "vmess://eyJhZGQiOiI1MC4zLjM5LjYyIiwiYWlkIjoiMCIsImFscG4iOm51bGwsImZwIjpudWxsLCJob3N0IjoieG1maGxweS5jb20iLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCAxMjdBMTgiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOjEyNzAsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgMTI3QTE4Iiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6bnVsbCwidiI6bnVsbH0="
+  },
+  {
+   "protocol": "vmess",
+   "host": "68.67.199.42",
+   "port": 11371,
+   "latency": 317,
+   "uri": "vmess://eyJhZGQiOiI2OC42Ny4xOTkuNDIiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgRTBCRUZCIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOjExMzcxLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IEUwQkVGQiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ=="
+  },
+  {
+   "protocol": "vmess",
+   "host": "158.173.4.8",
+   "port": 1270,
+   "latency": 323,
+   "uri": "vmess://eyJhZGQiOiAiMTU4LjE3My40LjgiLCAiYWlkIjogMCwgImFscG4iOiAiIiwgImZwIjogIiIsICJob3N0IjogIiIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAibmV0IjogInRjcCIsICJwYXRoIjogIiIsICJwb3J0IjogMTI3MCwgInBzIjogIlx1ZDgzY1x1ZGRmYVx1ZDgzY1x1ZGRmOFVTLVx1ZDgzZFx1ZGU4MEBWUE5pbmUxIiwgInNjeSI6ICJhdXRvIiwgInNlY3VyaXR5IjogImF1dG8iLCAic25pIjogInhtZmhscHkuY29tIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICJub25lIiwgInYiOiAiMiIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZX0="
+  },
+  {
+   "protocol": "vless",
+   "host": "45.135.235.255",
+   "port": 443,
+   "latency": 325,
+   "uri": "vless://d9ce74bb-c0da-4865-80d3-32fedb7e2829@45.135.235.255:443?&security=tls&fp=chrome&sni=worker3.mepepek404.workers.dev&type=ws&headerType=none&host=worker3.mepepek404.workers.dev&path=%2FNxEvrDKOG7eWhZ20#%E4%BF%84%E7%BD%97%E6%96%AF%E8%81%94%E9%82%A6_122111009"
+  },
+  {
+   "protocol": "vless",
+   "host": "k9-85j.pages.dev",
+   "port": 443,
+   "latency": 328,
+   "uri": "vless://3dc83518-4002-485e-a066-d3bbcaaa2b2e@k9-85j.pages.dev:443?security=tls&type=ws&path=%2F1WWzkWgNslKTcceU%3Fed%3D2560&host=k9-85j.pages.dev&packetEncoding=xudp&alpn=h2%2Chttp%2F1.1&sni=K9-85J.paGEs.Dev&fp=randomized&encryption=none#%E6%9C%AA%E7%9F%A5_1221112310"
+  },
+  {
+   "protocol": "vless",
+   "host": "104.20.28.233",
+   "port": 443,
+   "latency": 328,
+   "uri": "vless://e081da45-9fae-4687-9376-f9a6a0dbbe83@104.20.28.233:443?security=tls&type=ws&path=%2Fid-amz&host=e33xr.qzz.io&packetEncoding=xudp&sni=e33xr.qzz.io&fp=chrome&encryption=none#CF%E4%B8%AD%E8%BD%AC_1221116528"
+  },
+  {
+   "protocol": "vmess",
+   "host": "178.93.212.116",
+   "port": 1270,
+   "latency": 328,
+   "uri": "vmess://eyJhZGQiOiIxNzguOTMuMjEyLjExNiIsImFpZCI6IjAiLCJhbHBuIjpudWxsLCJmcCI6bnVsbCwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiQ0Eg8J+HqPCfh6YgfCBAUmF5ZGlrYWx4IHwgMzgxNUM4IiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoxMjcwLCJwcyI6IkNBIPCfh6jwn4emIHwgQFJheWRpa2FseCB8IDM4MTVDOCIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOm51bGwsInYiOm51bGx9"
+  },
+  {
+   "protocol": "vmess",
+   "host": "76.9.109.60",
+   "port": 11371,
+   "latency": 335,
+   "uri": "vmess://eyJhZGQiOiI3Ni45LjEwOS42MCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjExMzcxIiwicHMiOiJcdWQ4M2NcdWRkZmFcdWQ4M2NcdWRkZjggSm9pbitUZWxlZ3JhbTpARmFyYWhfVlBOIFx1ZDgzY1x1ZGRmYVx1ZDgzY1x1ZGRmOCIsInNjeSI6ImF1dG8iLCJzZWN1cml0eSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlfQ=="
+  },
+  {
+   "protocol": "vmess",
+   "host": "45.43.192.8",
+   "port": 1270,
+   "latency": 335,
+   "uri": "vmess://eyJ2IjoiMiIsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgM0U4NzZBIiwiYWRkIjoiNDUuNDMuMTkyLjgiLCJwb3J0IjoiMTI3MCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoiIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20ifQ=="
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "158.173.134.9",
+   "port": 19999,
+   "latency": 338,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.134.9:19999#%F0%9F%87%AC%F0%9F%87%A7GB-158.173.134.9-0197"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "178.92.58.36",
+   "port": 19999,
+   "latency": 343,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.92.58.36:19999#%F0%9F%87%AB%F0%9F%87%B7FR-178.92.58.36-0192"
+  },
+  {
+   "protocol": "vmess",
+   "host": "176.126.194.17",
+   "port": 1270,
+   "latency": 344,
+   "uri": "vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HuvCfh7hVU184fDEuNE1CL3MiLCAiYWRkIjogIjE3Ni4xMjYuMTk0LjE3IiwgInBvcnQiOiAxMjcwLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAidGxzIjogInRscyIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAic25pIjogInhtZmhscHkuY29tIiwgInNraXAtY2VydC12ZXJpZnkiOiBmYWxzZX0="
+  },
+  {
+   "protocol": "vmess",
+   "host": "84.17.41.2",
+   "port": 18000,
+   "latency": 350,
+   "uri": "vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIuKchSAgQHZpc3RhdjJyYXkg2qnYp9mG2KfZhCDZhdinIOKchSIsDQogICJhZGQiOiAiODQuMTcuNDEuMiIsDQogICJwb3J0IjogIjE4MDAwIiwNCiAgImlkIjogImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsDQogICJhaWQiOiAiMCIsDQogICJzY3kiOiAiYXV0byIsDQogICJuZXQiOiAidGNwIiwNCiAgInR5cGUiOiAibm9uZSIsDQogICJ0bHMiOiAiIiwNCiAgInNuaSI6ICJkb3duLWNkbi5kaW5ndGFsay5jb20iLA0KICAiYWxwbiI6ICIiLA0KICAiZnAiOiAiIiwNCiAgImluc2VjdXJlIjogIjAiDQp9"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "198.244.201.129",
+   "port": 19999,
+   "latency": 350,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@198.244.201.129:19999#%F0%9F%87%AC%F0%9F%87%A7GB-198.244.201.129-0533"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "64.204.147.126",
+   "port": 19999,
+   "latency": 350,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@64.204.147.126:19999#%F0%9F%87%A9%F0%9F%87%AADE-64.204.147.126-0244"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "82.153.62.163",
+   "port": 19999,
+   "latency": 358,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.153.62.163:19999#%F0%9F%87%AC%F0%9F%87%A7GB-82.153.62.163-0232"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "193.29.139.223",
+   "port": 8080,
+   "latency": 359,
+   "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@193.29.139.223:8080#%F0%9F%87%B3%F0%9F%87%B1NL-193.29.139.223-0278"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "95.155.131.72",
+   "port": 19999,
+   "latency": 360,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@95.155.131.72:19999#@ConfigV2RayNG"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "82.38.31.165",
+   "port": 443,
+   "latency": 360,
+   "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.165:443#@FarazV2ray"
+  },
+  {
+   "protocol": "vless",
+   "host": "216.167.114.147",
+   "port": 443,
+   "latency": 362,
+   "uri": "vless://3fa19440-0e1f-468d-ba4b-fcc5f08d4573@216.167.114.147:443?security=tls&type=tcp&packetEncoding=xudp&sni=tt.hysenvedio.top&fp=chrome#%E7%BE%8E%E5%9B%BD_1221111507"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "82.38.31.49",
+   "port": 8080,
+   "latency": 362,
+   "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.49:8080#%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.49-5747"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "172.99.190.13",
+   "port": 19999,
+   "latency": 363,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.99.190.13:19999#%F0%9F%87%AC%F0%9F%87%A7GB-172.99.190.13-0526"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "141.98.101.179",
+   "port": 443,
+   "latency": 367,
+   "uri": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.179:443#v2go%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20GB%20%7C%20SS%20%7C%201616"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "151.242.31.117",
+   "port": 19999,
+   "latency": 367,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.242.31.117:19999#%F0%9F%87%A9%F0%9F%87%AADE-151.242.31.117-3004"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "64.204.147.234",
+   "port": 19999,
+   "latency": 367,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@64.204.147.234:19999#%F0%9F%87%A9%F0%9F%87%AADE-64.204.147.234-0501"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "95.155.131.54",
+   "port": 19999,
+   "latency": 369,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@95.155.131.54:19999#%40flyv2ray"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "188.191.111.39",
+   "port": 19999,
+   "latency": 371,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@188.191.111.39:19999#%F0%9F%87%BA%F0%9F%87%A6UA-188.191.111.39-0309"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "82.153.62.172",
+   "port": 19999,
+   "latency": 373,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@82.153.62.172:19999#@hex_proxy ⁵"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "151.242.31.72",
+   "port": 19999,
+   "latency": 373,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.242.31.72:19999#%F0%9F%87%A9%F0%9F%87%AADE-151.242.31.72-0617"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "82.38.31.176",
+   "port": 8080,
+   "latency": 375,
+   "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.176:8080#%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.176-0201"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "158.173.140.209",
+   "port": 19999,
+   "latency": 375,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.140.209:19999#%F0%9F%87%A9%F0%9F%87%AADE-158.173.140.209-0223"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "89.222.112.197",
+   "port": 19999,
+   "latency": 376,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@89.222.112.197:19999#%F0%9F%87%B3%F0%9F%87%B1NL-89.222.112.197-0562"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "82.38.31.208",
+   "port": 8080,
+   "latency": 376,
+   "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.208:8080#%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.208-0221"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "188.191.111.49",
+   "port": 19999,
+   "latency": 376,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@188.191.111.49:19999#%F0%9F%87%BA%F0%9F%87%A6UA-188.191.111.49-0478"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "82.38.31.179",
+   "port": 8080,
+   "latency": 376,
+   "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.179:8080#%3E%3E%40configshub2%3A%3ANL"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "151.242.31.63",
+   "port": 19999,
+   "latency": 377,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.242.31.63:19999#%F0%9F%87%A9%F0%9F%87%AADE-151.242.31.63-0221"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "149.7.16.122",
+   "port": 19999,
+   "latency": 377,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.7.16.122:19999#✧𝗝𝗼𝗶𝗻 ➠ @v2raymelliii✧"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "82.153.233.81",
+   "port": 19999,
+   "latency": 378,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.153.233.81:19999#%F0%9F%87%AC%F0%9F%87%A7GB-82.153.233.81-0250"
+  },
+  {
+   "protocol": "vmess",
+   "host": "45.43.192.42",
+   "port": 11371,
+   "latency": 379,
+   "uri": "vmess://eyJ2IjoiMiIsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgMjg4Q0RFIiwiYWRkIjoiNDUuNDMuMTkyLjQyIiwicG9ydCI6IjExMzcxIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSJ9"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "158.173.199.18",
+   "port": 19999,
+   "latency": 379,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.199.18:19999#%E2%9A%A1%40BaleNet%20%7C%20%DA%86%D9%86%D9%84%20%DA%A9%D8%A7%D9%86%D9%81%DB%8C%DA%AF%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%E2%9A%A1%EF%B8%8F"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "64.204.147.81",
+   "port": 19999,
+   "latency": 380,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@64.204.147.81:19999#🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪"
+  },
+  {
+   "protocol": "vmess",
+   "host": "176.126.194.26",
+   "port": 1270,
+   "latency": 381,
+   "uri": "vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HuvCfh7hVU182fDEuN01CL3MiLCAiYWRkIjogIjE3Ni4xMjYuMTk0LjI2IiwgInBvcnQiOiAxMjcwLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAidGxzIjogInRscyIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAic25pIjogInhtZmhscHkuY29tIiwgInNraXAtY2VydC12ZXJpZnkiOiBmYWxzZX0="
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "82.38.31.47",
+   "port": 8080,
+   "latency": 382,
+   "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.47:8080#%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.47-5749"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "82.153.62.154",
+   "port": 19999,
+   "latency": 382,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.153.62.154:19999#%F0%9F%87%AC%F0%9F%87%A7GB-82.153.62.154-0237"
+  },
+  {
+   "protocol": "shadowsocks",
+   "host": "82.153.62.18",
+   "port": 19999,
+   "latency": 383,
+   "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.153.62.18:19999#%F0%9F%87%AC%F0%9F%87%A7GB-82.153.62.18-0499"
   }
  ]
 }
