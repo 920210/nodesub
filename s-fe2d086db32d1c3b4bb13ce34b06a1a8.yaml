@@ -1,4 +1,4 @@
-# URnetwork fleet subscription - contains credentials, do not share
+# config
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -22,7 +22,7 @@ dns:
   - https://223.5.5.5/dns-query
   - https://1.1.1.1/dns-query
 proxies:
-- name: 直连-美国1-Lanham-Seabrook-合格
+- name: US1-Lanham-Seabrook
   type: http
   server: 06ha80jeedebh0vv5qbms9pvsdl7hjafltn65dml1ic35jv864r1irm5to.by-us-fmt-5-edge-7.bringyour.com
   port: 7155
@@ -32,7 +32,7 @@ proxy-groups:
 - name: 日常自动
   type: fallback
   proxies:
-  - 直连-美国1-Lanham-Seabrook-合格
+  - US1-Lanham-Seabrook
   - DIRECT
   url: https://www.gstatic.com/generate_204
   interval: 300
@@ -41,7 +41,7 @@ proxy-groups:
 - name: 账号优选
   type: fallback
   proxies:
-  - 直连-美国1-Lanham-Seabrook-合格
+  - US1-Lanham-Seabrook
   - REJECT
   url: https://www.gstatic.com/generate_204
   interval: 300
@@ -50,7 +50,7 @@ proxy-groups:
 - name: 全部家宽
   type: select
   proxies:
-  - 直连-美国1-Lanham-Seabrook-合格
+  - US1-Lanham-Seabrook
 - name: PROXY
   type: select
   proxies:
