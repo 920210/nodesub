@@ -28,11 +28,18 @@ proxies:
   port: 7155
   tls: true
   skip-cert-verify: false
+- name: US5-Lanham-Seabrook
+  type: http
+  server: 06ha8elmn0nu746sucjocsc3htinuseh5bvk20u3iltb9f94uhhmq9c3b0.by-us-fmt-5-edge-1.bringyour.com
+  port: 7119
+  tls: true
+  skip-cert-verify: false
 proxy-groups:
 - name: 日常自动
   type: fallback
   proxies:
   - US1-Lanham-Seabrook
+  - US5-Lanham-Seabrook
   - DIRECT
   url: https://www.gstatic.com/generate_204
   interval: 300
@@ -42,6 +49,7 @@ proxy-groups:
   type: fallback
   proxies:
   - US1-Lanham-Seabrook
+  - US5-Lanham-Seabrook
   - REJECT
   url: https://www.gstatic.com/generate_204
   interval: 300
@@ -51,6 +59,7 @@ proxy-groups:
   type: select
   proxies:
   - US1-Lanham-Seabrook
+  - US5-Lanham-Seabrook
 - name: PROXY
   type: select
   proxies:
