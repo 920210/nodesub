@@ -47,7 +47,7 @@ proxy-groups:
   interval: 300
   timeout: 15000
   lazy: true
-- name: 全部家宽
+- name: 全部节点
   type: select
   proxies:
   - US1-Lanham-Seabrook
@@ -56,7 +56,7 @@ proxy-groups:
   proxies:
   - 日常自动
   - 账号优选
-  - 全部家宽
+  - 全部节点
   - DIRECT
 rules:
 - NETWORK,UDP,REJECT
