@@ -28,6 +28,12 @@ proxies:
   port: 7155
   tls: true
   skip-cert-verify: false
+- name: US2-Lanham-Seabrook
+  type: http
+  server: 06hagctsrdvmi23vg7anos7aka1mue5nloiilgh0d4f7gllh8f5gehc2gk.by-us-fmt-5-edge-4.bringyour.com
+  port: 7119
+  tls: true
+  skip-cert-verify: false
 - name: US3-Newark
   type: http
   server: 06ha9r1338bhbuji4cf10v45arejis14p7tkjpsaiauiqu56af5cebt3fo.by-us-fmt-5-edge-7.bringyour.com
@@ -51,6 +57,7 @@ proxy-groups:
   type: fallback
   proxies:
   - US1-Lanham-Seabrook
+  - US2-Lanham-Seabrook
   - US3-Newark
   - US4-Newark
   - US5-Lanham-Seabrook
@@ -63,6 +70,7 @@ proxy-groups:
   type: fallback
   proxies:
   - US1-Lanham-Seabrook
+  - US2-Lanham-Seabrook
   - US3-Newark
   - US4-Newark
   - US5-Lanham-Seabrook
@@ -75,6 +83,7 @@ proxy-groups:
   type: select
   proxies:
   - US1-Lanham-Seabrook
+  - US2-Lanham-Seabrook
   - US3-Newark
   - US4-Newark
   - US5-Lanham-Seabrook
