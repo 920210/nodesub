@@ -34,6 +34,12 @@ proxies:
   port: 7119
   tls: true
   skip-cert-verify: false
+- name: US3-Tiffin
+  type: http
+  server: 06haoptdq35fbpgec86kah6b8rc6sm52in4krkaebuvrn1big46i83d3hc.by-us-fmt-5-edge-0.bringyour.com
+  port: 7131
+  tls: true
+  skip-cert-verify: false
 - name: US4-Lanham-Seabrook
   type: http
   server: 06hanl6m44lnfc7jqjgmtr4jbe4hi7uqopkq2tpp9kutsu5eptgdcr1h6g.by-us-fmt-5-edge-7.bringyour.com
@@ -52,6 +58,7 @@ proxy-groups:
   proxies:
   - US1-Lanham-Seabrook
   - US2-Lanham-Seabrook
+  - US3-Tiffin
   - US4-Lanham-Seabrook
   - US5-Lanham-Seabrook
   - DIRECT
@@ -64,6 +71,7 @@ proxy-groups:
   proxies:
   - US1-Lanham-Seabrook
   - US2-Lanham-Seabrook
+  - US3-Tiffin
   - US4-Lanham-Seabrook
   - US5-Lanham-Seabrook
   - REJECT
@@ -76,6 +84,7 @@ proxy-groups:
   proxies:
   - US1-Lanham-Seabrook
   - US2-Lanham-Seabrook
+  - US3-Tiffin
   - US4-Lanham-Seabrook
   - US5-Lanham-Seabrook
 - name: PROXY
