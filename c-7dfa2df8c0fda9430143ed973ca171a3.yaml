@@ -1,0 +1,4205 @@
+port: 7890
+socks-port: 7891
+allow-lan: false
+mode: rule
+log-level: info
+dns:
+  enable: true
+  enhanced-mode: fake-ip
+  nameserver:
+    - 223.5.5.5
+    - 119.29.29.29
+proxies:
+- name: "HK-CF节点-默认直连"
+    type: vless
+    server: cfnode-2a1adb5f.pages.dev
+    port: 443
+    uuid: 9ed005bb-08c7-4bdc-b0cf-852e4684f4fb
+    udp: true
+    tls: true
+    servername: cfnode-2a1adb5f.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-2a1adb5f.pages.dev
+  - name: "HK-优选节点-01"
+    type: vless
+    server: visa.cn
+    port: 443
+    uuid: 9ed005bb-08c7-4bdc-b0cf-852e4684f4fb
+    udp: true
+    tls: true
+    servername: cfnode-2a1adb5f.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-2a1adb5f.pages.dev
+  - name: "HK-优选节点-02"
+    type: vless
+    server: www.visa.com.sg
+    port: 443
+    uuid: 9ed005bb-08c7-4bdc-b0cf-852e4684f4fb
+    udp: true
+    tls: true
+    servername: cfnode-2a1adb5f.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-2a1adb5f.pages.dev
+  - name: "HK-优选节点-03"
+    type: vless
+    server: www.visa.com.hk
+    port: 443
+    uuid: 9ed005bb-08c7-4bdc-b0cf-852e4684f4fb
+    udp: true
+    tls: true
+    servername: cfnode-2a1adb5f.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-2a1adb5f.pages.dev
+  - name: "HK-优选节点-04"
+    type: vless
+    server: www.visa.com.tw
+    port: 443
+    uuid: 9ed005bb-08c7-4bdc-b0cf-852e4684f4fb
+    udp: true
+    tls: true
+    servername: cfnode-2a1adb5f.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-2a1adb5f.pages.dev
+  - name: "HK-优选节点-05"
+    type: vless
+    server: www.visakorea.com
+    port: 443
+    uuid: 9ed005bb-08c7-4bdc-b0cf-852e4684f4fb
+    udp: true
+    tls: true
+    servername: cfnode-2a1adb5f.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-2a1adb5f.pages.dev
+  - name: "HK-优选节点-06"
+    type: vless
+    server: www.visa.co.jp
+    port: 443
+    uuid: 9ed005bb-08c7-4bdc-b0cf-852e4684f4fb
+    udp: true
+    tls: true
+    servername: cfnode-2a1adb5f.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-2a1adb5f.pages.dev
+  - name: "HK-优选节点-07"
+    type: vless
+    server: usa.visa.com
+    port: 443
+    uuid: 9ed005bb-08c7-4bdc-b0cf-852e4684f4fb
+    udp: true
+    tls: true
+    servername: cfnode-2a1adb5f.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-2a1adb5f.pages.dev
+  - name: "HK-优选节点-08"
+    type: vless
+    server: myanmar.visa.com
+    port: 443
+    uuid: 9ed005bb-08c7-4bdc-b0cf-852e4684f4fb
+    udp: true
+    tls: true
+    servername: cfnode-2a1adb5f.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-2a1adb5f.pages.dev
+  - name: "HK-优选节点-09"
+    type: vless
+    server: www.visa.com
+    port: 443
+    uuid: 9ed005bb-08c7-4bdc-b0cf-852e4684f4fb
+    udp: true
+    tls: true
+    servername: cfnode-2a1adb5f.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-2a1adb5f.pages.dev
+  - name: "HK-优选节点-10"
+    type: vless
+    server: africa.visa.com
+    port: 443
+    uuid: 9ed005bb-08c7-4bdc-b0cf-852e4684f4fb
+    udp: true
+    tls: true
+    servername: cfnode-2a1adb5f.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-2a1adb5f.pages.dev
+  - name: "HK-优选节点-11"
+    type: vless
+    server: icook.hk
+    port: 443
+    uuid: 9ed005bb-08c7-4bdc-b0cf-852e4684f4fb
+    udp: true
+    tls: true
+    servername: cfnode-2a1adb5f.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-2a1adb5f.pages.dev
+  - name: "HK-优选节点-12"
+    type: vless
+    server: icook.tw
+    port: 443
+    uuid: 9ed005bb-08c7-4bdc-b0cf-852e4684f4fb
+    udp: true
+    tls: true
+    servername: cfnode-2a1adb5f.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-2a1adb5f.pages.dev
+  - name: "HK-优选节点-13"
+    type: vless
+    server: shopify.com
+    port: 443
+    uuid: 9ed005bb-08c7-4bdc-b0cf-852e4684f4fb
+    udp: true
+    tls: true
+    servername: cfnode-2a1adb5f.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-2a1adb5f.pages.dev
+  - name: "HK-优选节点-14"
+    type: vless
+    server: time.is
+    port: 443
+    uuid: 9ed005bb-08c7-4bdc-b0cf-852e4684f4fb
+    udp: true
+    tls: true
+    servername: cfnode-2a1adb5f.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-2a1adb5f.pages.dev
+  - name: "HK-优选节点-15"
+    type: vless
+    server: www.gov.ua
+    port: 443
+    uuid: 9ed005bb-08c7-4bdc-b0cf-852e4684f4fb
+    udp: true
+    tls: true
+    servername: cfnode-2a1adb5f.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-2a1adb5f.pages.dev
+  - name: "HK-优选节点-16"
+    type: vless
+    server: www.csgo.com
+    port: 443
+    uuid: 9ed005bb-08c7-4bdc-b0cf-852e4684f4fb
+    udp: true
+    tls: true
+    servername: cfnode-2a1adb5f.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-2a1adb5f.pages.dev
+  - name: "HK-优选节点-17"
+    type: vless
+    server: japan.com
+    port: 443
+    uuid: 9ed005bb-08c7-4bdc-b0cf-852e4684f4fb
+    udp: true
+    tls: true
+    servername: cfnode-2a1adb5f.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-2a1adb5f.pages.dev
+  - name: "HK-优选节点-18"
+    type: vless
+    server: singapore.com
+    port: 443
+    uuid: 9ed005bb-08c7-4bdc-b0cf-852e4684f4fb
+    udp: true
+    tls: true
+    servername: cfnode-2a1adb5f.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-2a1adb5f.pages.dev
+  - name: "HK-优选节点-19"
+    type: vless
+    server: skk.moe
+    port: 443
+    uuid: 9ed005bb-08c7-4bdc-b0cf-852e4684f4fb
+    udp: true
+    tls: true
+    servername: cfnode-2a1adb5f.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-2a1adb5f.pages.dev
+  - name: "HK-优选节点-20"
+    type: vless
+    server: www.shopify.com
+    port: 443
+    uuid: 9ed005bb-08c7-4bdc-b0cf-852e4684f4fb
+    udp: true
+    tls: true
+    servername: cfnode-2a1adb5f.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-2a1adb5f.pages.dev
+  - name: "HK-优选节点-21"
+    type: vless
+    server: www.udemy.com
+    port: 443
+    uuid: 9ed005bb-08c7-4bdc-b0cf-852e4684f4fb
+    udp: true
+    tls: true
+    servername: cfnode-2a1adb5f.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-2a1adb5f.pages.dev
+  - name: "HK-优选节点-22"
+    type: vless
+    server: www.wto.org
+    port: 443
+    uuid: 9ed005bb-08c7-4bdc-b0cf-852e4684f4fb
+    udp: true
+    tls: true
+    servername: cfnode-2a1adb5f.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-2a1adb5f.pages.dev
+  - name: "HK-优选节点-23"
+    type: vless
+    server: www.who.int
+    port: 443
+    uuid: 9ed005bb-08c7-4bdc-b0cf-852e4684f4fb
+    udp: true
+    tls: true
+    servername: cfnode-2a1adb5f.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-2a1adb5f.pages.dev
+  - name: "HK-优选节点-24"
+    type: vless
+    server: www.ipget.net
+    port: 443
+    uuid: 9ed005bb-08c7-4bdc-b0cf-852e4684f4fb
+    udp: true
+    tls: true
+    servername: cfnode-2a1adb5f.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-2a1adb5f.pages.dev
+  - name: "HK-优选节点-25"
+    type: vless
+    server: www.digitalocean.com
+    port: 443
+    uuid: 9ed005bb-08c7-4bdc-b0cf-852e4684f4fb
+    udp: true
+    tls: true
+    servername: cfnode-2a1adb5f.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-2a1adb5f.pages.dev
+  - name: "HK-优选节点-26"
+    type: vless
+    server: www.cloudflare.com
+    port: 443
+    uuid: 9ed005bb-08c7-4bdc-b0cf-852e4684f4fb
+    udp: true
+    tls: true
+    servername: cfnode-2a1adb5f.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-2a1adb5f.pages.dev
+  - name: "HK-优选节点-27"
+    type: vless
+    server: cloudflare.182682.xyz
+    port: 443
+    uuid: 9ed005bb-08c7-4bdc-b0cf-852e4684f4fb
+    udp: true
+    tls: true
+    servername: cfnode-2a1adb5f.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-2a1adb5f.pages.dev
+  - name: "HK-优选节点-28"
+    type: vless
+    server: cdn.xn--b6gac.eu.org
+    port: 443
+    uuid: 9ed005bb-08c7-4bdc-b0cf-852e4684f4fb
+    udp: true
+    tls: true
+    servername: cfnode-2a1adb5f.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-2a1adb5f.pages.dev
+  - name: "HK-优选节点-29"
+    type: vless
+    server: edgetunnel.anycast.eu.org
+    port: 443
+    uuid: 9ed005bb-08c7-4bdc-b0cf-852e4684f4fb
+    udp: true
+    tls: true
+    servername: cfnode-2a1adb5f.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-2a1adb5f.pages.dev
+  - name: "HK-优选节点-30"
+    type: vless
+    server: bestcf.top
+    port: 443
+    uuid: 9ed005bb-08c7-4bdc-b0cf-852e4684f4fb
+    udp: true
+    tls: true
+    servername: cfnode-2a1adb5f.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-2a1adb5f.pages.dev
+- name: "DE-CF-de-默认直连"
+    type: vless
+    server: cfnode-de.pages.dev
+    port: 443
+    uuid: b8872174-d3c6-4563-aa71-674fddf9f499
+    udp: true
+    tls: true
+    servername: cfnode-de.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-de.pages.dev
+  - name: "DE-优选节点-01"
+    type: vless
+    server: visa.cn
+    port: 443
+    uuid: b8872174-d3c6-4563-aa71-674fddf9f499
+    udp: true
+    tls: true
+    servername: cfnode-de.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-de.pages.dev
+  - name: "DE-优选节点-02"
+    type: vless
+    server: www.visa.com.sg
+    port: 443
+    uuid: b8872174-d3c6-4563-aa71-674fddf9f499
+    udp: true
+    tls: true
+    servername: cfnode-de.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-de.pages.dev
+  - name: "DE-优选节点-03"
+    type: vless
+    server: www.visa.com.hk
+    port: 443
+    uuid: b8872174-d3c6-4563-aa71-674fddf9f499
+    udp: true
+    tls: true
+    servername: cfnode-de.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-de.pages.dev
+  - name: "DE-优选节点-04"
+    type: vless
+    server: www.visa.com.tw
+    port: 443
+    uuid: b8872174-d3c6-4563-aa71-674fddf9f499
+    udp: true
+    tls: true
+    servername: cfnode-de.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-de.pages.dev
+  - name: "DE-优选节点-05"
+    type: vless
+    server: www.visakorea.com
+    port: 443
+    uuid: b8872174-d3c6-4563-aa71-674fddf9f499
+    udp: true
+    tls: true
+    servername: cfnode-de.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-de.pages.dev
+  - name: "DE-优选节点-06"
+    type: vless
+    server: www.visa.co.jp
+    port: 443
+    uuid: b8872174-d3c6-4563-aa71-674fddf9f499
+    udp: true
+    tls: true
+    servername: cfnode-de.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-de.pages.dev
+  - name: "DE-优选节点-07"
+    type: vless
+    server: usa.visa.com
+    port: 443
+    uuid: b8872174-d3c6-4563-aa71-674fddf9f499
+    udp: true
+    tls: true
+    servername: cfnode-de.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-de.pages.dev
+  - name: "DE-优选节点-08"
+    type: vless
+    server: myanmar.visa.com
+    port: 443
+    uuid: b8872174-d3c6-4563-aa71-674fddf9f499
+    udp: true
+    tls: true
+    servername: cfnode-de.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-de.pages.dev
+  - name: "DE-优选节点-09"
+    type: vless
+    server: www.visa.com
+    port: 443
+    uuid: b8872174-d3c6-4563-aa71-674fddf9f499
+    udp: true
+    tls: true
+    servername: cfnode-de.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-de.pages.dev
+  - name: "DE-优选节点-10"
+    type: vless
+    server: africa.visa.com
+    port: 443
+    uuid: b8872174-d3c6-4563-aa71-674fddf9f499
+    udp: true
+    tls: true
+    servername: cfnode-de.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-de.pages.dev
+  - name: "DE-优选节点-11"
+    type: vless
+    server: icook.hk
+    port: 443
+    uuid: b8872174-d3c6-4563-aa71-674fddf9f499
+    udp: true
+    tls: true
+    servername: cfnode-de.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-de.pages.dev
+  - name: "DE-优选节点-12"
+    type: vless
+    server: icook.tw
+    port: 443
+    uuid: b8872174-d3c6-4563-aa71-674fddf9f499
+    udp: true
+    tls: true
+    servername: cfnode-de.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-de.pages.dev
+  - name: "DE-优选节点-13"
+    type: vless
+    server: shopify.com
+    port: 443
+    uuid: b8872174-d3c6-4563-aa71-674fddf9f499
+    udp: true
+    tls: true
+    servername: cfnode-de.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-de.pages.dev
+  - name: "DE-优选节点-14"
+    type: vless
+    server: time.is
+    port: 443
+    uuid: b8872174-d3c6-4563-aa71-674fddf9f499
+    udp: true
+    tls: true
+    servername: cfnode-de.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-de.pages.dev
+  - name: "DE-优选节点-15"
+    type: vless
+    server: www.gov.ua
+    port: 443
+    uuid: b8872174-d3c6-4563-aa71-674fddf9f499
+    udp: true
+    tls: true
+    servername: cfnode-de.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-de.pages.dev
+  - name: "DE-优选节点-16"
+    type: vless
+    server: www.csgo.com
+    port: 443
+    uuid: b8872174-d3c6-4563-aa71-674fddf9f499
+    udp: true
+    tls: true
+    servername: cfnode-de.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-de.pages.dev
+  - name: "DE-优选节点-17"
+    type: vless
+    server: japan.com
+    port: 443
+    uuid: b8872174-d3c6-4563-aa71-674fddf9f499
+    udp: true
+    tls: true
+    servername: cfnode-de.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-de.pages.dev
+  - name: "DE-优选节点-18"
+    type: vless
+    server: singapore.com
+    port: 443
+    uuid: b8872174-d3c6-4563-aa71-674fddf9f499
+    udp: true
+    tls: true
+    servername: cfnode-de.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-de.pages.dev
+  - name: "DE-优选节点-19"
+    type: vless
+    server: skk.moe
+    port: 443
+    uuid: b8872174-d3c6-4563-aa71-674fddf9f499
+    udp: true
+    tls: true
+    servername: cfnode-de.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-de.pages.dev
+  - name: "DE-优选节点-20"
+    type: vless
+    server: www.shopify.com
+    port: 443
+    uuid: b8872174-d3c6-4563-aa71-674fddf9f499
+    udp: true
+    tls: true
+    servername: cfnode-de.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-de.pages.dev
+  - name: "DE-优选节点-21"
+    type: vless
+    server: www.udemy.com
+    port: 443
+    uuid: b8872174-d3c6-4563-aa71-674fddf9f499
+    udp: true
+    tls: true
+    servername: cfnode-de.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-de.pages.dev
+  - name: "DE-优选节点-22"
+    type: vless
+    server: www.wto.org
+    port: 443
+    uuid: b8872174-d3c6-4563-aa71-674fddf9f499
+    udp: true
+    tls: true
+    servername: cfnode-de.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-de.pages.dev
+  - name: "DE-优选节点-23"
+    type: vless
+    server: www.who.int
+    port: 443
+    uuid: b8872174-d3c6-4563-aa71-674fddf9f499
+    udp: true
+    tls: true
+    servername: cfnode-de.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-de.pages.dev
+  - name: "DE-优选节点-24"
+    type: vless
+    server: www.ipget.net
+    port: 443
+    uuid: b8872174-d3c6-4563-aa71-674fddf9f499
+    udp: true
+    tls: true
+    servername: cfnode-de.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-de.pages.dev
+  - name: "DE-优选节点-25"
+    type: vless
+    server: www.digitalocean.com
+    port: 443
+    uuid: b8872174-d3c6-4563-aa71-674fddf9f499
+    udp: true
+    tls: true
+    servername: cfnode-de.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-de.pages.dev
+  - name: "DE-优选节点-26"
+    type: vless
+    server: www.cloudflare.com
+    port: 443
+    uuid: b8872174-d3c6-4563-aa71-674fddf9f499
+    udp: true
+    tls: true
+    servername: cfnode-de.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-de.pages.dev
+  - name: "DE-优选节点-27"
+    type: vless
+    server: cloudflare.182682.xyz
+    port: 443
+    uuid: b8872174-d3c6-4563-aa71-674fddf9f499
+    udp: true
+    tls: true
+    servername: cfnode-de.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-de.pages.dev
+  - name: "DE-优选节点-28"
+    type: vless
+    server: cdn.xn--b6gac.eu.org
+    port: 443
+    uuid: b8872174-d3c6-4563-aa71-674fddf9f499
+    udp: true
+    tls: true
+    servername: cfnode-de.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-de.pages.dev
+  - name: "DE-优选节点-29"
+    type: vless
+    server: edgetunnel.anycast.eu.org
+    port: 443
+    uuid: b8872174-d3c6-4563-aa71-674fddf9f499
+    udp: true
+    tls: true
+    servername: cfnode-de.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-de.pages.dev
+  - name: "DE-优选节点-30"
+    type: vless
+    server: bestcf.top
+    port: 443
+    uuid: b8872174-d3c6-4563-aa71-674fddf9f499
+    udp: true
+    tls: true
+    servername: cfnode-de.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-de.pages.dev
+- name: "FR-CF-fr-默认直连"
+    type: vless
+    server: cfnode-fr.pages.dev
+    port: 443
+    uuid: c0c9d0dc-15a8-44b0-b66c-0d418a620096
+    udp: true
+    tls: true
+    servername: cfnode-fr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-fr.pages.dev
+  - name: "FR-优选节点-01"
+    type: vless
+    server: visa.cn
+    port: 443
+    uuid: c0c9d0dc-15a8-44b0-b66c-0d418a620096
+    udp: true
+    tls: true
+    servername: cfnode-fr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-fr.pages.dev
+  - name: "FR-优选节点-02"
+    type: vless
+    server: www.visa.com.sg
+    port: 443
+    uuid: c0c9d0dc-15a8-44b0-b66c-0d418a620096
+    udp: true
+    tls: true
+    servername: cfnode-fr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-fr.pages.dev
+  - name: "FR-优选节点-03"
+    type: vless
+    server: www.visa.com.hk
+    port: 443
+    uuid: c0c9d0dc-15a8-44b0-b66c-0d418a620096
+    udp: true
+    tls: true
+    servername: cfnode-fr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-fr.pages.dev
+  - name: "FR-优选节点-04"
+    type: vless
+    server: www.visa.com.tw
+    port: 443
+    uuid: c0c9d0dc-15a8-44b0-b66c-0d418a620096
+    udp: true
+    tls: true
+    servername: cfnode-fr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-fr.pages.dev
+  - name: "FR-优选节点-05"
+    type: vless
+    server: www.visakorea.com
+    port: 443
+    uuid: c0c9d0dc-15a8-44b0-b66c-0d418a620096
+    udp: true
+    tls: true
+    servername: cfnode-fr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-fr.pages.dev
+  - name: "FR-优选节点-06"
+    type: vless
+    server: www.visa.co.jp
+    port: 443
+    uuid: c0c9d0dc-15a8-44b0-b66c-0d418a620096
+    udp: true
+    tls: true
+    servername: cfnode-fr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-fr.pages.dev
+  - name: "FR-优选节点-07"
+    type: vless
+    server: usa.visa.com
+    port: 443
+    uuid: c0c9d0dc-15a8-44b0-b66c-0d418a620096
+    udp: true
+    tls: true
+    servername: cfnode-fr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-fr.pages.dev
+  - name: "FR-优选节点-08"
+    type: vless
+    server: myanmar.visa.com
+    port: 443
+    uuid: c0c9d0dc-15a8-44b0-b66c-0d418a620096
+    udp: true
+    tls: true
+    servername: cfnode-fr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-fr.pages.dev
+  - name: "FR-优选节点-09"
+    type: vless
+    server: www.visa.com
+    port: 443
+    uuid: c0c9d0dc-15a8-44b0-b66c-0d418a620096
+    udp: true
+    tls: true
+    servername: cfnode-fr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-fr.pages.dev
+  - name: "FR-优选节点-10"
+    type: vless
+    server: africa.visa.com
+    port: 443
+    uuid: c0c9d0dc-15a8-44b0-b66c-0d418a620096
+    udp: true
+    tls: true
+    servername: cfnode-fr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-fr.pages.dev
+  - name: "FR-优选节点-11"
+    type: vless
+    server: icook.hk
+    port: 443
+    uuid: c0c9d0dc-15a8-44b0-b66c-0d418a620096
+    udp: true
+    tls: true
+    servername: cfnode-fr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-fr.pages.dev
+  - name: "FR-优选节点-12"
+    type: vless
+    server: icook.tw
+    port: 443
+    uuid: c0c9d0dc-15a8-44b0-b66c-0d418a620096
+    udp: true
+    tls: true
+    servername: cfnode-fr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-fr.pages.dev
+  - name: "FR-优选节点-13"
+    type: vless
+    server: shopify.com
+    port: 443
+    uuid: c0c9d0dc-15a8-44b0-b66c-0d418a620096
+    udp: true
+    tls: true
+    servername: cfnode-fr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-fr.pages.dev
+  - name: "FR-优选节点-14"
+    type: vless
+    server: time.is
+    port: 443
+    uuid: c0c9d0dc-15a8-44b0-b66c-0d418a620096
+    udp: true
+    tls: true
+    servername: cfnode-fr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-fr.pages.dev
+  - name: "FR-优选节点-15"
+    type: vless
+    server: www.gov.ua
+    port: 443
+    uuid: c0c9d0dc-15a8-44b0-b66c-0d418a620096
+    udp: true
+    tls: true
+    servername: cfnode-fr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-fr.pages.dev
+  - name: "FR-优选节点-16"
+    type: vless
+    server: www.csgo.com
+    port: 443
+    uuid: c0c9d0dc-15a8-44b0-b66c-0d418a620096
+    udp: true
+    tls: true
+    servername: cfnode-fr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-fr.pages.dev
+  - name: "FR-优选节点-17"
+    type: vless
+    server: japan.com
+    port: 443
+    uuid: c0c9d0dc-15a8-44b0-b66c-0d418a620096
+    udp: true
+    tls: true
+    servername: cfnode-fr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-fr.pages.dev
+  - name: "FR-优选节点-18"
+    type: vless
+    server: singapore.com
+    port: 443
+    uuid: c0c9d0dc-15a8-44b0-b66c-0d418a620096
+    udp: true
+    tls: true
+    servername: cfnode-fr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-fr.pages.dev
+  - name: "FR-优选节点-19"
+    type: vless
+    server: skk.moe
+    port: 443
+    uuid: c0c9d0dc-15a8-44b0-b66c-0d418a620096
+    udp: true
+    tls: true
+    servername: cfnode-fr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-fr.pages.dev
+  - name: "FR-优选节点-20"
+    type: vless
+    server: www.shopify.com
+    port: 443
+    uuid: c0c9d0dc-15a8-44b0-b66c-0d418a620096
+    udp: true
+    tls: true
+    servername: cfnode-fr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-fr.pages.dev
+  - name: "FR-优选节点-21"
+    type: vless
+    server: www.udemy.com
+    port: 443
+    uuid: c0c9d0dc-15a8-44b0-b66c-0d418a620096
+    udp: true
+    tls: true
+    servername: cfnode-fr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-fr.pages.dev
+  - name: "FR-优选节点-22"
+    type: vless
+    server: www.wto.org
+    port: 443
+    uuid: c0c9d0dc-15a8-44b0-b66c-0d418a620096
+    udp: true
+    tls: true
+    servername: cfnode-fr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-fr.pages.dev
+  - name: "FR-优选节点-23"
+    type: vless
+    server: www.who.int
+    port: 443
+    uuid: c0c9d0dc-15a8-44b0-b66c-0d418a620096
+    udp: true
+    tls: true
+    servername: cfnode-fr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-fr.pages.dev
+  - name: "FR-优选节点-24"
+    type: vless
+    server: www.ipget.net
+    port: 443
+    uuid: c0c9d0dc-15a8-44b0-b66c-0d418a620096
+    udp: true
+    tls: true
+    servername: cfnode-fr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-fr.pages.dev
+  - name: "FR-优选节点-25"
+    type: vless
+    server: www.digitalocean.com
+    port: 443
+    uuid: c0c9d0dc-15a8-44b0-b66c-0d418a620096
+    udp: true
+    tls: true
+    servername: cfnode-fr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-fr.pages.dev
+  - name: "FR-优选节点-26"
+    type: vless
+    server: www.cloudflare.com
+    port: 443
+    uuid: c0c9d0dc-15a8-44b0-b66c-0d418a620096
+    udp: true
+    tls: true
+    servername: cfnode-fr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-fr.pages.dev
+  - name: "FR-优选节点-27"
+    type: vless
+    server: cloudflare.182682.xyz
+    port: 443
+    uuid: c0c9d0dc-15a8-44b0-b66c-0d418a620096
+    udp: true
+    tls: true
+    servername: cfnode-fr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-fr.pages.dev
+  - name: "FR-优选节点-28"
+    type: vless
+    server: cdn.xn--b6gac.eu.org
+    port: 443
+    uuid: c0c9d0dc-15a8-44b0-b66c-0d418a620096
+    udp: true
+    tls: true
+    servername: cfnode-fr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-fr.pages.dev
+  - name: "FR-优选节点-29"
+    type: vless
+    server: edgetunnel.anycast.eu.org
+    port: 443
+    uuid: c0c9d0dc-15a8-44b0-b66c-0d418a620096
+    udp: true
+    tls: true
+    servername: cfnode-fr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-fr.pages.dev
+  - name: "FR-优选节点-30"
+    type: vless
+    server: bestcf.top
+    port: 443
+    uuid: c0c9d0dc-15a8-44b0-b66c-0d418a620096
+    udp: true
+    tls: true
+    servername: cfnode-fr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-fr.pages.dev
+- name: "GB-CF-gb-默认直连"
+    type: vless
+    server: cfnode-gb.pages.dev
+    port: 443
+    uuid: c06ebb89-50d2-4deb-9dc3-2dd2e8cb8a15
+    udp: true
+    tls: true
+    servername: cfnode-gb.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-gb.pages.dev
+  - name: "GB-优选节点-01"
+    type: vless
+    server: visa.cn
+    port: 443
+    uuid: c06ebb89-50d2-4deb-9dc3-2dd2e8cb8a15
+    udp: true
+    tls: true
+    servername: cfnode-gb.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-gb.pages.dev
+  - name: "GB-优选节点-02"
+    type: vless
+    server: www.visa.com.sg
+    port: 443
+    uuid: c06ebb89-50d2-4deb-9dc3-2dd2e8cb8a15
+    udp: true
+    tls: true
+    servername: cfnode-gb.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-gb.pages.dev
+  - name: "GB-优选节点-03"
+    type: vless
+    server: www.visa.com.hk
+    port: 443
+    uuid: c06ebb89-50d2-4deb-9dc3-2dd2e8cb8a15
+    udp: true
+    tls: true
+    servername: cfnode-gb.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-gb.pages.dev
+  - name: "GB-优选节点-04"
+    type: vless
+    server: www.visa.com.tw
+    port: 443
+    uuid: c06ebb89-50d2-4deb-9dc3-2dd2e8cb8a15
+    udp: true
+    tls: true
+    servername: cfnode-gb.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-gb.pages.dev
+  - name: "GB-优选节点-05"
+    type: vless
+    server: www.visakorea.com
+    port: 443
+    uuid: c06ebb89-50d2-4deb-9dc3-2dd2e8cb8a15
+    udp: true
+    tls: true
+    servername: cfnode-gb.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-gb.pages.dev
+  - name: "GB-优选节点-06"
+    type: vless
+    server: www.visa.co.jp
+    port: 443
+    uuid: c06ebb89-50d2-4deb-9dc3-2dd2e8cb8a15
+    udp: true
+    tls: true
+    servername: cfnode-gb.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-gb.pages.dev
+  - name: "GB-优选节点-07"
+    type: vless
+    server: usa.visa.com
+    port: 443
+    uuid: c06ebb89-50d2-4deb-9dc3-2dd2e8cb8a15
+    udp: true
+    tls: true
+    servername: cfnode-gb.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-gb.pages.dev
+  - name: "GB-优选节点-08"
+    type: vless
+    server: myanmar.visa.com
+    port: 443
+    uuid: c06ebb89-50d2-4deb-9dc3-2dd2e8cb8a15
+    udp: true
+    tls: true
+    servername: cfnode-gb.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-gb.pages.dev
+  - name: "GB-优选节点-09"
+    type: vless
+    server: www.visa.com
+    port: 443
+    uuid: c06ebb89-50d2-4deb-9dc3-2dd2e8cb8a15
+    udp: true
+    tls: true
+    servername: cfnode-gb.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-gb.pages.dev
+  - name: "GB-优选节点-10"
+    type: vless
+    server: africa.visa.com
+    port: 443
+    uuid: c06ebb89-50d2-4deb-9dc3-2dd2e8cb8a15
+    udp: true
+    tls: true
+    servername: cfnode-gb.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-gb.pages.dev
+  - name: "GB-优选节点-11"
+    type: vless
+    server: icook.hk
+    port: 443
+    uuid: c06ebb89-50d2-4deb-9dc3-2dd2e8cb8a15
+    udp: true
+    tls: true
+    servername: cfnode-gb.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-gb.pages.dev
+  - name: "GB-优选节点-12"
+    type: vless
+    server: icook.tw
+    port: 443
+    uuid: c06ebb89-50d2-4deb-9dc3-2dd2e8cb8a15
+    udp: true
+    tls: true
+    servername: cfnode-gb.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-gb.pages.dev
+  - name: "GB-优选节点-13"
+    type: vless
+    server: shopify.com
+    port: 443
+    uuid: c06ebb89-50d2-4deb-9dc3-2dd2e8cb8a15
+    udp: true
+    tls: true
+    servername: cfnode-gb.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-gb.pages.dev
+  - name: "GB-优选节点-14"
+    type: vless
+    server: time.is
+    port: 443
+    uuid: c06ebb89-50d2-4deb-9dc3-2dd2e8cb8a15
+    udp: true
+    tls: true
+    servername: cfnode-gb.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-gb.pages.dev
+  - name: "GB-优选节点-15"
+    type: vless
+    server: www.gov.ua
+    port: 443
+    uuid: c06ebb89-50d2-4deb-9dc3-2dd2e8cb8a15
+    udp: true
+    tls: true
+    servername: cfnode-gb.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-gb.pages.dev
+  - name: "GB-优选节点-16"
+    type: vless
+    server: www.csgo.com
+    port: 443
+    uuid: c06ebb89-50d2-4deb-9dc3-2dd2e8cb8a15
+    udp: true
+    tls: true
+    servername: cfnode-gb.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-gb.pages.dev
+  - name: "GB-优选节点-17"
+    type: vless
+    server: japan.com
+    port: 443
+    uuid: c06ebb89-50d2-4deb-9dc3-2dd2e8cb8a15
+    udp: true
+    tls: true
+    servername: cfnode-gb.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-gb.pages.dev
+  - name: "GB-优选节点-18"
+    type: vless
+    server: singapore.com
+    port: 443
+    uuid: c06ebb89-50d2-4deb-9dc3-2dd2e8cb8a15
+    udp: true
+    tls: true
+    servername: cfnode-gb.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-gb.pages.dev
+  - name: "GB-优选节点-19"
+    type: vless
+    server: skk.moe
+    port: 443
+    uuid: c06ebb89-50d2-4deb-9dc3-2dd2e8cb8a15
+    udp: true
+    tls: true
+    servername: cfnode-gb.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-gb.pages.dev
+  - name: "GB-优选节点-20"
+    type: vless
+    server: www.shopify.com
+    port: 443
+    uuid: c06ebb89-50d2-4deb-9dc3-2dd2e8cb8a15
+    udp: true
+    tls: true
+    servername: cfnode-gb.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-gb.pages.dev
+  - name: "GB-优选节点-21"
+    type: vless
+    server: www.udemy.com
+    port: 443
+    uuid: c06ebb89-50d2-4deb-9dc3-2dd2e8cb8a15
+    udp: true
+    tls: true
+    servername: cfnode-gb.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-gb.pages.dev
+  - name: "GB-优选节点-22"
+    type: vless
+    server: www.wto.org
+    port: 443
+    uuid: c06ebb89-50d2-4deb-9dc3-2dd2e8cb8a15
+    udp: true
+    tls: true
+    servername: cfnode-gb.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-gb.pages.dev
+  - name: "GB-优选节点-23"
+    type: vless
+    server: www.who.int
+    port: 443
+    uuid: c06ebb89-50d2-4deb-9dc3-2dd2e8cb8a15
+    udp: true
+    tls: true
+    servername: cfnode-gb.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-gb.pages.dev
+  - name: "GB-优选节点-24"
+    type: vless
+    server: www.ipget.net
+    port: 443
+    uuid: c06ebb89-50d2-4deb-9dc3-2dd2e8cb8a15
+    udp: true
+    tls: true
+    servername: cfnode-gb.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-gb.pages.dev
+  - name: "GB-优选节点-25"
+    type: vless
+    server: www.digitalocean.com
+    port: 443
+    uuid: c06ebb89-50d2-4deb-9dc3-2dd2e8cb8a15
+    udp: true
+    tls: true
+    servername: cfnode-gb.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-gb.pages.dev
+  - name: "GB-优选节点-26"
+    type: vless
+    server: www.cloudflare.com
+    port: 443
+    uuid: c06ebb89-50d2-4deb-9dc3-2dd2e8cb8a15
+    udp: true
+    tls: true
+    servername: cfnode-gb.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-gb.pages.dev
+  - name: "GB-优选节点-27"
+    type: vless
+    server: cloudflare.182682.xyz
+    port: 443
+    uuid: c06ebb89-50d2-4deb-9dc3-2dd2e8cb8a15
+    udp: true
+    tls: true
+    servername: cfnode-gb.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-gb.pages.dev
+  - name: "GB-优选节点-28"
+    type: vless
+    server: cdn.xn--b6gac.eu.org
+    port: 443
+    uuid: c06ebb89-50d2-4deb-9dc3-2dd2e8cb8a15
+    udp: true
+    tls: true
+    servername: cfnode-gb.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-gb.pages.dev
+  - name: "GB-优选节点-29"
+    type: vless
+    server: edgetunnel.anycast.eu.org
+    port: 443
+    uuid: c06ebb89-50d2-4deb-9dc3-2dd2e8cb8a15
+    udp: true
+    tls: true
+    servername: cfnode-gb.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-gb.pages.dev
+  - name: "GB-优选节点-30"
+    type: vless
+    server: bestcf.top
+    port: 443
+    uuid: c06ebb89-50d2-4deb-9dc3-2dd2e8cb8a15
+    udp: true
+    tls: true
+    servername: cfnode-gb.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-gb.pages.dev
+- name: "JP-CF-jp-默认直连"
+    type: vless
+    server: cfnode-jp.pages.dev
+    port: 443
+    uuid: e079ec4a-5213-401d-b8e3-bb592d9891c1
+    udp: true
+    tls: true
+    servername: cfnode-jp.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-jp.pages.dev
+  - name: "JP-优选节点-01"
+    type: vless
+    server: visa.cn
+    port: 443
+    uuid: e079ec4a-5213-401d-b8e3-bb592d9891c1
+    udp: true
+    tls: true
+    servername: cfnode-jp.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-jp.pages.dev
+  - name: "JP-优选节点-02"
+    type: vless
+    server: www.visa.com.sg
+    port: 443
+    uuid: e079ec4a-5213-401d-b8e3-bb592d9891c1
+    udp: true
+    tls: true
+    servername: cfnode-jp.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-jp.pages.dev
+  - name: "JP-优选节点-03"
+    type: vless
+    server: www.visa.com.hk
+    port: 443
+    uuid: e079ec4a-5213-401d-b8e3-bb592d9891c1
+    udp: true
+    tls: true
+    servername: cfnode-jp.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-jp.pages.dev
+  - name: "JP-优选节点-04"
+    type: vless
+    server: www.visa.com.tw
+    port: 443
+    uuid: e079ec4a-5213-401d-b8e3-bb592d9891c1
+    udp: true
+    tls: true
+    servername: cfnode-jp.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-jp.pages.dev
+  - name: "JP-优选节点-05"
+    type: vless
+    server: www.visakorea.com
+    port: 443
+    uuid: e079ec4a-5213-401d-b8e3-bb592d9891c1
+    udp: true
+    tls: true
+    servername: cfnode-jp.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-jp.pages.dev
+  - name: "JP-优选节点-06"
+    type: vless
+    server: www.visa.co.jp
+    port: 443
+    uuid: e079ec4a-5213-401d-b8e3-bb592d9891c1
+    udp: true
+    tls: true
+    servername: cfnode-jp.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-jp.pages.dev
+  - name: "JP-优选节点-07"
+    type: vless
+    server: usa.visa.com
+    port: 443
+    uuid: e079ec4a-5213-401d-b8e3-bb592d9891c1
+    udp: true
+    tls: true
+    servername: cfnode-jp.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-jp.pages.dev
+  - name: "JP-优选节点-08"
+    type: vless
+    server: myanmar.visa.com
+    port: 443
+    uuid: e079ec4a-5213-401d-b8e3-bb592d9891c1
+    udp: true
+    tls: true
+    servername: cfnode-jp.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-jp.pages.dev
+  - name: "JP-优选节点-09"
+    type: vless
+    server: www.visa.com
+    port: 443
+    uuid: e079ec4a-5213-401d-b8e3-bb592d9891c1
+    udp: true
+    tls: true
+    servername: cfnode-jp.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-jp.pages.dev
+  - name: "JP-优选节点-10"
+    type: vless
+    server: africa.visa.com
+    port: 443
+    uuid: e079ec4a-5213-401d-b8e3-bb592d9891c1
+    udp: true
+    tls: true
+    servername: cfnode-jp.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-jp.pages.dev
+  - name: "JP-优选节点-11"
+    type: vless
+    server: icook.hk
+    port: 443
+    uuid: e079ec4a-5213-401d-b8e3-bb592d9891c1
+    udp: true
+    tls: true
+    servername: cfnode-jp.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-jp.pages.dev
+  - name: "JP-优选节点-12"
+    type: vless
+    server: icook.tw
+    port: 443
+    uuid: e079ec4a-5213-401d-b8e3-bb592d9891c1
+    udp: true
+    tls: true
+    servername: cfnode-jp.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-jp.pages.dev
+  - name: "JP-优选节点-13"
+    type: vless
+    server: shopify.com
+    port: 443
+    uuid: e079ec4a-5213-401d-b8e3-bb592d9891c1
+    udp: true
+    tls: true
+    servername: cfnode-jp.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-jp.pages.dev
+  - name: "JP-优选节点-14"
+    type: vless
+    server: time.is
+    port: 443
+    uuid: e079ec4a-5213-401d-b8e3-bb592d9891c1
+    udp: true
+    tls: true
+    servername: cfnode-jp.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-jp.pages.dev
+  - name: "JP-优选节点-15"
+    type: vless
+    server: www.gov.ua
+    port: 443
+    uuid: e079ec4a-5213-401d-b8e3-bb592d9891c1
+    udp: true
+    tls: true
+    servername: cfnode-jp.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-jp.pages.dev
+  - name: "JP-优选节点-16"
+    type: vless
+    server: www.csgo.com
+    port: 443
+    uuid: e079ec4a-5213-401d-b8e3-bb592d9891c1
+    udp: true
+    tls: true
+    servername: cfnode-jp.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-jp.pages.dev
+  - name: "JP-优选节点-17"
+    type: vless
+    server: japan.com
+    port: 443
+    uuid: e079ec4a-5213-401d-b8e3-bb592d9891c1
+    udp: true
+    tls: true
+    servername: cfnode-jp.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-jp.pages.dev
+  - name: "JP-优选节点-18"
+    type: vless
+    server: singapore.com
+    port: 443
+    uuid: e079ec4a-5213-401d-b8e3-bb592d9891c1
+    udp: true
+    tls: true
+    servername: cfnode-jp.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-jp.pages.dev
+  - name: "JP-优选节点-19"
+    type: vless
+    server: skk.moe
+    port: 443
+    uuid: e079ec4a-5213-401d-b8e3-bb592d9891c1
+    udp: true
+    tls: true
+    servername: cfnode-jp.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-jp.pages.dev
+  - name: "JP-优选节点-20"
+    type: vless
+    server: www.shopify.com
+    port: 443
+    uuid: e079ec4a-5213-401d-b8e3-bb592d9891c1
+    udp: true
+    tls: true
+    servername: cfnode-jp.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-jp.pages.dev
+  - name: "JP-优选节点-21"
+    type: vless
+    server: www.udemy.com
+    port: 443
+    uuid: e079ec4a-5213-401d-b8e3-bb592d9891c1
+    udp: true
+    tls: true
+    servername: cfnode-jp.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-jp.pages.dev
+  - name: "JP-优选节点-22"
+    type: vless
+    server: www.wto.org
+    port: 443
+    uuid: e079ec4a-5213-401d-b8e3-bb592d9891c1
+    udp: true
+    tls: true
+    servername: cfnode-jp.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-jp.pages.dev
+  - name: "JP-优选节点-23"
+    type: vless
+    server: www.who.int
+    port: 443
+    uuid: e079ec4a-5213-401d-b8e3-bb592d9891c1
+    udp: true
+    tls: true
+    servername: cfnode-jp.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-jp.pages.dev
+  - name: "JP-优选节点-24"
+    type: vless
+    server: www.ipget.net
+    port: 443
+    uuid: e079ec4a-5213-401d-b8e3-bb592d9891c1
+    udp: true
+    tls: true
+    servername: cfnode-jp.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-jp.pages.dev
+  - name: "JP-优选节点-25"
+    type: vless
+    server: www.digitalocean.com
+    port: 443
+    uuid: e079ec4a-5213-401d-b8e3-bb592d9891c1
+    udp: true
+    tls: true
+    servername: cfnode-jp.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-jp.pages.dev
+  - name: "JP-优选节点-26"
+    type: vless
+    server: www.cloudflare.com
+    port: 443
+    uuid: e079ec4a-5213-401d-b8e3-bb592d9891c1
+    udp: true
+    tls: true
+    servername: cfnode-jp.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-jp.pages.dev
+  - name: "JP-优选节点-27"
+    type: vless
+    server: cloudflare.182682.xyz
+    port: 443
+    uuid: e079ec4a-5213-401d-b8e3-bb592d9891c1
+    udp: true
+    tls: true
+    servername: cfnode-jp.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-jp.pages.dev
+  - name: "JP-优选节点-28"
+    type: vless
+    server: cdn.xn--b6gac.eu.org
+    port: 443
+    uuid: e079ec4a-5213-401d-b8e3-bb592d9891c1
+    udp: true
+    tls: true
+    servername: cfnode-jp.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-jp.pages.dev
+  - name: "JP-优选节点-29"
+    type: vless
+    server: edgetunnel.anycast.eu.org
+    port: 443
+    uuid: e079ec4a-5213-401d-b8e3-bb592d9891c1
+    udp: true
+    tls: true
+    servername: cfnode-jp.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-jp.pages.dev
+  - name: "JP-优选节点-30"
+    type: vless
+    server: bestcf.top
+    port: 443
+    uuid: e079ec4a-5213-401d-b8e3-bb592d9891c1
+    udp: true
+    tls: true
+    servername: cfnode-jp.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-jp.pages.dev
+- name: "KR-CF-kr-默认直连"
+    type: vless
+    server: cfnode-kr.pages.dev
+    port: 443
+    uuid: 2f95b50f-b698-43cb-94e9-a53e031f3397
+    udp: true
+    tls: true
+    servername: cfnode-kr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-kr.pages.dev
+  - name: "KR-优选节点-01"
+    type: vless
+    server: visa.cn
+    port: 443
+    uuid: 2f95b50f-b698-43cb-94e9-a53e031f3397
+    udp: true
+    tls: true
+    servername: cfnode-kr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-kr.pages.dev
+  - name: "KR-优选节点-02"
+    type: vless
+    server: www.visa.com.sg
+    port: 443
+    uuid: 2f95b50f-b698-43cb-94e9-a53e031f3397
+    udp: true
+    tls: true
+    servername: cfnode-kr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-kr.pages.dev
+  - name: "KR-优选节点-03"
+    type: vless
+    server: www.visa.com.hk
+    port: 443
+    uuid: 2f95b50f-b698-43cb-94e9-a53e031f3397
+    udp: true
+    tls: true
+    servername: cfnode-kr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-kr.pages.dev
+  - name: "KR-优选节点-04"
+    type: vless
+    server: www.visa.com.tw
+    port: 443
+    uuid: 2f95b50f-b698-43cb-94e9-a53e031f3397
+    udp: true
+    tls: true
+    servername: cfnode-kr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-kr.pages.dev
+  - name: "KR-优选节点-05"
+    type: vless
+    server: www.visakorea.com
+    port: 443
+    uuid: 2f95b50f-b698-43cb-94e9-a53e031f3397
+    udp: true
+    tls: true
+    servername: cfnode-kr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-kr.pages.dev
+  - name: "KR-优选节点-06"
+    type: vless
+    server: www.visa.co.jp
+    port: 443
+    uuid: 2f95b50f-b698-43cb-94e9-a53e031f3397
+    udp: true
+    tls: true
+    servername: cfnode-kr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-kr.pages.dev
+  - name: "KR-优选节点-07"
+    type: vless
+    server: usa.visa.com
+    port: 443
+    uuid: 2f95b50f-b698-43cb-94e9-a53e031f3397
+    udp: true
+    tls: true
+    servername: cfnode-kr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-kr.pages.dev
+  - name: "KR-优选节点-08"
+    type: vless
+    server: myanmar.visa.com
+    port: 443
+    uuid: 2f95b50f-b698-43cb-94e9-a53e031f3397
+    udp: true
+    tls: true
+    servername: cfnode-kr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-kr.pages.dev
+  - name: "KR-优选节点-09"
+    type: vless
+    server: www.visa.com
+    port: 443
+    uuid: 2f95b50f-b698-43cb-94e9-a53e031f3397
+    udp: true
+    tls: true
+    servername: cfnode-kr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-kr.pages.dev
+  - name: "KR-优选节点-10"
+    type: vless
+    server: africa.visa.com
+    port: 443
+    uuid: 2f95b50f-b698-43cb-94e9-a53e031f3397
+    udp: true
+    tls: true
+    servername: cfnode-kr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-kr.pages.dev
+  - name: "KR-优选节点-11"
+    type: vless
+    server: icook.hk
+    port: 443
+    uuid: 2f95b50f-b698-43cb-94e9-a53e031f3397
+    udp: true
+    tls: true
+    servername: cfnode-kr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-kr.pages.dev
+  - name: "KR-优选节点-12"
+    type: vless
+    server: icook.tw
+    port: 443
+    uuid: 2f95b50f-b698-43cb-94e9-a53e031f3397
+    udp: true
+    tls: true
+    servername: cfnode-kr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-kr.pages.dev
+  - name: "KR-优选节点-13"
+    type: vless
+    server: shopify.com
+    port: 443
+    uuid: 2f95b50f-b698-43cb-94e9-a53e031f3397
+    udp: true
+    tls: true
+    servername: cfnode-kr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-kr.pages.dev
+  - name: "KR-优选节点-14"
+    type: vless
+    server: time.is
+    port: 443
+    uuid: 2f95b50f-b698-43cb-94e9-a53e031f3397
+    udp: true
+    tls: true
+    servername: cfnode-kr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-kr.pages.dev
+  - name: "KR-优选节点-15"
+    type: vless
+    server: www.gov.ua
+    port: 443
+    uuid: 2f95b50f-b698-43cb-94e9-a53e031f3397
+    udp: true
+    tls: true
+    servername: cfnode-kr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-kr.pages.dev
+  - name: "KR-优选节点-16"
+    type: vless
+    server: www.csgo.com
+    port: 443
+    uuid: 2f95b50f-b698-43cb-94e9-a53e031f3397
+    udp: true
+    tls: true
+    servername: cfnode-kr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-kr.pages.dev
+  - name: "KR-优选节点-17"
+    type: vless
+    server: japan.com
+    port: 443
+    uuid: 2f95b50f-b698-43cb-94e9-a53e031f3397
+    udp: true
+    tls: true
+    servername: cfnode-kr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-kr.pages.dev
+  - name: "KR-优选节点-18"
+    type: vless
+    server: singapore.com
+    port: 443
+    uuid: 2f95b50f-b698-43cb-94e9-a53e031f3397
+    udp: true
+    tls: true
+    servername: cfnode-kr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-kr.pages.dev
+  - name: "KR-优选节点-19"
+    type: vless
+    server: skk.moe
+    port: 443
+    uuid: 2f95b50f-b698-43cb-94e9-a53e031f3397
+    udp: true
+    tls: true
+    servername: cfnode-kr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-kr.pages.dev
+  - name: "KR-优选节点-20"
+    type: vless
+    server: www.shopify.com
+    port: 443
+    uuid: 2f95b50f-b698-43cb-94e9-a53e031f3397
+    udp: true
+    tls: true
+    servername: cfnode-kr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-kr.pages.dev
+  - name: "KR-优选节点-21"
+    type: vless
+    server: www.udemy.com
+    port: 443
+    uuid: 2f95b50f-b698-43cb-94e9-a53e031f3397
+    udp: true
+    tls: true
+    servername: cfnode-kr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-kr.pages.dev
+  - name: "KR-优选节点-22"
+    type: vless
+    server: www.wto.org
+    port: 443
+    uuid: 2f95b50f-b698-43cb-94e9-a53e031f3397
+    udp: true
+    tls: true
+    servername: cfnode-kr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-kr.pages.dev
+  - name: "KR-优选节点-23"
+    type: vless
+    server: www.who.int
+    port: 443
+    uuid: 2f95b50f-b698-43cb-94e9-a53e031f3397
+    udp: true
+    tls: true
+    servername: cfnode-kr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-kr.pages.dev
+  - name: "KR-优选节点-24"
+    type: vless
+    server: www.ipget.net
+    port: 443
+    uuid: 2f95b50f-b698-43cb-94e9-a53e031f3397
+    udp: true
+    tls: true
+    servername: cfnode-kr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-kr.pages.dev
+  - name: "KR-优选节点-25"
+    type: vless
+    server: www.digitalocean.com
+    port: 443
+    uuid: 2f95b50f-b698-43cb-94e9-a53e031f3397
+    udp: true
+    tls: true
+    servername: cfnode-kr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-kr.pages.dev
+  - name: "KR-优选节点-26"
+    type: vless
+    server: www.cloudflare.com
+    port: 443
+    uuid: 2f95b50f-b698-43cb-94e9-a53e031f3397
+    udp: true
+    tls: true
+    servername: cfnode-kr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-kr.pages.dev
+  - name: "KR-优选节点-27"
+    type: vless
+    server: cloudflare.182682.xyz
+    port: 443
+    uuid: 2f95b50f-b698-43cb-94e9-a53e031f3397
+    udp: true
+    tls: true
+    servername: cfnode-kr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-kr.pages.dev
+  - name: "KR-优选节点-28"
+    type: vless
+    server: cdn.xn--b6gac.eu.org
+    port: 443
+    uuid: 2f95b50f-b698-43cb-94e9-a53e031f3397
+    udp: true
+    tls: true
+    servername: cfnode-kr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-kr.pages.dev
+  - name: "KR-优选节点-29"
+    type: vless
+    server: edgetunnel.anycast.eu.org
+    port: 443
+    uuid: 2f95b50f-b698-43cb-94e9-a53e031f3397
+    udp: true
+    tls: true
+    servername: cfnode-kr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-kr.pages.dev
+  - name: "KR-优选节点-30"
+    type: vless
+    server: bestcf.top
+    port: 443
+    uuid: 2f95b50f-b698-43cb-94e9-a53e031f3397
+    udp: true
+    tls: true
+    servername: cfnode-kr.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-kr.pages.dev
+- name: "NL-CF-nl-默认直连"
+    type: vless
+    server: cfnode-nl.pages.dev
+    port: 443
+    uuid: b5b76245-827e-4a92-a995-a55ae532dc7f
+    udp: true
+    tls: true
+    servername: cfnode-nl.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-nl.pages.dev
+  - name: "NL-优选节点-01"
+    type: vless
+    server: visa.cn
+    port: 443
+    uuid: b5b76245-827e-4a92-a995-a55ae532dc7f
+    udp: true
+    tls: true
+    servername: cfnode-nl.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-nl.pages.dev
+  - name: "NL-优选节点-02"
+    type: vless
+    server: www.visa.com.sg
+    port: 443
+    uuid: b5b76245-827e-4a92-a995-a55ae532dc7f
+    udp: true
+    tls: true
+    servername: cfnode-nl.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-nl.pages.dev
+  - name: "NL-优选节点-03"
+    type: vless
+    server: www.visa.com.hk
+    port: 443
+    uuid: b5b76245-827e-4a92-a995-a55ae532dc7f
+    udp: true
+    tls: true
+    servername: cfnode-nl.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-nl.pages.dev
+  - name: "NL-优选节点-04"
+    type: vless
+    server: www.visa.com.tw
+    port: 443
+    uuid: b5b76245-827e-4a92-a995-a55ae532dc7f
+    udp: true
+    tls: true
+    servername: cfnode-nl.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-nl.pages.dev
+  - name: "NL-优选节点-05"
+    type: vless
+    server: www.visakorea.com
+    port: 443
+    uuid: b5b76245-827e-4a92-a995-a55ae532dc7f
+    udp: true
+    tls: true
+    servername: cfnode-nl.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-nl.pages.dev
+  - name: "NL-优选节点-06"
+    type: vless
+    server: www.visa.co.jp
+    port: 443
+    uuid: b5b76245-827e-4a92-a995-a55ae532dc7f
+    udp: true
+    tls: true
+    servername: cfnode-nl.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-nl.pages.dev
+  - name: "NL-优选节点-07"
+    type: vless
+    server: usa.visa.com
+    port: 443
+    uuid: b5b76245-827e-4a92-a995-a55ae532dc7f
+    udp: true
+    tls: true
+    servername: cfnode-nl.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-nl.pages.dev
+  - name: "NL-优选节点-08"
+    type: vless
+    server: myanmar.visa.com
+    port: 443
+    uuid: b5b76245-827e-4a92-a995-a55ae532dc7f
+    udp: true
+    tls: true
+    servername: cfnode-nl.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-nl.pages.dev
+  - name: "NL-优选节点-09"
+    type: vless
+    server: www.visa.com
+    port: 443
+    uuid: b5b76245-827e-4a92-a995-a55ae532dc7f
+    udp: true
+    tls: true
+    servername: cfnode-nl.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-nl.pages.dev
+  - name: "NL-优选节点-10"
+    type: vless
+    server: africa.visa.com
+    port: 443
+    uuid: b5b76245-827e-4a92-a995-a55ae532dc7f
+    udp: true
+    tls: true
+    servername: cfnode-nl.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-nl.pages.dev
+  - name: "NL-优选节点-11"
+    type: vless
+    server: icook.hk
+    port: 443
+    uuid: b5b76245-827e-4a92-a995-a55ae532dc7f
+    udp: true
+    tls: true
+    servername: cfnode-nl.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-nl.pages.dev
+  - name: "NL-优选节点-12"
+    type: vless
+    server: icook.tw
+    port: 443
+    uuid: b5b76245-827e-4a92-a995-a55ae532dc7f
+    udp: true
+    tls: true
+    servername: cfnode-nl.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-nl.pages.dev
+  - name: "NL-优选节点-13"
+    type: vless
+    server: shopify.com
+    port: 443
+    uuid: b5b76245-827e-4a92-a995-a55ae532dc7f
+    udp: true
+    tls: true
+    servername: cfnode-nl.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-nl.pages.dev
+  - name: "NL-优选节点-14"
+    type: vless
+    server: time.is
+    port: 443
+    uuid: b5b76245-827e-4a92-a995-a55ae532dc7f
+    udp: true
+    tls: true
+    servername: cfnode-nl.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-nl.pages.dev
+  - name: "NL-优选节点-15"
+    type: vless
+    server: www.gov.ua
+    port: 443
+    uuid: b5b76245-827e-4a92-a995-a55ae532dc7f
+    udp: true
+    tls: true
+    servername: cfnode-nl.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-nl.pages.dev
+  - name: "NL-优选节点-16"
+    type: vless
+    server: www.csgo.com
+    port: 443
+    uuid: b5b76245-827e-4a92-a995-a55ae532dc7f
+    udp: true
+    tls: true
+    servername: cfnode-nl.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-nl.pages.dev
+  - name: "NL-优选节点-17"
+    type: vless
+    server: japan.com
+    port: 443
+    uuid: b5b76245-827e-4a92-a995-a55ae532dc7f
+    udp: true
+    tls: true
+    servername: cfnode-nl.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-nl.pages.dev
+  - name: "NL-优选节点-18"
+    type: vless
+    server: singapore.com
+    port: 443
+    uuid: b5b76245-827e-4a92-a995-a55ae532dc7f
+    udp: true
+    tls: true
+    servername: cfnode-nl.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-nl.pages.dev
+  - name: "NL-优选节点-19"
+    type: vless
+    server: skk.moe
+    port: 443
+    uuid: b5b76245-827e-4a92-a995-a55ae532dc7f
+    udp: true
+    tls: true
+    servername: cfnode-nl.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-nl.pages.dev
+  - name: "NL-优选节点-20"
+    type: vless
+    server: www.shopify.com
+    port: 443
+    uuid: b5b76245-827e-4a92-a995-a55ae532dc7f
+    udp: true
+    tls: true
+    servername: cfnode-nl.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-nl.pages.dev
+  - name: "NL-优选节点-21"
+    type: vless
+    server: www.udemy.com
+    port: 443
+    uuid: b5b76245-827e-4a92-a995-a55ae532dc7f
+    udp: true
+    tls: true
+    servername: cfnode-nl.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-nl.pages.dev
+  - name: "NL-优选节点-22"
+    type: vless
+    server: www.wto.org
+    port: 443
+    uuid: b5b76245-827e-4a92-a995-a55ae532dc7f
+    udp: true
+    tls: true
+    servername: cfnode-nl.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-nl.pages.dev
+  - name: "NL-优选节点-23"
+    type: vless
+    server: www.who.int
+    port: 443
+    uuid: b5b76245-827e-4a92-a995-a55ae532dc7f
+    udp: true
+    tls: true
+    servername: cfnode-nl.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-nl.pages.dev
+  - name: "NL-优选节点-24"
+    type: vless
+    server: www.ipget.net
+    port: 443
+    uuid: b5b76245-827e-4a92-a995-a55ae532dc7f
+    udp: true
+    tls: true
+    servername: cfnode-nl.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-nl.pages.dev
+  - name: "NL-优选节点-25"
+    type: vless
+    server: www.digitalocean.com
+    port: 443
+    uuid: b5b76245-827e-4a92-a995-a55ae532dc7f
+    udp: true
+    tls: true
+    servername: cfnode-nl.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-nl.pages.dev
+  - name: "NL-优选节点-26"
+    type: vless
+    server: www.cloudflare.com
+    port: 443
+    uuid: b5b76245-827e-4a92-a995-a55ae532dc7f
+    udp: true
+    tls: true
+    servername: cfnode-nl.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-nl.pages.dev
+  - name: "NL-优选节点-27"
+    type: vless
+    server: cloudflare.182682.xyz
+    port: 443
+    uuid: b5b76245-827e-4a92-a995-a55ae532dc7f
+    udp: true
+    tls: true
+    servername: cfnode-nl.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-nl.pages.dev
+  - name: "NL-优选节点-28"
+    type: vless
+    server: cdn.xn--b6gac.eu.org
+    port: 443
+    uuid: b5b76245-827e-4a92-a995-a55ae532dc7f
+    udp: true
+    tls: true
+    servername: cfnode-nl.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-nl.pages.dev
+  - name: "NL-优选节点-29"
+    type: vless
+    server: edgetunnel.anycast.eu.org
+    port: 443
+    uuid: b5b76245-827e-4a92-a995-a55ae532dc7f
+    udp: true
+    tls: true
+    servername: cfnode-nl.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-nl.pages.dev
+  - name: "NL-优选节点-30"
+    type: vless
+    server: bestcf.top
+    port: 443
+    uuid: b5b76245-827e-4a92-a995-a55ae532dc7f
+    udp: true
+    tls: true
+    servername: cfnode-nl.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-nl.pages.dev
+- name: "SG-CF-sg-默认直连"
+    type: vless
+    server: cfnode-sg-kgi.pages.dev
+    port: 443
+    uuid: 1c7eb9e6-8a43-44ac-b19a-bb2735d60f5c
+    udp: true
+    tls: true
+    servername: cfnode-sg-kgi.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-sg-kgi.pages.dev
+  - name: "SG-优选节点-01"
+    type: vless
+    server: visa.cn
+    port: 443
+    uuid: 1c7eb9e6-8a43-44ac-b19a-bb2735d60f5c
+    udp: true
+    tls: true
+    servername: cfnode-sg-kgi.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-sg-kgi.pages.dev
+  - name: "SG-优选节点-02"
+    type: vless
+    server: www.visa.com.sg
+    port: 443
+    uuid: 1c7eb9e6-8a43-44ac-b19a-bb2735d60f5c
+    udp: true
+    tls: true
+    servername: cfnode-sg-kgi.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-sg-kgi.pages.dev
+  - name: "SG-优选节点-03"
+    type: vless
+    server: www.visa.com.hk
+    port: 443
+    uuid: 1c7eb9e6-8a43-44ac-b19a-bb2735d60f5c
+    udp: true
+    tls: true
+    servername: cfnode-sg-kgi.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-sg-kgi.pages.dev
+  - name: "SG-优选节点-04"
+    type: vless
+    server: www.visa.com.tw
+    port: 443
+    uuid: 1c7eb9e6-8a43-44ac-b19a-bb2735d60f5c
+    udp: true
+    tls: true
+    servername: cfnode-sg-kgi.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-sg-kgi.pages.dev
+  - name: "SG-优选节点-05"
+    type: vless
+    server: www.visakorea.com
+    port: 443
+    uuid: 1c7eb9e6-8a43-44ac-b19a-bb2735d60f5c
+    udp: true
+    tls: true
+    servername: cfnode-sg-kgi.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-sg-kgi.pages.dev
+  - name: "SG-优选节点-06"
+    type: vless
+    server: www.visa.co.jp
+    port: 443
+    uuid: 1c7eb9e6-8a43-44ac-b19a-bb2735d60f5c
+    udp: true
+    tls: true
+    servername: cfnode-sg-kgi.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-sg-kgi.pages.dev
+  - name: "SG-优选节点-07"
+    type: vless
+    server: usa.visa.com
+    port: 443
+    uuid: 1c7eb9e6-8a43-44ac-b19a-bb2735d60f5c
+    udp: true
+    tls: true
+    servername: cfnode-sg-kgi.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-sg-kgi.pages.dev
+  - name: "SG-优选节点-08"
+    type: vless
+    server: myanmar.visa.com
+    port: 443
+    uuid: 1c7eb9e6-8a43-44ac-b19a-bb2735d60f5c
+    udp: true
+    tls: true
+    servername: cfnode-sg-kgi.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-sg-kgi.pages.dev
+  - name: "SG-优选节点-09"
+    type: vless
+    server: www.visa.com
+    port: 443
+    uuid: 1c7eb9e6-8a43-44ac-b19a-bb2735d60f5c
+    udp: true
+    tls: true
+    servername: cfnode-sg-kgi.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-sg-kgi.pages.dev
+  - name: "SG-优选节点-10"
+    type: vless
+    server: africa.visa.com
+    port: 443
+    uuid: 1c7eb9e6-8a43-44ac-b19a-bb2735d60f5c
+    udp: true
+    tls: true
+    servername: cfnode-sg-kgi.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-sg-kgi.pages.dev
+  - name: "SG-优选节点-11"
+    type: vless
+    server: icook.hk
+    port: 443
+    uuid: 1c7eb9e6-8a43-44ac-b19a-bb2735d60f5c
+    udp: true
+    tls: true
+    servername: cfnode-sg-kgi.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-sg-kgi.pages.dev
+  - name: "SG-优选节点-12"
+    type: vless
+    server: icook.tw
+    port: 443
+    uuid: 1c7eb9e6-8a43-44ac-b19a-bb2735d60f5c
+    udp: true
+    tls: true
+    servername: cfnode-sg-kgi.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-sg-kgi.pages.dev
+  - name: "SG-优选节点-13"
+    type: vless
+    server: shopify.com
+    port: 443
+    uuid: 1c7eb9e6-8a43-44ac-b19a-bb2735d60f5c
+    udp: true
+    tls: true
+    servername: cfnode-sg-kgi.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-sg-kgi.pages.dev
+  - name: "SG-优选节点-14"
+    type: vless
+    server: time.is
+    port: 443
+    uuid: 1c7eb9e6-8a43-44ac-b19a-bb2735d60f5c
+    udp: true
+    tls: true
+    servername: cfnode-sg-kgi.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-sg-kgi.pages.dev
+  - name: "SG-优选节点-15"
+    type: vless
+    server: www.gov.ua
+    port: 443
+    uuid: 1c7eb9e6-8a43-44ac-b19a-bb2735d60f5c
+    udp: true
+    tls: true
+    servername: cfnode-sg-kgi.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-sg-kgi.pages.dev
+  - name: "SG-优选节点-16"
+    type: vless
+    server: www.csgo.com
+    port: 443
+    uuid: 1c7eb9e6-8a43-44ac-b19a-bb2735d60f5c
+    udp: true
+    tls: true
+    servername: cfnode-sg-kgi.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-sg-kgi.pages.dev
+  - name: "SG-优选节点-17"
+    type: vless
+    server: japan.com
+    port: 443
+    uuid: 1c7eb9e6-8a43-44ac-b19a-bb2735d60f5c
+    udp: true
+    tls: true
+    servername: cfnode-sg-kgi.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-sg-kgi.pages.dev
+  - name: "SG-优选节点-18"
+    type: vless
+    server: singapore.com
+    port: 443
+    uuid: 1c7eb9e6-8a43-44ac-b19a-bb2735d60f5c
+    udp: true
+    tls: true
+    servername: cfnode-sg-kgi.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-sg-kgi.pages.dev
+  - name: "SG-优选节点-19"
+    type: vless
+    server: skk.moe
+    port: 443
+    uuid: 1c7eb9e6-8a43-44ac-b19a-bb2735d60f5c
+    udp: true
+    tls: true
+    servername: cfnode-sg-kgi.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-sg-kgi.pages.dev
+  - name: "SG-优选节点-20"
+    type: vless
+    server: www.shopify.com
+    port: 443
+    uuid: 1c7eb9e6-8a43-44ac-b19a-bb2735d60f5c
+    udp: true
+    tls: true
+    servername: cfnode-sg-kgi.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-sg-kgi.pages.dev
+  - name: "SG-优选节点-21"
+    type: vless
+    server: www.udemy.com
+    port: 443
+    uuid: 1c7eb9e6-8a43-44ac-b19a-bb2735d60f5c
+    udp: true
+    tls: true
+    servername: cfnode-sg-kgi.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-sg-kgi.pages.dev
+  - name: "SG-优选节点-22"
+    type: vless
+    server: www.wto.org
+    port: 443
+    uuid: 1c7eb9e6-8a43-44ac-b19a-bb2735d60f5c
+    udp: true
+    tls: true
+    servername: cfnode-sg-kgi.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-sg-kgi.pages.dev
+  - name: "SG-优选节点-23"
+    type: vless
+    server: www.who.int
+    port: 443
+    uuid: 1c7eb9e6-8a43-44ac-b19a-bb2735d60f5c
+    udp: true
+    tls: true
+    servername: cfnode-sg-kgi.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-sg-kgi.pages.dev
+  - name: "SG-优选节点-24"
+    type: vless
+    server: www.ipget.net
+    port: 443
+    uuid: 1c7eb9e6-8a43-44ac-b19a-bb2735d60f5c
+    udp: true
+    tls: true
+    servername: cfnode-sg-kgi.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-sg-kgi.pages.dev
+  - name: "SG-优选节点-25"
+    type: vless
+    server: www.digitalocean.com
+    port: 443
+    uuid: 1c7eb9e6-8a43-44ac-b19a-bb2735d60f5c
+    udp: true
+    tls: true
+    servername: cfnode-sg-kgi.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-sg-kgi.pages.dev
+  - name: "SG-优选节点-26"
+    type: vless
+    server: www.cloudflare.com
+    port: 443
+    uuid: 1c7eb9e6-8a43-44ac-b19a-bb2735d60f5c
+    udp: true
+    tls: true
+    servername: cfnode-sg-kgi.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-sg-kgi.pages.dev
+  - name: "SG-优选节点-27"
+    type: vless
+    server: cloudflare.182682.xyz
+    port: 443
+    uuid: 1c7eb9e6-8a43-44ac-b19a-bb2735d60f5c
+    udp: true
+    tls: true
+    servername: cfnode-sg-kgi.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-sg-kgi.pages.dev
+  - name: "SG-优选节点-28"
+    type: vless
+    server: cdn.xn--b6gac.eu.org
+    port: 443
+    uuid: 1c7eb9e6-8a43-44ac-b19a-bb2735d60f5c
+    udp: true
+    tls: true
+    servername: cfnode-sg-kgi.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-sg-kgi.pages.dev
+  - name: "SG-优选节点-29"
+    type: vless
+    server: edgetunnel.anycast.eu.org
+    port: 443
+    uuid: 1c7eb9e6-8a43-44ac-b19a-bb2735d60f5c
+    udp: true
+    tls: true
+    servername: cfnode-sg-kgi.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-sg-kgi.pages.dev
+  - name: "SG-优选节点-30"
+    type: vless
+    server: bestcf.top
+    port: 443
+    uuid: 1c7eb9e6-8a43-44ac-b19a-bb2735d60f5c
+    udp: true
+    tls: true
+    servername: cfnode-sg-kgi.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-sg-kgi.pages.dev
+- name: "US-CF-us-默认直连"
+    type: vless
+    server: cfnode-us.pages.dev
+    port: 443
+    uuid: a7283f16-2a15-40bb-9a8b-d52514e16b67
+    udp: true
+    tls: true
+    servername: cfnode-us.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-us.pages.dev
+  - name: "US-优选节点-01"
+    type: vless
+    server: visa.cn
+    port: 443
+    uuid: a7283f16-2a15-40bb-9a8b-d52514e16b67
+    udp: true
+    tls: true
+    servername: cfnode-us.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-us.pages.dev
+  - name: "US-优选节点-02"
+    type: vless
+    server: www.visa.com.sg
+    port: 443
+    uuid: a7283f16-2a15-40bb-9a8b-d52514e16b67
+    udp: true
+    tls: true
+    servername: cfnode-us.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-us.pages.dev
+  - name: "US-优选节点-03"
+    type: vless
+    server: www.visa.com.hk
+    port: 443
+    uuid: a7283f16-2a15-40bb-9a8b-d52514e16b67
+    udp: true
+    tls: true
+    servername: cfnode-us.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-us.pages.dev
+  - name: "US-优选节点-04"
+    type: vless
+    server: www.visa.com.tw
+    port: 443
+    uuid: a7283f16-2a15-40bb-9a8b-d52514e16b67
+    udp: true
+    tls: true
+    servername: cfnode-us.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-us.pages.dev
+  - name: "US-优选节点-05"
+    type: vless
+    server: www.visakorea.com
+    port: 443
+    uuid: a7283f16-2a15-40bb-9a8b-d52514e16b67
+    udp: true
+    tls: true
+    servername: cfnode-us.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-us.pages.dev
+  - name: "US-优选节点-06"
+    type: vless
+    server: www.visa.co.jp
+    port: 443
+    uuid: a7283f16-2a15-40bb-9a8b-d52514e16b67
+    udp: true
+    tls: true
+    servername: cfnode-us.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-us.pages.dev
+  - name: "US-优选节点-07"
+    type: vless
+    server: usa.visa.com
+    port: 443
+    uuid: a7283f16-2a15-40bb-9a8b-d52514e16b67
+    udp: true
+    tls: true
+    servername: cfnode-us.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-us.pages.dev
+  - name: "US-优选节点-08"
+    type: vless
+    server: myanmar.visa.com
+    port: 443
+    uuid: a7283f16-2a15-40bb-9a8b-d52514e16b67
+    udp: true
+    tls: true
+    servername: cfnode-us.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-us.pages.dev
+  - name: "US-优选节点-09"
+    type: vless
+    server: www.visa.com
+    port: 443
+    uuid: a7283f16-2a15-40bb-9a8b-d52514e16b67
+    udp: true
+    tls: true
+    servername: cfnode-us.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-us.pages.dev
+  - name: "US-优选节点-10"
+    type: vless
+    server: africa.visa.com
+    port: 443
+    uuid: a7283f16-2a15-40bb-9a8b-d52514e16b67
+    udp: true
+    tls: true
+    servername: cfnode-us.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-us.pages.dev
+  - name: "US-优选节点-11"
+    type: vless
+    server: icook.hk
+    port: 443
+    uuid: a7283f16-2a15-40bb-9a8b-d52514e16b67
+    udp: true
+    tls: true
+    servername: cfnode-us.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-us.pages.dev
+  - name: "US-优选节点-12"
+    type: vless
+    server: icook.tw
+    port: 443
+    uuid: a7283f16-2a15-40bb-9a8b-d52514e16b67
+    udp: true
+    tls: true
+    servername: cfnode-us.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-us.pages.dev
+  - name: "US-优选节点-13"
+    type: vless
+    server: shopify.com
+    port: 443
+    uuid: a7283f16-2a15-40bb-9a8b-d52514e16b67
+    udp: true
+    tls: true
+    servername: cfnode-us.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-us.pages.dev
+  - name: "US-优选节点-14"
+    type: vless
+    server: time.is
+    port: 443
+    uuid: a7283f16-2a15-40bb-9a8b-d52514e16b67
+    udp: true
+    tls: true
+    servername: cfnode-us.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-us.pages.dev
+  - name: "US-优选节点-15"
+    type: vless
+    server: www.gov.ua
+    port: 443
+    uuid: a7283f16-2a15-40bb-9a8b-d52514e16b67
+    udp: true
+    tls: true
+    servername: cfnode-us.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-us.pages.dev
+  - name: "US-优选节点-16"
+    type: vless
+    server: www.csgo.com
+    port: 443
+    uuid: a7283f16-2a15-40bb-9a8b-d52514e16b67
+    udp: true
+    tls: true
+    servername: cfnode-us.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-us.pages.dev
+  - name: "US-优选节点-17"
+    type: vless
+    server: japan.com
+    port: 443
+    uuid: a7283f16-2a15-40bb-9a8b-d52514e16b67
+    udp: true
+    tls: true
+    servername: cfnode-us.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-us.pages.dev
+  - name: "US-优选节点-18"
+    type: vless
+    server: singapore.com
+    port: 443
+    uuid: a7283f16-2a15-40bb-9a8b-d52514e16b67
+    udp: true
+    tls: true
+    servername: cfnode-us.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-us.pages.dev
+  - name: "US-优选节点-19"
+    type: vless
+    server: skk.moe
+    port: 443
+    uuid: a7283f16-2a15-40bb-9a8b-d52514e16b67
+    udp: true
+    tls: true
+    servername: cfnode-us.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-us.pages.dev
+  - name: "US-优选节点-20"
+    type: vless
+    server: www.shopify.com
+    port: 443
+    uuid: a7283f16-2a15-40bb-9a8b-d52514e16b67
+    udp: true
+    tls: true
+    servername: cfnode-us.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-us.pages.dev
+  - name: "US-优选节点-21"
+    type: vless
+    server: www.udemy.com
+    port: 443
+    uuid: a7283f16-2a15-40bb-9a8b-d52514e16b67
+    udp: true
+    tls: true
+    servername: cfnode-us.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-us.pages.dev
+  - name: "US-优选节点-22"
+    type: vless
+    server: www.wto.org
+    port: 443
+    uuid: a7283f16-2a15-40bb-9a8b-d52514e16b67
+    udp: true
+    tls: true
+    servername: cfnode-us.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-us.pages.dev
+  - name: "US-优选节点-23"
+    type: vless
+    server: www.who.int
+    port: 443
+    uuid: a7283f16-2a15-40bb-9a8b-d52514e16b67
+    udp: true
+    tls: true
+    servername: cfnode-us.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-us.pages.dev
+  - name: "US-优选节点-24"
+    type: vless
+    server: www.ipget.net
+    port: 443
+    uuid: a7283f16-2a15-40bb-9a8b-d52514e16b67
+    udp: true
+    tls: true
+    servername: cfnode-us.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-us.pages.dev
+  - name: "US-优选节点-25"
+    type: vless
+    server: www.digitalocean.com
+    port: 443
+    uuid: a7283f16-2a15-40bb-9a8b-d52514e16b67
+    udp: true
+    tls: true
+    servername: cfnode-us.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-us.pages.dev
+  - name: "US-优选节点-26"
+    type: vless
+    server: www.cloudflare.com
+    port: 443
+    uuid: a7283f16-2a15-40bb-9a8b-d52514e16b67
+    udp: true
+    tls: true
+    servername: cfnode-us.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-us.pages.dev
+  - name: "US-优选节点-27"
+    type: vless
+    server: cloudflare.182682.xyz
+    port: 443
+    uuid: a7283f16-2a15-40bb-9a8b-d52514e16b67
+    udp: true
+    tls: true
+    servername: cfnode-us.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-us.pages.dev
+  - name: "US-优选节点-28"
+    type: vless
+    server: cdn.xn--b6gac.eu.org
+    port: 443
+    uuid: a7283f16-2a15-40bb-9a8b-d52514e16b67
+    udp: true
+    tls: true
+    servername: cfnode-us.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-us.pages.dev
+  - name: "US-优选节点-29"
+    type: vless
+    server: edgetunnel.anycast.eu.org
+    port: 443
+    uuid: a7283f16-2a15-40bb-9a8b-d52514e16b67
+    udp: true
+    tls: true
+    servername: cfnode-us.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-us.pages.dev
+  - name: "US-优选节点-30"
+    type: vless
+    server: bestcf.top
+    port: 443
+    uuid: a7283f16-2a15-40bb-9a8b-d52514e16b67
+    udp: true
+    tls: true
+    servername: cfnode-us.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cfnode-us.pages.dev
+proxy-groups:
+  - name: PROXY
+    type: select
+    proxies:
+      - HK-CF节点-默认直连
+      - HK-优选节点-01
+      - HK-优选节点-02
+      - HK-优选节点-03
+      - HK-优选节点-04
+      - HK-优选节点-05
+      - HK-优选节点-06
+      - HK-优选节点-07
+      - HK-优选节点-08
+      - HK-优选节点-09
+      - HK-优选节点-10
+      - HK-优选节点-11
+      - HK-优选节点-12
+      - HK-优选节点-13
+      - HK-优选节点-14
+      - HK-优选节点-15
+      - HK-优选节点-16
+      - HK-优选节点-17
+      - HK-优选节点-18
+      - HK-优选节点-19
+      - HK-优选节点-20
+      - HK-优选节点-21
+      - HK-优选节点-22
+      - HK-优选节点-23
+      - HK-优选节点-24
+      - HK-优选节点-25
+      - HK-优选节点-26
+      - HK-优选节点-27
+      - HK-优选节点-28
+      - HK-优选节点-29
+      - HK-优选节点-30
+      - DE-CF-de-默认直连
+      - DE-优选节点-01
+      - DE-优选节点-02
+      - DE-优选节点-03
+      - DE-优选节点-04
+      - DE-优选节点-05
+      - DE-优选节点-06
+      - DE-优选节点-07
+      - DE-优选节点-08
+      - DE-优选节点-09
+      - DE-优选节点-10
+      - DE-优选节点-11
+      - DE-优选节点-12
+      - DE-优选节点-13
+      - DE-优选节点-14
+      - DE-优选节点-15
+      - DE-优选节点-16
+      - DE-优选节点-17
+      - DE-优选节点-18
+      - DE-优选节点-19
+      - DE-优选节点-20
+      - DE-优选节点-21
+      - DE-优选节点-22
+      - DE-优选节点-23
+      - DE-优选节点-24
+      - DE-优选节点-25
+      - DE-优选节点-26
+      - DE-优选节点-27
+      - DE-优选节点-28
+      - DE-优选节点-29
+      - DE-优选节点-30
+      - FR-CF-fr-默认直连
+      - FR-优选节点-01
+      - FR-优选节点-02
+      - FR-优选节点-03
+      - FR-优选节点-04
+      - FR-优选节点-05
+      - FR-优选节点-06
+      - FR-优选节点-07
+      - FR-优选节点-08
+      - FR-优选节点-09
+      - FR-优选节点-10
+      - FR-优选节点-11
+      - FR-优选节点-12
+      - FR-优选节点-13
+      - FR-优选节点-14
+      - FR-优选节点-15
+      - FR-优选节点-16
+      - FR-优选节点-17
+      - FR-优选节点-18
+      - FR-优选节点-19
+      - FR-优选节点-20
+      - FR-优选节点-21
+      - FR-优选节点-22
+      - FR-优选节点-23
+      - FR-优选节点-24
+      - FR-优选节点-25
+      - FR-优选节点-26
+      - FR-优选节点-27
+      - FR-优选节点-28
+      - FR-优选节点-29
+      - FR-优选节点-30
+      - GB-CF-gb-默认直连
+      - GB-优选节点-01
+      - GB-优选节点-02
+      - GB-优选节点-03
+      - GB-优选节点-04
+      - GB-优选节点-05
+      - GB-优选节点-06
+      - GB-优选节点-07
+      - GB-优选节点-08
+      - GB-优选节点-09
+      - GB-优选节点-10
+      - GB-优选节点-11
+      - GB-优选节点-12
+      - GB-优选节点-13
+      - GB-优选节点-14
+      - GB-优选节点-15
+      - GB-优选节点-16
+      - GB-优选节点-17
+      - GB-优选节点-18
+      - GB-优选节点-19
+      - GB-优选节点-20
+      - GB-优选节点-21
+      - GB-优选节点-22
+      - GB-优选节点-23
+      - GB-优选节点-24
+      - GB-优选节点-25
+      - GB-优选节点-26
+      - GB-优选节点-27
+      - GB-优选节点-28
+      - GB-优选节点-29
+      - GB-优选节点-30
+      - JP-CF-jp-默认直连
+      - JP-优选节点-01
+      - JP-优选节点-02
+      - JP-优选节点-03
+      - JP-优选节点-04
+      - JP-优选节点-05
+      - JP-优选节点-06
+      - JP-优选节点-07
+      - JP-优选节点-08
+      - JP-优选节点-09
+      - JP-优选节点-10
+      - JP-优选节点-11
+      - JP-优选节点-12
+      - JP-优选节点-13
+      - JP-优选节点-14
+      - JP-优选节点-15
+      - JP-优选节点-16
+      - JP-优选节点-17
+      - JP-优选节点-18
+      - JP-优选节点-19
+      - JP-优选节点-20
+      - JP-优选节点-21
+      - JP-优选节点-22
+      - JP-优选节点-23
+      - JP-优选节点-24
+      - JP-优选节点-25
+      - JP-优选节点-26
+      - JP-优选节点-27
+      - JP-优选节点-28
+      - JP-优选节点-29
+      - JP-优选节点-30
+      - KR-CF-kr-默认直连
+      - KR-优选节点-01
+      - KR-优选节点-02
+      - KR-优选节点-03
+      - KR-优选节点-04
+      - KR-优选节点-05
+      - KR-优选节点-06
+      - KR-优选节点-07
+      - KR-优选节点-08
+      - KR-优选节点-09
+      - KR-优选节点-10
+      - KR-优选节点-11
+      - KR-优选节点-12
+      - KR-优选节点-13
+      - KR-优选节点-14
+      - KR-优选节点-15
+      - KR-优选节点-16
+      - KR-优选节点-17
+      - KR-优选节点-18
+      - KR-优选节点-19
+      - KR-优选节点-20
+      - KR-优选节点-21
+      - KR-优选节点-22
+      - KR-优选节点-23
+      - KR-优选节点-24
+      - KR-优选节点-25
+      - KR-优选节点-26
+      - KR-优选节点-27
+      - KR-优选节点-28
+      - KR-优选节点-29
+      - KR-优选节点-30
+      - NL-CF-nl-默认直连
+      - NL-优选节点-01
+      - NL-优选节点-02
+      - NL-优选节点-03
+      - NL-优选节点-04
+      - NL-优选节点-05
+      - NL-优选节点-06
+      - NL-优选节点-07
+      - NL-优选节点-08
+      - NL-优选节点-09
+      - NL-优选节点-10
+      - NL-优选节点-11
+      - NL-优选节点-12
+      - NL-优选节点-13
+      - NL-优选节点-14
+      - NL-优选节点-15
+      - NL-优选节点-16
+      - NL-优选节点-17
+      - NL-优选节点-18
+      - NL-优选节点-19
+      - NL-优选节点-20
+      - NL-优选节点-21
+      - NL-优选节点-22
+      - NL-优选节点-23
+      - NL-优选节点-24
+      - NL-优选节点-25
+      - NL-优选节点-26
+      - NL-优选节点-27
+      - NL-优选节点-28
+      - NL-优选节点-29
+      - NL-优选节点-30
+      - SG-CF-sg-默认直连
+      - SG-优选节点-01
+      - SG-优选节点-02
+      - SG-优选节点-03
+      - SG-优选节点-04
+      - SG-优选节点-05
+      - SG-优选节点-06
+      - SG-优选节点-07
+      - SG-优选节点-08
+      - SG-优选节点-09
+      - SG-优选节点-10
+      - SG-优选节点-11
+      - SG-优选节点-12
+      - SG-优选节点-13
+      - SG-优选节点-14
+      - SG-优选节点-15
+      - SG-优选节点-16
+      - SG-优选节点-17
+      - SG-优选节点-18
+      - SG-优选节点-19
+      - SG-优选节点-20
+      - SG-优选节点-21
+      - SG-优选节点-22
+      - SG-优选节点-23
+      - SG-优选节点-24
+      - SG-优选节点-25
+      - SG-优选节点-26
+      - SG-优选节点-27
+      - SG-优选节点-28
+      - SG-优选节点-29
+      - SG-优选节点-30
+      - US-CF-us-默认直连
+      - US-优选节点-01
+      - US-优选节点-02
+      - US-优选节点-03
+      - US-优选节点-04
+      - US-优选节点-05
+      - US-优选节点-06
+      - US-优选节点-07
+      - US-优选节点-08
+      - US-优选节点-09
+      - US-优选节点-10
+      - US-优选节点-11
+      - US-优选节点-12
+      - US-优选节点-13
+      - US-优选节点-14
+      - US-优选节点-15
+      - US-优选节点-16
+      - US-优选节点-17
+      - US-优选节点-18
+      - US-优选节点-19
+      - US-优选节点-20
+      - US-优选节点-21
+      - US-优选节点-22
+      - US-优选节点-23
+      - US-优选节点-24
+      - US-优选节点-25
+      - US-优选节点-26
+      - US-优选节点-27
+      - US-优选节点-28
+      - US-优选节点-29
+      - US-优选节点-30
+      - DIRECT
+rules:
+  - GEOIP,CN,DIRECT
+  - MATCH,PROXY
