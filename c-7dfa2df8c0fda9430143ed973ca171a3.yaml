@@ -11,7 +11,7 @@ dns:
     - 223.5.5.5
     - 119.29.29.29
 proxies:
-- name: "HK-CF节点-默认直连"
+  - name: "HK-CF节点-默认直连"
     type: vless
     server: cfnode-2a1adb5f.pages.dev
     port: 443
@@ -445,7 +445,7 @@ proxies:
       path: "/?ed=2048"
       headers:
         Host: cfnode-2a1adb5f.pages.dev
-- name: "DE-CF-de-默认直连"
+  - name: "DE-CF-de-默认直连"
     type: vless
     server: cfnode-de.pages.dev
     port: 443
@@ -879,7 +879,7 @@ proxies:
       path: "/?ed=2048"
       headers:
         Host: cfnode-de.pages.dev
-- name: "FR-CF-fr-默认直连"
+  - name: "FR-CF-fr-默认直连"
     type: vless
     server: cfnode-fr.pages.dev
     port: 443
@@ -1313,7 +1313,7 @@ proxies:
       path: "/?ed=2048"
       headers:
         Host: cfnode-fr.pages.dev
-- name: "GB-CF-gb-默认直连"
+  - name: "GB-CF-gb-默认直连"
     type: vless
     server: cfnode-gb.pages.dev
     port: 443
@@ -1747,7 +1747,7 @@ proxies:
       path: "/?ed=2048"
       headers:
         Host: cfnode-gb.pages.dev
-- name: "JP-CF-jp-默认直连"
+  - name: "JP-CF-jp-默认直连"
     type: vless
     server: cfnode-jp.pages.dev
     port: 443
@@ -2181,7 +2181,7 @@ proxies:
       path: "/?ed=2048"
       headers:
         Host: cfnode-jp.pages.dev
-- name: "KR-CF-kr-默认直连"
+  - name: "KR-CF-kr-默认直连"
     type: vless
     server: cfnode-kr.pages.dev
     port: 443
@@ -2615,7 +2615,7 @@ proxies:
       path: "/?ed=2048"
       headers:
         Host: cfnode-kr.pages.dev
-- name: "NL-CF-nl-默认直连"
+  - name: "NL-CF-nl-默认直连"
     type: vless
     server: cfnode-nl.pages.dev
     port: 443
@@ -3049,7 +3049,7 @@ proxies:
       path: "/?ed=2048"
       headers:
         Host: cfnode-nl.pages.dev
-- name: "SG-CF-sg-默认直连"
+  - name: "SG-CF-sg-默认直连"
     type: vless
     server: cfnode-sg-kgi.pages.dev
     port: 443
@@ -3483,7 +3483,7 @@ proxies:
       path: "/?ed=2048"
       headers:
         Host: cfnode-sg-kgi.pages.dev
-- name: "US-CF-us-默认直连"
+  - name: "US-CF-us-默认直连"
     type: vless
     server: cfnode-us.pages.dev
     port: 443
